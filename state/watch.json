@@ -1,7 +1,33 @@
 {
-  "checkedAt": "2026-11-29T02:04:06.242Z",
-  "lastDeep": "2026-11-29T02:04:06.242Z",
+  "checkedAt": "2026-11-29T10:21:19.648Z",
+  "lastDeep": "2026-11-29T10:21:19.648Z",
   "events": [
+    {
+      "id": 22763,
+      "url": "https://makestar.co/event/22763",
+      "type": "MEET&CALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "CHAERYEONG(ITZY) <Lovesick> SPECIAL OFFLINE & VIDEO CALL EVENT IN BEIJING",
+      "titleEn": "CHAERYEONG(ITZY) <Lovesick> SPECIAL OFFLINE & VIDEO CALL EVENT IN BEIJING",
+      "album": "미니 1집 [Lovesick]",
+      "albumEn": "1st Mini Album [Lovesick]",
+      "artist": "채령",
+      "artistEn": "CHAERYEONG",
+      "releaseDate": "2026-11-09",
+      "from": "2026.11.29",
+      "to": "2026.12.03",
+      "startAt": "2026-11-29T16:00:00+09:00",
+      "endAt": "2026-12-03T00:59:59.999999+09:00",
+      "dday": 4,
+      "closing": false,
+      "winnerAt": "2026.12.03",
+      "productId": 11148,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11148_CHAERYEONG_8_Banner_thumb.jpg_2026-11-27_101604056774.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11148_CHAERYEONG_8_Banner_thumb.jpg_2026-11-27_101604056774_thumb.jpeg"
+      }
+    },
     {
       "id": 22743,
       "url": "https://makestar.co/event/22743",
@@ -227,8 +253,8 @@
       "to": "2026.12.01",
       "startAt": "2026-11-11T18:00:00+09:00",
       "endAt": "2026-12-01T17:59:59.999999+09:00",
-      "dday": 3,
-      "closing": false,
+      "dday": 2,
+      "closing": true,
       "winnerAt": null,
       "productId": 11320,
       "image": {
