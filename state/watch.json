@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-11-29T10:21:19.648Z",
-  "lastDeep": "2026-11-29T10:21:19.648Z",
+  "checkedAt": "2026-11-29T18:48:29.447Z",
+  "lastDeep": "2026-11-29T18:48:29.447Z",
   "events": [
     {
       "id": 22763,
@@ -19,39 +19,13 @@
       "to": "2026.12.03",
       "startAt": "2026-11-29T16:00:00+09:00",
       "endAt": "2026-12-03T00:59:59.999999+09:00",
-      "dday": 4,
+      "dday": 3,
       "closing": false,
       "winnerAt": "2026.12.03",
       "productId": 11148,
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11148_CHAERYEONG_8_Banner_thumb.jpg_2026-11-27_101604056774.jpg",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11148_CHAERYEONG_8_Banner_thumb.jpg_2026-11-27_101604056774_thumb.jpeg"
-      }
-    },
-    {
-      "id": 22743,
-      "url": "https://makestar.co/event/22743",
-      "type": "MEET&CALL",
-      "label": "영상통화 팬사인회",
-      "fansign": true,
-      "title": "AHOF (아홉) 미니 3집 [RUN TO YOU] MEET&CALL EVENT PART.3",
-      "titleEn": "AHOF (아홉) The 3rd Mini Album [RUN TO YOU] MEET&CALL EVENT PART.3",
-      "album": "미니 3집 [RUN TO YOU]",
-      "albumEn": "3rd Mini Album [RUN TO YOU]",
-      "artist": "아홉",
-      "artistEn": "AHOF",
-      "releaseDate": "2026-07-08",
-      "from": "2026.11.27",
-      "to": "2026.11.29",
-      "startAt": "2026-11-27T15:00:00+09:00",
-      "endAt": "2026-11-29T23:59:59.999999+09:00",
-      "dday": 1,
-      "closing": true,
-      "winnerAt": "2026.11.30",
-      "productId": 10797,
-      "image": {
-        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10797_AHOF_4_banner_sub.png_2026-11-26_121426125879.png",
-        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10797_AHOF_4_banner_sub.png_2026-11-26_121426125879_thumb.jpeg"
       }
     },
     {
@@ -71,7 +45,7 @@
       "to": "2026.12.13",
       "startAt": "2026-11-23T15:00:00+09:00",
       "endAt": "2026-12-13T23:59:59.999999+09:00",
-      "dday": 15,
+      "dday": 14,
       "closing": false,
       "winnerAt": null,
       "productId": 11390,
@@ -97,39 +71,13 @@
       "to": "2026.12.23",
       "startAt": "2026-11-23T15:00:00+09:00",
       "endAt": "2026-12-23T23:59:59.999999+09:00",
-      "dday": 25,
+      "dday": 24,
       "closing": false,
       "winnerAt": null,
       "productId": 11193,
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11193_ERIC_1_Banner_Thumb.jpg_2026-11-23_115510159519.jpg",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11193_ERIC_1_Banner_Thumb.jpg_2026-11-23_115510159519_thumb.jpeg"
-      }
-    },
-    {
-      "id": 22474,
-      "url": "https://makestar.co/event/22474",
-      "type": "VIDEOCALL",
-      "label": "영상통화 팬사인회",
-      "fansign": true,
-      "title": "TRENDZ : VIDEO CALL EVENT",
-      "titleEn": "TRENDZ : VIDEO CALL EVENT",
-      "album": "TRENDZ : VIDEO CALL EVENT",
-      "albumEn": "TRENDZ : VIDEO CALL EVENT",
-      "artist": "트렌드지",
-      "artistEn": "TRENDZ",
-      "releaseDate": "2026-11-18",
-      "from": "2026.11.27",
-      "to": "2026.11.29",
-      "startAt": "2026-11-27T15:00:00+09:00",
-      "endAt": "2026-11-29T23:59:59.999999+09:00",
-      "dday": 1,
-      "closing": true,
-      "winnerAt": "2026.11.30",
-      "productId": 11374,
-      "image": {
-        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11374_TRENDZ_1_Banner_Sub.jpg_2026-11-24_143132149307.jpg",
-        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11374_TRENDZ_1_Banner_Sub.jpg_2026-11-24_143132149307_thumb.jpeg"
       }
     },
     {
@@ -149,65 +97,13 @@
       "to": "2026.12.10",
       "startAt": "2026-11-23T11:00:00+09:00",
       "endAt": "2026-12-10T23:59:59.999999+09:00",
-      "dday": 12,
+      "dday": 11,
       "closing": false,
       "winnerAt": null,
       "productId": 11373,
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11373_MW_MEU_1_banner_sub.png_2026-11-20_190149966903.png",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11373_MW_MEU_1_banner_sub.png_2026-11-20_190149966903_thumb.jpeg"
-      }
-    },
-    {
-      "id": 22461,
-      "url": "https://makestar.co/event/22461",
-      "type": "MEET&CALL",
-      "label": "영상통화 팬사인회",
-      "fansign": true,
-      "title": "NouerA 4th Mini Album [.exe] (POCAALBUM) LAST 1:1 SPECIAL OFFLINE & MEET & CALL EVENT",
-      "titleEn": "NouerA 4th Mini Album [.exe] (POCAALBUM) LAST 1:1 SPECIAL OFFLINE & MEET & CALL EVENT",
-      "album": "4th Mini Album [.exe]",
-      "albumEn": "4th Mini Album [.exe] ",
-      "artist": "누에라",
-      "artistEn": "NouerA",
-      "releaseDate": "2026-07-27",
-      "from": "2026.11.27",
-      "to": "2026.11.29",
-      "startAt": "2026-11-27T15:00:00+09:00",
-      "endAt": "2026-11-29T23:59:59.999999+09:00",
-      "dday": 1,
-      "closing": true,
-      "winnerAt": "2026.11.30",
-      "productId": 10867,
-      "image": {
-        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10867_NOUERA_19_Banner_Sub.jpg_2026-10-23_174036754543.jpg",
-        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10867_NOUERA_19_Banner_Sub.jpg_2026-10-23_174036754543_thumb.jpeg"
-      }
-    },
-    {
-      "id": 22448,
-      "url": "https://makestar.co/event/22448",
-      "type": "PHOTO EVENT",
-      "label": "PHOTO EVENT",
-      "fansign": false,
-      "title": "XngHan&Xoul The 1st Mini Album [Glow] 1:1 PHOTO EVENT IN TAIPEI",
-      "titleEn": "XngHan&Xoul The 1st Mini Album [Glow] 1:1 PHOTO EVENT IN TAIPEI",
-      "album": "미니 1집 [Glow] ",
-      "albumEn": "1st Mini Album [Glow]",
-      "artist": "XngHan&Xoul",
-      "artistEn": "XngHan&Xoul",
-      "releaseDate": "2026-04-27",
-      "from": "2026.11.26",
-      "to": "2026.11.29",
-      "startAt": "2026-11-26T18:00:00+09:00",
-      "endAt": "2026-11-29T23:59:59.999999+09:00",
-      "dday": 1,
-      "closing": true,
-      "winnerAt": "2026.11.30",
-      "productId": 10501,
-      "image": {
-        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10501_XNGHAN%26XOUL_36_Banner_thumb.jpg_2026-11-24_142039147163.jpg",
-        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10501_XNGHANXOUL_36_Banner_thumb.jpg_2026-11-24_142039147163_thumb.jpeg"
       }
     },
     {
@@ -227,8 +123,8 @@
       "to": "2026.12.02",
       "startAt": "2026-11-25T12:00:00+09:00",
       "endAt": "2026-12-02T00:59:59.999999+09:00",
-      "dday": 3,
-      "closing": false,
+      "dday": 2,
+      "closing": true,
       "winnerAt": "2026.12.04",
       "productId": 11238,
       "image": {
@@ -279,7 +175,7 @@
       "to": "2026.12.03",
       "startAt": "2026-11-06T11:00:00+09:00",
       "endAt": "2026-12-03T23:59:59.999999+09:00",
-      "dday": 5,
+      "dday": 4,
       "closing": false,
       "winnerAt": null,
       "productId": 11293,
@@ -305,7 +201,7 @@
       "to": "2026.12.17",
       "startAt": "2026-10-27T14:00:00+09:00",
       "endAt": "2026-12-17T23:59:59.999999+09:00",
-      "dday": 19,
+      "dday": 18,
       "closing": false,
       "winnerAt": null,
       "productId": 11246,
@@ -331,7 +227,7 @@
       "to": "2026.12.17",
       "startAt": "2026-10-23T14:00:00+09:00",
       "endAt": "2026-12-17T23:59:59.999999+09:00",
-      "dday": 19,
+      "dday": 18,
       "closing": false,
       "winnerAt": null,
       "productId": 11245,
@@ -357,7 +253,7 @@
       "to": "2026.12.17",
       "startAt": "2026-10-23T14:00:00+09:00",
       "endAt": "2026-12-17T23:59:59.999999+09:00",
-      "dday": 19,
+      "dday": 18,
       "closing": false,
       "winnerAt": null,
       "productId": 11244,
@@ -448,11 +344,6 @@
       "key": "AKB48｜64th Single「恋 詰んじゃった」 Standard",
       "artist": "AKB48",
       "album": "64th Single「恋 詰んじゃった」 Standard"
-    },
-    {
-      "key": "JISOO｜CLICK",
-      "artist": "JISOO",
-      "album": "CLICK"
     },
     {
       "key": "Santos Bravos｜GENESIS Vinyl Standard Edition",
