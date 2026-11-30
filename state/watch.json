@@ -1,7 +1,85 @@
 {
-  "checkedAt": "2026-11-30T01:05:48.981Z",
-  "lastDeep": "2026-11-30T01:05:48.981Z",
+  "checkedAt": "2026-11-30T09:51:02.071Z",
+  "lastDeep": "2026-11-30T09:51:02.071Z",
   "events": [
+    {
+      "id": 22835,
+      "url": "https://makestar.co/event/22835",
+      "type": "FANSIGN",
+      "label": "대면 팬사인회",
+      "fansign": true,
+      "title": "EXO-KASE 미니 1집 ‘Waking Up The City’ 발매기념 대면 사인회 이벤트",
+      "titleEn": "EXO-KASE The 1st Mini Album 'Waking Up The City' FANSIGN EVENT",
+      "album": "미니 1집 [Waking Up The City]",
+      "albumEn": "1st Mini Album [Waking Up The City]",
+      "artist": "EXO-KASE",
+      "artistEn": "EXO-KASE",
+      "releaseDate": "2026-12-01",
+      "from": "2026.11.30",
+      "to": "2026.12.02",
+      "startAt": "2026-11-30T18:00:00+09:00",
+      "endAt": "2026-12-02T17:59:59.999999+09:00",
+      "dday": 2,
+      "closing": true,
+      "winnerAt": "2026.12.02",
+      "productId": 11320,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11320_EXO-KASE_4_Banner_thumb.jpg_2026-11-30_110057780551.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11320_EXO-KASE_4_Banner_thumb.jpg_2026-11-30_110057780551_thumb.jpeg"
+      }
+    },
+    {
+      "id": 22785,
+      "url": "https://makestar.co/event/22785",
+      "type": "VIDEOCALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "MW:MEU(뮤) 2027 Season’s Greetings [Magical World☆MEU!] PRE-ORDER VIDEO CALL EVENT",
+      "titleEn": "MW:MEU(뮤) 2027 Season’s Greetings [Magical World☆MEU!] PRE-ORDER VIDEO CALL EVENT",
+      "album": "2027 Season’s Greetings [Magical World☆MEU!]",
+      "albumEn": "2027 Season’s Greetings [Magical World☆MEU!]",
+      "artist": "뮤",
+      "artistEn": "MW:MEU",
+      "releaseDate": "2026-12-11",
+      "from": "2026.11.30",
+      "to": "2026.12.02",
+      "startAt": "2026-11-30T18:00:00+09:00",
+      "endAt": "2026-12-02T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.03",
+      "productId": 11486,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11486_MW%3BMEU_2_banner_sub.png_2026-11-27_151724984231.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11486_MWMEU_2_banner_sub.png_2026-11-27_151724984231_thumb.jpeg"
+      }
+    },
+    {
+      "id": 22784,
+      "url": "https://makestar.co/event/22784",
+      "type": "PHOTOCARD",
+      "label": "예약 특전 포토카드",
+      "fansign": false,
+      "title": "MW:MEU(뮤) 2027 Season’s Greetings [Magical World☆MEU!] PRE-ORDER PHOTOCARD EVENT",
+      "titleEn": "MW:MEU(뮤) 2027 Season’s Greetings [Magical World☆MEU!] PRE-ORDER PHOTOCARD EVENT",
+      "album": "2027 Season’s Greetings [Magical World☆MEU!]",
+      "albumEn": "2027 Season’s Greetings [Magical World☆MEU!]",
+      "artist": "뮤",
+      "artistEn": "MW:MEU",
+      "releaseDate": "2026-12-11",
+      "from": "2026.11.30",
+      "to": "2026.12.10",
+      "startAt": "2026-11-30T11:00:00+09:00",
+      "endAt": "2026-12-10T23:59:59.999999+09:00",
+      "dday": 11,
+      "closing": false,
+      "winnerAt": null,
+      "productId": 11486,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11486_MW%3BMEU_1_banner_sub.png_2026-11-27_151558991659.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11486_MWMEU_1_banner_sub.png_2026-11-27_151558991659_thumb.jpeg"
+      }
+    },
     {
       "id": 22763,
       "url": "https://makestar.co/event/22763",
@@ -29,6 +107,84 @@
       }
     },
     {
+      "id": 22669,
+      "url": "https://makestar.co/event/22669",
+      "type": "VIDEOCALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "KickFlip The 5th Mini Album 'KICK OFF THE WALL Pt. 1' Video Call Event",
+      "titleEn": "KickFlip The 5th Mini Album 'KICK OFF THE WALL Pt. 1' Video Call Event",
+      "album": "미니 5집 [KICK OFF THE WALL Pt.1]",
+      "albumEn": "5th Mini Album [KICK OFF THE WALL Pt.1]",
+      "artist": "킥플립",
+      "artistEn": "KickFlip",
+      "releaseDate": "2026-10-06",
+      "from": "2026.11.30",
+      "to": "2026.12.02",
+      "startAt": "2026-11-30T15:00:00+09:00",
+      "endAt": "2026-12-02T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.03",
+      "productId": 11062,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11062_KICKFLIP_16_banner_sub.jpg_2026-11-25_183819682067.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11062_KICKFLIP_16_banner_sub.jpg_2026-11-25_183819682067_thumb.jpeg"
+      }
+    },
+    {
+      "id": 22582,
+      "url": "https://makestar.co/event/22582",
+      "type": "VIDEOCALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "NCT 127 정규 7집 'BLINGY' 발매기념 VIDEO CALL EVENT",
+      "titleEn": "NCT 127 The 7th Album 'BLINGY' VIDEO CALL EVENT",
+      "album": "정규 7집 [BLINGY]",
+      "albumEn": "7th Full Album [BLINGY]",
+      "artist": "NCT 127",
+      "artistEn": "NCT 127",
+      "releaseDate": "2026-08-24",
+      "from": "2026.11.30",
+      "to": "2026.12.02",
+      "startAt": "2026-11-30T18:00:00+09:00",
+      "endAt": "2026-12-02T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.03",
+      "productId": 10940,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10940_NCT_127_14_Sub.png_2026-11-25_162600141070.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10940_NCT_127_14_Sub.png_2026-11-25_162600141070_thumb.jpeg"
+      }
+    },
+    {
+      "id": 22525,
+      "url": "https://makestar.co/event/22525",
+      "type": "FANSIGN&PHOTO EVENT",
+      "label": "FANSIGN&PHOTO EVENT",
+      "fansign": false,
+      "title": "NEXZ The 4th Mini Album <SAUCIN’> FANSIGN&PHOTO EVENT IN TOKYO",
+      "titleEn": "NEXZ The 4th Mini Album <SAUCIN’> FANSIGN&PHOTO EVENT IN TOKYO",
+      "album": "미니 4집 [SAUCIN']",
+      "albumEn": "4th Mini Album [SAUCIN']",
+      "artist": "넥스지",
+      "artistEn": "NEXZ",
+      "releaseDate": "2026-08-24",
+      "from": "2026.11.30",
+      "to": "2026.12.02",
+      "startAt": "2026-11-30T15:00:00+09:00",
+      "endAt": "2026-12-02T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.03",
+      "productId": 10965,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10965_NEXZ_22_banner_Sub.jpg_2026-11-26_172259605602.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10965_NEXZ_22_banner_Sub.jpg_2026-11-26_172259605602_thumb.jpeg"
+      }
+    },
+    {
       "id": 22520,
       "url": "https://makestar.co/event/22520",
       "type": "PHOTOCARD",
@@ -52,6 +208,32 @@
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11390_KIM_JI_WOONG_1_Banner_Sub.jpg_2026-11-20_184318682025.jpg",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11390_KIM_JI_WOONG_1_Banner_Sub.jpg_2026-11-20_184318682025_thumb.jpeg"
+      }
+    },
+    {
+      "id": 22507,
+      "url": "https://makestar.co/event/22507",
+      "type": "ONLINE PHOTO&CALL",
+      "label": "ONLINE PHOTO&CALL",
+      "fansign": false,
+      "title": "샤오쥔 미니 1집 ‘Hey, Somebody’ 발매기념 1:1 ONLINE PHOTO&CALL EVENT",
+      "titleEn": "XIAOJUN The 1st Mini Album 'Hey, Somebody' 1:1 Online Photo&Call Event",
+      "album": "미니 1집 [Hey, Somebody]",
+      "albumEn": "1st Mini Album [Hey, Somebody]",
+      "artist": "샤오쥔",
+      "artistEn": "XIAOJUN",
+      "releaseDate": "2026-10-26",
+      "from": "2026.11.30",
+      "to": "2026.12.02",
+      "startAt": "2026-11-30T18:00:00+09:00",
+      "endAt": "2026-12-02T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.03",
+      "productId": 11167,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11167_XIAOJUN_8_Banner_sub.png_2026-11-23_102135440889.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11167_XIAOJUN_8_Banner_sub.png_2026-11-23_102135440889_thumb.jpeg"
       }
     },
     {
@@ -149,7 +331,7 @@
       "to": "2026.12.01",
       "startAt": "2026-11-11T18:00:00+09:00",
       "endAt": "2026-12-01T17:59:59.999999+09:00",
-      "dday": 2,
+      "dday": 1,
       "closing": true,
       "winnerAt": null,
       "productId": 11320,
@@ -290,6 +472,11 @@
     }
   ],
   "albums": [
+    {
+      "key": "Girls' Generation｜The 4th Album (SMART ALBUM)",
+      "artist": "Girls' Generation",
+      "album": "The 4th Album (SMART ALBUM)"
+    },
     {
       "key": "WINNER｜PAGE 2",
       "artist": "WINNER",
