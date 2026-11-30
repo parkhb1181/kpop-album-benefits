@@ -1,5 +1,5 @@
 {
-  "stamp": "2026. 11. 30. 03:48:55",
+  "stamp": "2026. 11. 30. 18:25:06",
   "albums": [
     {
       "artistId": 38,
@@ -12,17 +12,40 @@
       "artist": "WINNER",
       "slug": "winner-page-2",
       "versions": 7,
-      "retailers": 6,
+      "retailers": 7,
       "benefitCount": 2,
       "soldCount": 2,
       "eventCount": 0,
       "fansignCount": 0,
       "nextDeadline": null,
-      "rowCount": 29,
+      "rowCount": 31,
       "artistKo": "강승윤",
       "artistDisplay": "강승윤(WINNER)",
       "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2025/10/27/ASzVif.png",
       "cover": "https://media.ktown4u.com/products/resize/thumbnail/2025/10/27/ASzVif.png"
+    },
+    {
+      "artistId": 134,
+      "artistEn": "Girls' Generation",
+      "album": "The 4th Album (SMART ALBUM)",
+      "skuCount": 1,
+      "benefit": true,
+      "deliveryDate": "2026-12-04",
+      "weversePriceMin": 14700,
+      "artist": "Girls' Generation",
+      "slug": "girls-generation-the-4th-album-smart-album",
+      "versions": 1,
+      "retailers": 1,
+      "benefitCount": 1,
+      "soldCount": 2,
+      "eventCount": 0,
+      "fansignCount": 0,
+      "nextDeadline": null,
+      "rowCount": 3,
+      "artistKo": null,
+      "artistDisplay": "Girls' Generation",
+      "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2026/10/12/AkIDCX.png",
+      "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/10/12/AkIDCX.png"
     },
     {
       "artistId": 164,
@@ -43,7 +66,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-23T18:00:00+09:00",
-        "rough": "23일 14시간"
+        "rough": "22일 23시간"
       },
       "rowCount": 32,
       "artistKo": "규현",
@@ -70,9 +93,9 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-10T00:00:00+09:00",
-        "rough": "9일 20시간"
+        "rough": "9일 5시간"
       },
-      "rowCount": 20,
+      "rowCount": 21,
       "artistKo": null,
       "artistDisplay": "LNGSHOT",
       "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2026/10/12/1Yunhj.jpg",
@@ -102,6 +125,60 @@
       "cover": "https://media.ktown4u.com/products/resize/thumbnail/2025/04/07/1W82nZ.jpg"
     },
     {
+      "artistId": 267,
+      "artistEn": "Santos Bravos",
+      "album": "GENESIS Vinyl Standard Edition",
+      "skuCount": 1,
+      "benefit": false,
+      "deliveryDate": "2027-02-19",
+      "weversePriceMin": 44323,
+      "artist": "Santos Bravos",
+      "slug": "santos-bravos-genesis-vinyl-standard-edition",
+      "versions": 2,
+      "retailers": 2,
+      "benefitCount": 0,
+      "soldCount": 0,
+      "eventCount": 0,
+      "fansignCount": 0,
+      "nextDeadline": {
+        "label": "예약 배송 시작",
+        "at": "2027-02-19T17:13:00+09:00",
+        "rough": "80일 22시간"
+      },
+      "rowCount": 3,
+      "artistKo": null,
+      "artistDisplay": "Santos Bravos",
+      "ogImage": "https://image.aladin.co.kr/product/40840/80/cover150/c552939058_1.jpg",
+      "cover": "https://image.aladin.co.kr/product/40840/80/cover150/c552939058_1.jpg"
+    },
+    {
+      "artistId": 267,
+      "artistEn": "Santos Bravos",
+      "album": "GENESIS CD Standard Edition",
+      "skuCount": 1,
+      "benefit": false,
+      "deliveryDate": "2027-02-19",
+      "weversePriceMin": 27813,
+      "artist": "Santos Bravos",
+      "slug": "santos-bravos-genesis-cd-standard-edition",
+      "versions": 2,
+      "retailers": 2,
+      "benefitCount": 0,
+      "soldCount": 0,
+      "eventCount": 0,
+      "fansignCount": 0,
+      "nextDeadline": {
+        "label": "예약 배송 시작",
+        "at": "2027-02-19T17:13:00+09:00",
+        "rough": "80일 22시간"
+      },
+      "rowCount": 3,
+      "artistKo": null,
+      "artistDisplay": "Santos Bravos",
+      "ogImage": "https://image.aladin.co.kr/product/40840/80/cover150/c552939058_1.jpg",
+      "cover": "https://image.aladin.co.kr/product/40840/80/cover150/c552939058_1.jpg"
+    },
+    {
       "artistId": 75,
       "artistEn": "&TEAM",
       "album": "'Mark on Me' Trailer Photobook Edition",
@@ -120,7 +197,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-12T17:08:00+09:00",
-        "rough": "74일 13시간"
+        "rough": "73일 22시간"
       },
       "rowCount": 2,
       "artistKo": null,
@@ -265,60 +342,6 @@
       "artistDisplay": "AKB48",
       "ogImage": "https://cdn-contents.weverseshop.io/public/shop/baec989cdcbcc30388ca124384eab818.png",
       "cover": "https://cdn-contents.weverseshop.io/public/shop/baec989cdcbcc30388ca124384eab818.png"
-    },
-    {
-      "artistId": 267,
-      "artistEn": "Santos Bravos",
-      "album": "GENESIS Vinyl Standard Edition",
-      "skuCount": 1,
-      "benefit": false,
-      "deliveryDate": "2027-02-19",
-      "weversePriceMin": 44323,
-      "artist": "Santos Bravos",
-      "slug": "santos-bravos-genesis-vinyl-standard-edition",
-      "versions": 1,
-      "retailers": 1,
-      "benefitCount": 0,
-      "soldCount": 0,
-      "eventCount": 0,
-      "fansignCount": 0,
-      "nextDeadline": {
-        "label": "예약 배송 시작",
-        "at": "2027-02-19T17:13:00+09:00",
-        "rough": "81일 13시간"
-      },
-      "rowCount": 1,
-      "artistKo": null,
-      "artistDisplay": "Santos Bravos",
-      "ogImage": "https://cdn-contents.weverseshop.io/public/shop/9ad7bb567eeaa170a3819a081e17d12d.jpg",
-      "cover": "https://cdn-contents.weverseshop.io/public/shop/9ad7bb567eeaa170a3819a081e17d12d.jpg"
-    },
-    {
-      "artistId": 267,
-      "artistEn": "Santos Bravos",
-      "album": "GENESIS CD Standard Edition",
-      "skuCount": 1,
-      "benefit": false,
-      "deliveryDate": "2027-02-19",
-      "weversePriceMin": 27813,
-      "artist": "Santos Bravos",
-      "slug": "santos-bravos-genesis-cd-standard-edition",
-      "versions": 1,
-      "retailers": 1,
-      "benefitCount": 0,
-      "soldCount": 0,
-      "eventCount": 0,
-      "fansignCount": 0,
-      "nextDeadline": {
-        "label": "예약 배송 시작",
-        "at": "2027-02-19T17:13:00+09:00",
-        "rough": "81일 13시간"
-      },
-      "rowCount": 1,
-      "artistKo": null,
-      "artistDisplay": "Santos Bravos",
-      "ogImage": "https://cdn-contents.weverseshop.io/public/shop/a32e637705d2d529d12256fd2ebebefb.jpg",
-      "cover": "https://cdn-contents.weverseshop.io/public/shop/a32e637705d2d529d12256fd2ebebefb.jpg"
     },
     {
       "artistId": 25,
