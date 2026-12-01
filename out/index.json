@@ -1,5 +1,5 @@
 {
-  "stamp": "2026. 12. 1. 20:47:45",
+  "stamp": "2026. 12. 2. 02:04:05",
   "albums": [
     {
       "artistId": 38,
@@ -43,7 +43,7 @@
       "nextDeadline": {
         "label": "대면 팬사인회 응모 마감",
         "at": "2026-12-02T17:59:59.999999+09:00",
-        "rough": "21시간 11분"
+        "rough": "15시간 55분"
       },
       "rowCount": 27,
       "artistKo": "엑소-카이세훈(EXO-KASE)",
@@ -70,7 +70,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-10T00:00:00+09:00",
-        "rough": "8일 3시간"
+        "rough": "7일 21시간"
       },
       "rowCount": 21,
       "artistKo": null,
@@ -120,7 +120,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-19T17:13:00+09:00",
-        "rough": "79일 20시간"
+        "rough": "79일 15시간"
       },
       "rowCount": 3,
       "artistKo": null,
@@ -147,7 +147,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-19T17:13:00+09:00",
-        "rough": "79일 20시간"
+        "rough": "79일 15시간"
       },
       "rowCount": 3,
       "artistKo": null,
@@ -174,7 +174,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-12T17:08:00+09:00",
-        "rough": "72일 20시간"
+        "rough": "72일 15시간"
       },
       "rowCount": 2,
       "artistKo": null,
