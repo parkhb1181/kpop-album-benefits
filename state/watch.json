@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-11-30T23:12:53.540Z",
-  "lastDeep": "2026-11-30T23:12:53.540Z",
+  "checkedAt": "2026-12-01T11:47:16.903Z",
+  "lastDeep": "2026-12-01T11:47:16.903Z",
   "events": [
     {
       "id": 22835,
@@ -19,7 +19,7 @@
       "to": "2026.12.02",
       "startAt": "2026-11-30T18:00:00+09:00",
       "endAt": "2026-12-02T17:59:59.999999+09:00",
-      "dday": 2,
+      "dday": 1,
       "closing": true,
       "winnerAt": "2026.12.02",
       "productId": 11320,
@@ -78,6 +78,58 @@
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11486_MW%3BMEU_1_banner_sub.png_2026-11-27_151558991659.png",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11486_MWMEU_1_banner_sub.png_2026-11-27_151558991659_thumb.jpeg"
+      }
+    },
+    {
+      "id": 22768,
+      "url": "https://makestar.co/event/22768",
+      "type": "MEET&CALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "AND2BLE 2nd Mini Album ‘Sequence 02: Attraction’ MEET&CALL EVENT IN SHENZHEN",
+      "titleEn": "AND2BLE 2nd Mini Album ‘Sequence 02: Attraction’ MEET&CALL EVENT IN SHENZHEN",
+      "album": "미니 2집 [Sequence 02: Attraction]",
+      "albumEn": "2ND MINI ALBUM [Sequence 02: Attraction]",
+      "artist": "앤더블",
+      "artistEn": "AND2BLE",
+      "releaseDate": "2026-10-27",
+      "from": "2026.12.01",
+      "to": "2026.12.05",
+      "startAt": "2026-12-01T15:00:00+09:00",
+      "endAt": "2026-12-05T00:59:59.999999+09:00",
+      "dday": 4,
+      "closing": false,
+      "winnerAt": "2026.12.07",
+      "productId": 11158,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11158_AND2BLE_8_Banner_Sub.jpg_2026-11-27_160027338286.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11158_AND2BLE_8_Banner_Sub.jpg_2026-11-27_160027338286_thumb.jpeg"
+      }
+    },
+    {
+      "id": 22766,
+      "url": "https://makestar.co/event/22766",
+      "type": "MEET&CALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "WENDY The 4th Mini Album [Gleam Hour] MEET&CALL EVENT",
+      "titleEn": "WENDY The 4th Mini Album [Gleam Hour] MEET&CALL EVENT",
+      "album": "The 4th Mini Album [Gleam Hour]",
+      "albumEn": "The 4th Mini Album [Gleam Hour]",
+      "artist": "웬디",
+      "artistEn": "WENDY",
+      "releaseDate": "2026-11-23",
+      "from": "2026.12.01",
+      "to": "2026.12.03",
+      "startAt": "2026-12-01T12:00:00+09:00",
+      "endAt": "2026-12-03T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.04",
+      "productId": 11300,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11300_WENDY_2_Banner_thumb.jpg_2026-11-26_145121695945.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11300_WENDY_2_Banner_thumb.jpg_2026-11-26_145121695945_thumb.jpeg"
       }
     },
     {
@@ -315,32 +367,6 @@
       }
     },
     {
-      "id": 22112,
-      "url": "https://makestar.co/event/22112",
-      "type": "PHOTOCARD",
-      "label": "예약 특전 포토카드",
-      "fansign": false,
-      "title": "EXO-KASE 미니 1집 ‘Waking Up The City’ 발매기념 특전 증정 이벤트",
-      "titleEn": "EXO-KASE 1st Mini Album 'Waking Up The City' SPECIAL GIVEAWAY EVENT",
-      "album": "미니 1집 [Waking Up The City]",
-      "albumEn": "1st Mini Album [Waking Up The City]",
-      "artist": "EXO-KASE",
-      "artistEn": "EXO-KASE",
-      "releaseDate": "2026-12-01",
-      "from": "2026.11.11",
-      "to": "2026.12.01",
-      "startAt": "2026-11-11T18:00:00+09:00",
-      "endAt": "2026-12-01T17:59:59.999999+09:00",
-      "dday": 1,
-      "closing": true,
-      "winnerAt": null,
-      "productId": 11320,
-      "image": {
-        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11320_EXO-KASE_1_Banner_thumb.jpg_2026-11-11_115002433232.jpg",
-        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11320_EXO-KASE_1_Banner_thumb.jpg_2026-11-11_115002433232_thumb.jpeg"
-      }
-    },
-    {
       "id": 21966,
       "url": "https://makestar.co/event/21966",
       "type": "PHOTOCARD",
@@ -473,19 +499,14 @@
   ],
   "albums": [
     {
-      "key": "Girls' Generation｜The 4th Album (SMART ALBUM)",
-      "artist": "Girls' Generation",
-      "album": "The 4th Album (SMART ALBUM)"
+      "key": "EXO｜Waking Up The City",
+      "artist": "EXO",
+      "album": "Waking Up The City"
     },
     {
       "key": "WINNER｜PAGE 2",
       "artist": "WINNER",
       "album": "PAGE 2"
-    },
-    {
-      "key": "EXO｜Waking Up The City",
-      "artist": "EXO",
-      "album": "Waking Up The City"
     },
     {
       "key": "&TEAM｜'Mark on Me' Trailer Photobook Edition",
@@ -496,11 +517,6 @@
       "key": "Hebi｜1st Mini Album 'Chroma'",
       "artist": "Hebi",
       "album": "1st Mini Album 'Chroma'"
-    },
-    {
-      "key": "KYUHYUN｜CONTINUE",
-      "artist": "KYUHYUN",
-      "album": "CONTINUE"
     },
     {
       "key": "AKB48｜10th Album 「なんてったってAKB48」 Standard Edition",
