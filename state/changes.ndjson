@@ -1070,3 +1070,10 @@
 {"at":"2026-12-01T11:47:16.903Z","type":"event.gone","label":"예약 특전 포토카드","artist":"EXO-KASE","album":"미니 1집 [Waking Up The City]","id":22112}
 {"at":"2026-12-01T11:47:16.903Z","type":"album.gone","artist":"Girls' Generation","album":"The 4th Album (SMART ALBUM)"}
 {"at":"2026-12-01T11:47:16.903Z","type":"album.gone","artist":"KYUHYUN","album":"CONTINUE"}
+{"at":"2026-12-02T10:04:53.413Z","type":"event.new","label":"예약 특전 포토카드","artist":"김재중","album":"2027 SEASON’S GREETINGS [UNFREEZE CLUB]","id":22787,"url":"https://makestar.co/event/22787","endAt":"2026-12-06T23:59:59.999999+09:00"}
+{"at":"2026-12-02T10:04:53.413Z","type":"event.new","label":"FANSIGN&GAME EVENT","artist":"민호","album":"미니 2집 [Make it hot]","id":22769,"url":"https://makestar.co/event/22769","endAt":"2026-12-06T23:59:59.999999+09:00"}
+{"at":"2026-12-02T10:04:53.413Z","type":"event.new","label":"ONLINE PHOTO&CALL","artist":"넥스지","album":"미니 4집 [SAUCIN']","id":22516,"url":"https://makestar.co/event/22516","endAt":"2026-12-04T23:59:59.999999+09:00"}
+{"at":"2026-12-02T10:04:53.413Z","type":"event.new","label":"ONLINE PHOTO&CALL","artist":"오드유스","album":"3rd Single [can't go back]","id":22482,"url":"https://makestar.co/event/22482","endAt":"2026-12-04T23:59:59.999999+09:00"}
+{"at":"2026-12-02T10:04:53.413Z","type":"event.new","label":"SPECIAL EVENT","artist":"성한빈","album":"미니1집 [DEAD:ALIVE]","id":22225,"url":"https://makestar.co/event/22225","endAt":"2026-12-03T23:59:59.999999+09:00"}
+{"at":"2026-12-02T10:04:53.413Z","type":"event.gone","label":"대면 팬사인회","artist":"EXO-KASE","album":"미니 1집 [Waking Up The City]","id":22835}
+{"at":"2026-12-02T10:04:53.413Z","type":"event.gone","label":"영상통화 팬사인회","artist":"엔하이픈","album":"[THE SIN : PARALLEL WORLD]","id":22232}
