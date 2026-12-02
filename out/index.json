@@ -1,5 +1,5 @@
 {
-  "stamp": "2026. 12. 2. 19:05:20",
+  "stamp": "2026. 12. 3. 07:30:52",
   "albums": [
     {
       "artistId": 38,
@@ -43,7 +43,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-07T18:00:00+09:00",
-        "rough": "4일 22시간"
+        "rough": "4일 10시간"
       },
       "rowCount": 25,
       "artistKo": "엑소-카이세훈(EXO-KASE)",
@@ -70,9 +70,9 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-10T00:00:00+09:00",
-        "rough": "7일 4시간"
+        "rough": "6일 16시간"
       },
-      "rowCount": 21,
+      "rowCount": 20,
       "artistKo": null,
       "artistDisplay": "LNGSHOT",
       "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2026/10/12/1Yunhj.jpg",
@@ -120,7 +120,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-19T17:13:00+09:00",
-        "rough": "78일 22시간"
+        "rough": "78일 9시간"
       },
       "rowCount": 3,
       "artistKo": null,
@@ -147,7 +147,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-19T17:13:00+09:00",
-        "rough": "78일 22시간"
+        "rough": "78일 9시간"
       },
       "rowCount": 3,
       "artistKo": null,
@@ -174,7 +174,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-12T17:08:00+09:00",
-        "rough": "71일 22시간"
+        "rough": "71일 9시간"
       },
       "rowCount": 2,
       "artistKo": null,
