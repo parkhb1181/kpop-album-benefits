@@ -1,5 +1,5 @@
 {
-  "stamp": "2026. 12. 2. 02:04:05",
+  "stamp": "2026. 12. 2. 19:05:20",
   "albums": [
     {
       "artistId": 38,
@@ -34,21 +34,21 @@
       "weversePriceMin": 14800,
       "artist": "EXO",
       "slug": "exo-waking-up-the-city",
-      "versions": 7,
+      "versions": 6,
       "retailers": 6,
       "benefitCount": 1,
       "soldCount": 3,
-      "eventCount": 1,
-      "fansignCount": 1,
+      "eventCount": 0,
+      "fansignCount": 0,
       "nextDeadline": {
-        "label": "대면 팬사인회 응모 마감",
-        "at": "2026-12-02T17:59:59.999999+09:00",
-        "rough": "15시간 55분"
+        "label": "예약 배송 시작",
+        "at": "2026-12-07T18:00:00+09:00",
+        "rough": "4일 22시간"
       },
-      "rowCount": 27,
+      "rowCount": 25,
       "artistKo": "엑소-카이세훈(EXO-KASE)",
       "artistDisplay": "엑소-카이세훈(EXO-KASE)",
-      "ogImage": "https://cdn-contents.weverseshop.io/public/shop/b1dccf30b5022efe84a86685568941af.png",
+      "ogImage": "https://cdn-contents.weverseshop.io/public/shop/677c5c6deb6902acb8e4cba8325e114e.png",
       "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/11/24/BGX1sD.jpg"
     },
     {
@@ -70,7 +70,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-10T00:00:00+09:00",
-        "rough": "7일 21시간"
+        "rough": "7일 4시간"
       },
       "rowCount": 21,
       "artistKo": null,
@@ -120,7 +120,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-19T17:13:00+09:00",
-        "rough": "79일 15시간"
+        "rough": "78일 22시간"
       },
       "rowCount": 3,
       "artistKo": null,
@@ -147,7 +147,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-19T17:13:00+09:00",
-        "rough": "79일 15시간"
+        "rough": "78일 22시간"
       },
       "rowCount": 3,
       "artistKo": null,
@@ -174,7 +174,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-12T17:08:00+09:00",
-        "rough": "72일 15시간"
+        "rough": "71일 22시간"
       },
       "rowCount": 2,
       "artistKo": null,
