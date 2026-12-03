@@ -1,5 +1,5 @@
 {
-  "stamp": "2026. 12. 3. 07:30:52",
+  "stamp": "2026. 12. 3. 21:35:26",
   "albums": [
     {
       "artistId": 38,
@@ -43,13 +43,59 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-07T18:00:00+09:00",
-        "rough": "4일 10시간"
+        "rough": "3일 20시간"
       },
       "rowCount": 25,
       "artistKo": "엑소-카이세훈(EXO-KASE)",
       "artistDisplay": "엑소-카이세훈(EXO-KASE)",
       "ogImage": "https://cdn-contents.weverseshop.io/public/shop/677c5c6deb6902acb8e4cba8325e114e.png",
       "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/11/24/BGX1sD.jpg"
+    },
+    {
+      "artistId": 34,
+      "artistEn": "STAYC",
+      "album": "The 1st Album : Metamorphic (LIMITED)",
+      "skuCount": 1,
+      "benefit": false,
+      "deliveryDate": "2026-11-24",
+      "weversePriceMin": 19300,
+      "artist": "STAYC",
+      "slug": "stayc-the-1st-album-metamorphic-limited",
+      "versions": 2,
+      "retailers": 2,
+      "benefitCount": 1,
+      "soldCount": 0,
+      "eventCount": 0,
+      "fansignCount": 0,
+      "nextDeadline": null,
+      "rowCount": 4,
+      "artistKo": "스테이씨",
+      "artistDisplay": "스테이씨(STAYC)",
+      "ogImage": "https://image.aladin.co.kr/product/40785/85/cover150/c312939854_1.jpg",
+      "cover": "https://image.aladin.co.kr/product/40785/85/cover150/c312939854_1.jpg"
+    },
+    {
+      "artistId": 34,
+      "artistEn": "STAYC",
+      "album": "Metamorphic",
+      "skuCount": 2,
+      "benefit": false,
+      "deliveryDate": "2026-11-24",
+      "weversePriceMin": 10000,
+      "artist": "STAYC",
+      "slug": "stayc-metamorphic",
+      "versions": 5,
+      "retailers": 7,
+      "benefitCount": 0,
+      "soldCount": 2,
+      "eventCount": 0,
+      "fansignCount": 0,
+      "nextDeadline": null,
+      "rowCount": 23,
+      "artistKo": null,
+      "artistDisplay": "STAYC",
+      "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2024/06/07/j9gznj.jpg",
+      "cover": "https://media.ktown4u.com/products/resize/thumbnail/2024/06/07/j9gznj.jpg"
     },
     {
       "artistId": 275,
@@ -70,7 +116,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-10T00:00:00+09:00",
-        "rough": "6일 16시간"
+        "rough": "6일 2시간"
       },
       "rowCount": 20,
       "artistKo": null,
@@ -120,7 +166,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-19T17:13:00+09:00",
-        "rough": "78일 9시간"
+        "rough": "77일 19시간"
       },
       "rowCount": 3,
       "artistKo": null,
@@ -147,7 +193,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-19T17:13:00+09:00",
-        "rough": "78일 9시간"
+        "rough": "77일 19시간"
       },
       "rowCount": 3,
       "artistKo": null,
@@ -174,7 +220,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-12T17:08:00+09:00",
-        "rough": "71일 9시간"
+        "rough": "70일 19시간"
       },
       "rowCount": 2,
       "artistKo": null,
