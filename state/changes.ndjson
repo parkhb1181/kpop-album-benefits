@@ -1077,3 +1077,14 @@
 {"at":"2026-12-02T10:04:53.413Z","type":"event.new","label":"SPECIAL EVENT","artist":"성한빈","album":"미니1집 [DEAD:ALIVE]","id":22225,"url":"https://makestar.co/event/22225","endAt":"2026-12-03T23:59:59.999999+09:00"}
 {"at":"2026-12-02T10:04:53.413Z","type":"event.gone","label":"대면 팬사인회","artist":"EXO-KASE","album":"미니 1집 [Waking Up The City]","id":22835}
 {"at":"2026-12-02T10:04:53.413Z","type":"event.gone","label":"영상통화 팬사인회","artist":"엔하이픈","album":"[THE SIN : PARALLEL WORLD]","id":22232}
+{"at":"2026-12-03T12:34:58.182Z","type":"event.new","label":"ONLINE PHOTO&CALL","artist":"NiziU","album":"미니 1집 [Sour Grapes]","id":22850,"url":"https://makestar.co/event/22850","endAt":"2026-12-05T23:59:59.999999+09:00"}
+{"at":"2026-12-03T12:34:58.182Z","type":"event.new","label":"FANSIGN&PHOTO EVENT","artist":"채령","album":"미니 1집 [Lovesick]","id":22841,"url":"https://makestar.co/event/22841","endAt":"2026-12-07T00:59:59.999999+09:00"}
+{"at":"2026-12-03T12:34:58.182Z","type":"event.new","label":"영상통화 팬사인회","artist":"데일리디렉션","album":"1st MINI ALBUM [WHICH WAY]","id":22834,"url":"https://makestar.co/event/22834","endAt":"2026-12-05T23:59:59.999999+09:00"}
+{"at":"2026-12-03T12:34:58.182Z","type":"event.gone","label":"영상통화 팬사인회","artist":"뮤","album":"2027 Season’s Greetings [Magical World☆MEU!]","id":22785}
+{"at":"2026-12-03T12:34:58.182Z","type":"event.gone","label":"영상통화 팬사인회","artist":"채령","album":"미니 1집 [Lovesick]","id":22763}
+{"at":"2026-12-03T12:34:58.182Z","type":"event.gone","label":"영상통화 팬사인회","artist":"킥플립","album":"미니 5집 [KICK OFF THE WALL Pt.1]","id":22669}
+{"at":"2026-12-03T12:34:58.182Z","type":"event.gone","label":"영상통화 팬사인회","artist":"NCT 127","album":"정규 7집 [BLINGY]","id":22582}
+{"at":"2026-12-03T12:34:58.182Z","type":"event.gone","label":"FANSIGN&PHOTO EVENT","artist":"넥스지","album":"미니 4집 [SAUCIN']","id":22525}
+{"at":"2026-12-03T12:34:58.182Z","type":"event.gone","label":"ONLINE PHOTO&CALL","artist":"샤오쥔","album":"미니 1집 [Hey, Somebody]","id":22507}
+{"at":"2026-12-03T12:34:58.182Z","type":"album.new","artist":"STAYC","album":"Metamorphic"}
+{"at":"2026-12-03T12:34:58.182Z","type":"album.new","artist":"STAYC","album":"The 1st Album : Metamorphic (LIMITED)"}
