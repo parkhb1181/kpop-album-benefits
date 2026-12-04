@@ -1,5 +1,5 @@
 {
-  "stamp": "2026. 12. 5. 01:59:26",
+  "stamp": "2026. 12. 5. 03:39:52",
   "albums": [
     {
       "artistId": 124,
@@ -20,7 +20,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-07T18:00:00+09:00",
-        "rough": "2일 15시간"
+        "rough": "2일 14시간"
       },
       "rowCount": 25,
       "artistKo": "엑소-카이세훈(EXO-KASE)",
@@ -47,7 +47,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-10T00:00:00+09:00",
-        "rough": "4일 21시간"
+        "rough": "4일 20시간"
       },
       "rowCount": 20,
       "artistKo": null,
@@ -74,7 +74,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-19T17:13:00+09:00",
-        "rough": "76일 15시간"
+        "rough": "76일 13시간"
       },
       "rowCount": 3,
       "artistKo": null,
@@ -101,7 +101,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-19T17:13:00+09:00",
-        "rough": "76일 15시간"
+        "rough": "76일 13시간"
       },
       "rowCount": 3,
       "artistKo": null,
@@ -128,7 +128,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-12T17:08:00+09:00",
-        "rough": "69일 15시간"
+        "rough": "69일 13시간"
       },
       "rowCount": 2,
       "artistKo": null,
