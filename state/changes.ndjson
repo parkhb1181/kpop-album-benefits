@@ -1088,3 +1088,14 @@
 {"at":"2026-12-03T12:34:58.182Z","type":"event.gone","label":"ONLINE PHOTO&CALL","artist":"샤오쥔","album":"미니 1집 [Hey, Somebody]","id":22507}
 {"at":"2026-12-03T12:34:58.182Z","type":"album.new","artist":"STAYC","album":"Metamorphic"}
 {"at":"2026-12-03T12:34:58.182Z","type":"album.new","artist":"STAYC","album":"The 1st Album : Metamorphic (LIMITED)"}
+{"at":"2026-12-04T08:09:44.205Z","type":"event.new","label":"예약 특전 포토카드","artist":"SEEDS","album":"2027 SEASONS GREETINGS [FOREST & WHISPER]","id":22907,"url":"https://makestar.co/event/22907","endAt":"2026-12-28T00:59:59.999999+09:00"}
+{"at":"2026-12-04T08:09:44.205Z","type":"event.new","label":"예약 특전 포토카드","artist":"레비","album":"2027 SEASONS GREETINGS [SANDWAVE]","id":22906,"url":"https://makestar.co/event/22906","endAt":"2026-12-28T00:59:59.999999+09:00"}
+{"at":"2026-12-04T08:09:44.205Z","type":"event.new","label":"예약 특전 포토카드","artist":"R.E.D","album":"2027 SEASONS GREETINGS [NOCTURNE]","id":22905,"url":"https://makestar.co/event/22905","endAt":"2026-12-28T00:59:59.999999+09:00"}
+{"at":"2026-12-04T08:09:44.205Z","type":"event.new","label":"영상통화 팬사인회","artist":"82MAJOR","album":"2ND SINGLE ALBUM [HEAT]","id":22862,"url":"https://makestar.co/event/22862","endAt":"2026-12-06T23:59:59.999999+09:00"}
+{"at":"2026-12-04T08:09:44.205Z","type":"event.new","label":"영상통화 팬사인회","artist":"라잇썸","album":"LIGHTSUM MERRY CHRISTMAS MEET&CALL EVENT","id":22829,"url":"https://makestar.co/event/22829","endAt":"2026-12-06T23:59:59.999999+09:00"}
+{"at":"2026-12-04T08:09:44.205Z","type":"event.new","label":"ONLINE PHOTO&CALL","artist":"XngHan&Xoul","album":"미니 1집 [Glow] ","id":22770,"url":"https://makestar.co/event/22770","endAt":"2026-12-05T23:59:59.999999+09:00"}
+{"at":"2026-12-04T08:09:44.205Z","type":"event.new","label":"럭키드로우","artist":"마크","album":"Studio Album [WINDMILL]","id":22767,"url":"https://makestar.co/event/22767","endAt":"2026-12-11T23:59:59.999999+09:00"}
+{"at":"2026-12-04T08:09:44.205Z","type":"event.new","label":"영상통화 팬사인회","artist":"이븐","album":"6th Mini Album [on our noise]","id":22584,"url":"https://makestar.co/event/22584","endAt":"2026-12-06T23:59:59.999999+09:00"}
+{"at":"2026-12-04T08:09:44.205Z","type":"event.gone","label":"영상통화 팬사인회","artist":"웬디","album":"The 4th Mini Album [Gleam Hour]","id":22766}
+{"at":"2026-12-04T08:09:44.205Z","type":"event.gone","label":"SPECIAL EVENT","artist":"성한빈","album":"미니1집 [DEAD:ALIVE]","id":22225}
+{"at":"2026-12-04T08:09:44.205Z","type":"event.gone","label":"예약 특전 포토카드","artist":"마크","album":"Studio Album [WINDMILL]","id":21966}
