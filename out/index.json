@@ -1,5 +1,5 @@
 {
-  "stamp": "2026. 12. 4. 10:54:17",
+  "stamp": "2026. 12. 4. 17:10:28",
   "albums": [
     {
       "artistId": 38,
@@ -43,40 +43,13 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-07T18:00:00+09:00",
-        "rough": "3일 7시간"
+        "rough": "3일 0시간"
       },
       "rowCount": 25,
       "artistKo": "엑소-카이세훈(EXO-KASE)",
       "artistDisplay": "엑소-카이세훈(EXO-KASE)",
       "ogImage": "https://cdn-contents.weverseshop.io/public/shop/677c5c6deb6902acb8e4cba8325e114e.png",
       "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/11/24/BGX1sD.jpg"
-    },
-    {
-      "artistId": 50,
-      "artistEn": "LE SSERAFIM",
-      "album": "2nd Mini Album 'ANTIFRAGILE' Random",
-      "skuCount": 2,
-      "benefit": false,
-      "deliveryDate": "2026-12-09",
-      "weversePriceMin": 6660,
-      "artist": "LE SSERAFIM",
-      "slug": "le-sserafim-2nd-mini-album-antifragile-random",
-      "versions": 2,
-      "retailers": 3,
-      "benefitCount": 1,
-      "soldCount": 2,
-      "eventCount": 0,
-      "fansignCount": 0,
-      "nextDeadline": {
-        "label": "예약 배송 시작",
-        "at": "2026-12-09T00:01:00+09:00",
-        "rough": "4일 13시간"
-      },
-      "rowCount": 4,
-      "artistKo": "르세라핌",
-      "artistDisplay": "르세라핌(LE SSERAFIM)",
-      "ogImage": "https://image.aladin.co.kr/product/40723/3/cover150/c672939647_1.jpg",
-      "cover": "https://image.aladin.co.kr/product/40723/3/cover150/c672939647_1.jpg"
     },
     {
       "artistId": 34,
@@ -121,8 +94,8 @@
       "rowCount": 23,
       "artistKo": null,
       "artistDisplay": "STAYC",
-      "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2024/06/07/j9gznj.jpg",
-      "cover": "https://media.ktown4u.com/products/resize/thumbnail/2024/06/07/j9gznj.jpg"
+      "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2024/06/27/v2IZGx.jpg",
+      "cover": "https://media.ktown4u.com/products/resize/thumbnail/2024/06/27/v2IZGx.jpg"
     },
     {
       "artistId": 275,
@@ -143,67 +116,13 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-10T00:00:00+09:00",
-        "rough": "5일 12시간"
+        "rough": "5일 6시간"
       },
       "rowCount": 20,
       "artistKo": null,
       "artistDisplay": "LNGSHOT",
       "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2026/10/12/1Yunhj.jpg",
       "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/10/12/1Yunhj.jpg"
-    },
-    {
-      "artistId": 50,
-      "artistEn": "LE SSERAFIM",
-      "album": "1st Mini Album ‘FEARLESS’",
-      "skuCount": 1,
-      "benefit": false,
-      "deliveryDate": "2026-12-09",
-      "weversePriceMin": 4500,
-      "artist": "LE SSERAFIM",
-      "slug": "le-sserafim-1st-mini-album-fearless",
-      "versions": 4,
-      "retailers": 4,
-      "benefitCount": 0,
-      "soldCount": 6,
-      "eventCount": 0,
-      "fansignCount": 0,
-      "nextDeadline": {
-        "label": "예약 배송 시작",
-        "at": "2026-12-09T00:01:00+09:00",
-        "rough": "4일 13시간"
-      },
-      "rowCount": 11,
-      "artistKo": "르세라핌",
-      "artistDisplay": "르세라핌(LE SSERAFIM)",
-      "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2026/07/02/fEB0o2.jpg",
-      "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/07/02/fEB0o2.jpg"
-    },
-    {
-      "artistId": 50,
-      "artistEn": "LE SSERAFIM",
-      "album": "2nd Mini Album 'ANTIFRAGILE' Set",
-      "skuCount": 2,
-      "benefit": false,
-      "deliveryDate": "2026-12-09",
-      "weversePriceMin": 33300,
-      "artist": "LE SSERAFIM",
-      "slug": "le-sserafim-2nd-mini-album-antifragile-set",
-      "versions": 2,
-      "retailers": 4,
-      "benefitCount": 0,
-      "soldCount": 0,
-      "eventCount": 0,
-      "fansignCount": 0,
-      "nextDeadline": {
-        "label": "예약 배송 시작",
-        "at": "2026-12-09T00:01:00+09:00",
-        "rough": "4일 13시간"
-      },
-      "rowCount": 4,
-      "artistKo": "르세라핌",
-      "artistDisplay": "르세라핌(LE SSERAFIM)",
-      "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2026/11/17/9BofMk.png",
-      "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/11/17/9BofMk.png"
     },
     {
       "artistId": 229,
@@ -247,7 +166,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-19T17:13:00+09:00",
-        "rough": "77일 6시간"
+        "rough": "76일 23시간"
       },
       "rowCount": 3,
       "artistKo": null,
@@ -274,7 +193,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-19T17:13:00+09:00",
-        "rough": "77일 6시간"
+        "rough": "76일 23시간"
       },
       "rowCount": 3,
       "artistKo": null,
@@ -301,7 +220,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-12T17:08:00+09:00",
-        "rough": "70일 6시간"
+        "rough": "69일 23시간"
       },
       "rowCount": 2,
       "artistKo": null,
@@ -2070,6 +1989,33 @@
     {
       "artistId": 50,
       "artistEn": "LE SSERAFIM",
+      "album": "2nd Mini Album 'ANTIFRAGILE' Random",
+      "skuCount": 2,
+      "benefit": false,
+      "deliveryDate": "2026-12-09",
+      "weversePriceMin": 6660,
+      "artist": "LE SSERAFIM",
+      "slug": "le-sserafim-2nd-mini-album-antifragile-random",
+      "versions": 2,
+      "retailers": 3,
+      "benefitCount": 1,
+      "soldCount": 2,
+      "eventCount": 0,
+      "fansignCount": 0,
+      "nextDeadline": null,
+      "rowCount": 4,
+      "artistKo": "르세라핌",
+      "artistDisplay": "르세라핌(LE SSERAFIM)",
+      "ogImage": "https://image.aladin.co.kr/product/40723/3/cover150/c672939647_1.jpg",
+      "cover": "https://image.aladin.co.kr/product/40723/3/cover150/c672939647_1.jpg",
+      "expired": {
+        "lastSeen": "2026-12-04"
+      },
+      "ogCard": "https://kpop-album.vercel.app/og/le-sserafim-2nd-mini-album-antifragile-random.png"
+    },
+    {
+      "artistId": 50,
+      "artistEn": "LE SSERAFIM",
       "album": "2nd Single Album 'Made My Night' Glow Clicker Keychain",
       "skuCount": 2,
       "benefit": true,
@@ -2446,6 +2392,33 @@
       "ogCard": "https://kpop-album.vercel.app/og/le-sserafim-le-sserafim-2nd-single-album-made-my-night.png"
     },
     {
+      "artistId": 50,
+      "artistEn": "LE SSERAFIM",
+      "album": "1st Mini Album ‘FEARLESS’",
+      "skuCount": 1,
+      "benefit": false,
+      "deliveryDate": "2026-12-09",
+      "weversePriceMin": 4500,
+      "artist": "LE SSERAFIM",
+      "slug": "le-sserafim-1st-mini-album-fearless",
+      "versions": 4,
+      "retailers": 4,
+      "benefitCount": 0,
+      "soldCount": 6,
+      "eventCount": 0,
+      "fansignCount": 0,
+      "nextDeadline": null,
+      "rowCount": 11,
+      "artistKo": "르세라핌",
+      "artistDisplay": "르세라핌(LE SSERAFIM)",
+      "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2026/07/02/fEB0o2.jpg",
+      "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/07/02/fEB0o2.jpg",
+      "expired": {
+        "lastSeen": "2026-12-04"
+      },
+      "ogCard": "https://kpop-album.vercel.app/og/le-sserafim-1st-mini-album-fearless.png"
+    },
+    {
       "artistId": 2,
       "artistEn": "BTS",
       "album": "BTS The 5th Album 'ARIRANG' (613 Limited Edition Picture Disc Vinyl)",
@@ -2552,6 +2525,33 @@
         "lastSeen": "2026-09-11"
       },
       "ogCard": "https://kpop-album.vercel.app/og/le-sserafim-le-sserafim-2nd-single-album-made-my-night-chemi.png"
+    },
+    {
+      "artistId": 50,
+      "artistEn": "LE SSERAFIM",
+      "album": "2nd Mini Album 'ANTIFRAGILE' Set",
+      "skuCount": 2,
+      "benefit": false,
+      "deliveryDate": "2026-12-09",
+      "weversePriceMin": 33300,
+      "artist": "LE SSERAFIM",
+      "slug": "le-sserafim-2nd-mini-album-antifragile-set",
+      "versions": 2,
+      "retailers": 4,
+      "benefitCount": 0,
+      "soldCount": 0,
+      "eventCount": 0,
+      "fansignCount": 0,
+      "nextDeadline": null,
+      "rowCount": 4,
+      "artistKo": "르세라핌",
+      "artistDisplay": "르세라핌(LE SSERAFIM)",
+      "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2026/11/17/9BofMk.png",
+      "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/11/17/9BofMk.png",
+      "expired": {
+        "lastSeen": "2026-12-04"
+      },
+      "ogCard": "https://kpop-album.vercel.app/og/le-sserafim-2nd-mini-album-antifragile-set.png"
     },
     {
       "artistId": 120,
