@@ -1099,3 +1099,19 @@
 {"at":"2026-12-04T08:09:44.205Z","type":"event.gone","label":"영상통화 팬사인회","artist":"웬디","album":"The 4th Mini Album [Gleam Hour]","id":22766}
 {"at":"2026-12-04T08:09:44.205Z","type":"event.gone","label":"SPECIAL EVENT","artist":"성한빈","album":"미니1집 [DEAD:ALIVE]","id":22225}
 {"at":"2026-12-04T08:09:44.205Z","type":"event.gone","label":"예약 특전 포토카드","artist":"마크","album":"Studio Album [WINDMILL]","id":21966}
+{"at":"2026-12-04T16:58:57.403Z","type":"event.new","label":"영상통화 팬사인회","artist":"NCT DREAM","album":"[DREAM AFTER DREAM]","id":22921,"url":"https://makestar.co/event/22921","endAt":"2026-12-06T23:59:59.999999+09:00"}
+{"at":"2026-12-04T16:58:57.403Z","type":"event.new","label":"럭키드로우","artist":"NCT 127","album":"정규 7집 [BLINGY]","id":22826,"url":"https://makestar.co/event/22826","endAt":"2026-12-10T23:59:59.999999+09:00"}
+{"at":"2026-12-04T16:58:57.403Z","type":"event.gone","label":"영상통화 팬사인회","artist":"앤더블","album":"미니 2집 [Sequence 02: Attraction]","id":22768}
+{"at":"2026-12-04T16:58:57.403Z","type":"event.gone","label":"ONLINE PHOTO&CALL","artist":"넥스지","album":"미니 4집 [SAUCIN']","id":22516}
+{"at":"2026-12-04T16:58:57.403Z","type":"event.gone","label":"ONLINE PHOTO&CALL","artist":"오드유스","album":"3rd Single [can't go back]","id":22482}
+{"at":"2026-12-04T16:58:57.403Z","type":"album.gone","artist":"WINNER","album":"PAGE 2"}
+{"at":"2026-12-04T16:58:57.403Z","type":"album.gone","artist":"STAYC","album":"Metamorphic"}
+{"at":"2026-12-04T16:58:57.403Z","type":"album.gone","artist":"STAYC","album":"The 1st Album : Metamorphic (LIMITED)"}
+{"at":"2026-12-04T16:58:57.403Z","type":"album.gone","artist":"Hebi","album":"1st Mini Album 'Chroma'"}
+{"at":"2026-12-04T16:58:57.403Z","type":"album.gone","artist":"AKB48","album":"10th Album 「なんてったってAKB48」 Standard Edition"}
+{"at":"2026-12-04T16:58:57.403Z","type":"album.gone","artist":"AKB48","album":"10th Album 「なんてったってAKB48」 Limited Edition"}
+{"at":"2026-12-04T16:58:57.403Z","type":"album.gone","artist":"AKB48","album":"65th Single「まさかのConfession」(Standard Edition)"}
+{"at":"2026-12-04T16:58:57.403Z","type":"album.gone","artist":"AKB48","album":"65th Single「まさかのConfession」(Limited Edition C)"}
+{"at":"2026-12-04T16:58:57.403Z","type":"album.gone","artist":"AKB48","album":"65th Single「まさかのConfession」(Limited Edition B)"}
+{"at":"2026-12-04T16:58:57.403Z","type":"album.gone","artist":"AKB48","album":"65th Single「まさかのConfession」(Limited Edition A)"}
+{"at":"2026-12-04T16:58:57.403Z","type":"album.gone","artist":"AKB48","album":"64th Single「恋 詰んじゃった」 Standard"}
