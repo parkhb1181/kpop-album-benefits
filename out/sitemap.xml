@@ -19,6 +19,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://kpop-album.vercel.app/album/santos-bravos-genesis-vinyl-standard-edition</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://kpop-album.vercel.app/album/santos-bravos-genesis-cd-standard-edition</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
@@ -26,12 +32,6 @@
   </url>
   <url>
     <loc>https://kpop-album.vercel.app/album/team-mark-on-me-trailer-photobook-edition</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://kpop-album.vercel.app/album/santos-bravos-genesis-vinyl-standard-edition</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -697,6 +697,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://kpop-album.vercel.app/en/album/santos-bravos-genesis-vinyl-standard-edition</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://kpop-album.vercel.app/en/album/santos-bravos-genesis-cd-standard-edition</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
@@ -704,12 +710,6 @@
   </url>
   <url>
     <loc>https://kpop-album.vercel.app/en/album/team-mark-on-me-trailer-photobook-edition</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://kpop-album.vercel.app/en/album/santos-bravos-genesis-vinyl-standard-edition</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
