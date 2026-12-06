@@ -1,5 +1,5 @@
 {
-  "stamp": "2026. 12. 7. 03:29:48",
+  "stamp": "2026. 12. 7. 05:48:17",
   "albums": [
     {
       "artistId": 275,
@@ -20,7 +20,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-10T00:00:00+09:00",
-        "rough": "2일 20시간"
+        "rough": "2일 18시간"
       },
       "rowCount": 20,
       "artistKo": null,
@@ -47,13 +47,13 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-19T17:13:00+09:00",
-        "rough": "74일 13시간"
+        "rough": "74일 11시간"
       },
       "rowCount": 3,
       "artistKo": null,
       "artistDisplay": "Santos Bravos",
-      "ogImage": "https://image.aladin.co.kr/product/40840/80/cover150/c562939058_1.jpg",
-      "cover": "https://image.aladin.co.kr/product/40840/80/cover150/c562939058_1.jpg"
+      "ogImage": "https://image.aladin.co.kr/product/40840/80/cover150/c552939058_1.jpg",
+      "cover": "https://image.aladin.co.kr/product/40840/80/cover150/c552939058_1.jpg"
     },
     {
       "artistId": 267,
@@ -74,13 +74,13 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-19T17:13:00+09:00",
-        "rough": "74일 13시간"
+        "rough": "74일 11시간"
       },
       "rowCount": 3,
       "artistKo": null,
       "artistDisplay": "Santos Bravos",
-      "ogImage": "https://image.aladin.co.kr/product/40840/80/cover150/c562939058_1.jpg",
-      "cover": "https://image.aladin.co.kr/product/40840/80/cover150/c562939058_1.jpg"
+      "ogImage": "https://image.aladin.co.kr/product/40840/80/cover150/c552939058_1.jpg",
+      "cover": "https://image.aladin.co.kr/product/40840/80/cover150/c552939058_1.jpg"
     },
     {
       "artistId": 75,
@@ -101,7 +101,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-12T17:08:00+09:00",
-        "rough": "67일 13시간"
+        "rough": "67일 11시간"
       },
       "rowCount": 2,
       "artistKo": null,
