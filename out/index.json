@@ -1,33 +1,6 @@
 {
-  "stamp": "2026. 12. 6. 21:21:48",
+  "stamp": "2026. 12. 7. 03:29:48",
   "albums": [
-    {
-      "artistId": 124,
-      "artistEn": "EXO",
-      "album": "Waking Up The City",
-      "skuCount": 1,
-      "benefit": true,
-      "deliveryDate": "2026-12-07",
-      "weversePriceMin": 14800,
-      "artist": "EXO",
-      "slug": "exo-waking-up-the-city",
-      "versions": 6,
-      "retailers": 6,
-      "benefitCount": 1,
-      "soldCount": 3,
-      "eventCount": 0,
-      "fansignCount": 0,
-      "nextDeadline": {
-        "label": "예약 배송 시작",
-        "at": "2026-12-07T18:00:00+09:00",
-        "rough": "20시간 37분"
-      },
-      "rowCount": 25,
-      "artistKo": "엑소-카이세훈(EXO-KASE)",
-      "artistDisplay": "엑소-카이세훈(EXO-KASE)",
-      "ogImage": "https://cdn-contents.weverseshop.io/public/shop/677c5c6deb6902acb8e4cba8325e114e.png",
-      "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/11/24/BGX1sD.jpg"
-    },
     {
       "artistId": 275,
       "artistEn": "LNGSHOT",
@@ -47,7 +20,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-10T00:00:00+09:00",
-        "rough": "3일 2시간"
+        "rough": "2일 20시간"
       },
       "rowCount": 20,
       "artistKo": null,
@@ -74,13 +47,13 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-19T17:13:00+09:00",
-        "rough": "74일 19시간"
+        "rough": "74일 13시간"
       },
       "rowCount": 3,
       "artistKo": null,
       "artistDisplay": "Santos Bravos",
-      "ogImage": "https://image.aladin.co.kr/product/40840/80/cover150/c552939058_1.jpg",
-      "cover": "https://image.aladin.co.kr/product/40840/80/cover150/c552939058_1.jpg"
+      "ogImage": "https://image.aladin.co.kr/product/40840/80/cover150/c562939058_1.jpg",
+      "cover": "https://image.aladin.co.kr/product/40840/80/cover150/c562939058_1.jpg"
     },
     {
       "artistId": 267,
@@ -101,13 +74,13 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-19T17:13:00+09:00",
-        "rough": "74일 19시간"
+        "rough": "74일 13시간"
       },
       "rowCount": 3,
       "artistKo": null,
       "artistDisplay": "Santos Bravos",
-      "ogImage": "https://image.aladin.co.kr/product/40840/80/cover150/c552939058_1.jpg",
-      "cover": "https://image.aladin.co.kr/product/40840/80/cover150/c552939058_1.jpg"
+      "ogImage": "https://image.aladin.co.kr/product/40840/80/cover150/c562939058_1.jpg",
+      "cover": "https://image.aladin.co.kr/product/40840/80/cover150/c562939058_1.jpg"
     },
     {
       "artistId": 75,
@@ -128,7 +101,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-12T17:08:00+09:00",
-        "rough": "67일 19시간"
+        "rough": "67일 13시간"
       },
       "rowCount": 2,
       "artistKo": null,
@@ -1350,6 +1323,33 @@
         "lastSeen": "2026-10-20"
       },
       "ogCard": "https://kpop-album.vercel.app/og/super-junior-where-we-are.png"
+    },
+    {
+      "artistId": 124,
+      "artistEn": "EXO",
+      "album": "Waking Up The City",
+      "skuCount": 1,
+      "benefit": true,
+      "deliveryDate": "2026-12-07",
+      "weversePriceMin": 14800,
+      "artist": "EXO",
+      "slug": "exo-waking-up-the-city",
+      "versions": 6,
+      "retailers": 6,
+      "benefitCount": 1,
+      "soldCount": 3,
+      "eventCount": 0,
+      "fansignCount": 0,
+      "nextDeadline": null,
+      "rowCount": 25,
+      "artistKo": "엑소-카이세훈(EXO-KASE)",
+      "artistDisplay": "엑소-카이세훈(EXO-KASE)",
+      "ogImage": "https://cdn-contents.weverseshop.io/public/shop/677c5c6deb6902acb8e4cba8325e114e.png",
+      "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/11/24/BGX1sD.jpg",
+      "expired": {
+        "lastSeen": "2026-12-06"
+      },
+      "ogCard": "https://kpop-album.vercel.app/og/exo-waking-up-the-city.png"
     },
     {
       "artistId": 50,
