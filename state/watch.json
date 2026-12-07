@@ -1,7 +1,33 @@
 {
-  "checkedAt": "2026-12-07T02:14:52.982Z",
-  "lastDeep": "2026-12-07T02:14:52.982Z",
+  "checkedAt": "2026-12-07T11:42:16.204Z",
+  "lastDeep": "2026-12-07T11:42:16.204Z",
   "events": [
+    {
+      "id": 22962,
+      "url": "https://makestar.co/event/22962",
+      "type": "PHOTOCARD",
+      "label": "예약 특전 포토카드",
+      "fansign": false,
+      "title": "oftheblue [out of the blue] PRE-ORDER PHOTOCARD EVENT",
+      "titleEn": "oftheblue [out of the blue] PRE-ORDER PHOTOCARD EVENT",
+      "album": "[out of the blue]",
+      "albumEn": "[out of the blue]",
+      "artist": "oftheblue",
+      "artistEn": "oftheblue",
+      "releaseDate": "2027-01-11",
+      "from": "2026.12.07",
+      "to": "2027.01.10",
+      "startAt": "2026-12-07T12:00:00+09:00",
+      "endAt": "2027-01-10T23:59:59.999999+09:00",
+      "dday": 35,
+      "closing": false,
+      "winnerAt": "2027.01.11",
+      "productId": 11302,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11302_OFTHEBLUE_5_banner_sub.png_2026-12-04_165455866044.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11302_OFTHEBLUE_5_banner_sub.png_2026-12-04_165455866044_thumb.jpeg"
+      }
+    },
     {
       "id": 22907,
       "url": "https://makestar.co/event/22907",
@@ -104,6 +130,32 @@
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11062_KICKFLIP_17_banner_sub.jpg_2026-12-03_164024594510.jpg",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11062_KICKFLIP_17_banner_sub.jpg_2026-12-03_164024594510_thumb.jpeg"
+      }
+    },
+    {
+      "id": 22855,
+      "url": "https://makestar.co/event/22855",
+      "type": "FANSIGN&PHOTO EVENT",
+      "label": "FANSIGN&PHOTO EVENT",
+      "fansign": false,
+      "title": "NiziU(니쥬) Korea 1st Mini Album “Sour Grapes” FANSIGN & PHOTO EVENT IN TOKYO",
+      "titleEn": "NiziU(니쥬) Korea 1st Mini Album “Sour Grapes” FANSIGN & PHOTO EVENT IN TOKYO",
+      "album": "미니 1집 [Sour Grapes]",
+      "albumEn": "1st Mini Album [Sour Grapes]",
+      "artist": "NiziU",
+      "artistEn": "NiziU",
+      "releaseDate": "2026-09-28",
+      "from": "2026.12.07",
+      "to": "2026.12.10",
+      "startAt": "2026-12-07T15:00:00+09:00",
+      "endAt": "2026-12-10T23:59:59.999999+09:00",
+      "dday": 4,
+      "closing": false,
+      "winnerAt": "2026.12.11",
+      "productId": 11063,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11063_NIZIU_9_banner_sub.png_2026-12-03_172253555823.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11063_NIZIU_9_banner_sub.png_2026-12-03_172253555823_thumb.jpeg"
       }
     },
     {
