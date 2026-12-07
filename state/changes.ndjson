@@ -1127,3 +1127,5 @@
 {"at":"2026-12-06T20:47:48.089Z","type":"event.gone","label":"FANSIGN&GAME EVENT","artist":"민호","album":"미니 2집 [Make it hot]","id":22769}
 {"at":"2026-12-06T20:47:48.089Z","type":"event.gone","label":"영상통화 팬사인회","artist":"이븐","album":"6th Mini Album [on our noise]","id":22584}
 {"at":"2026-12-06T20:47:48.089Z","type":"album.gone","artist":"EXO","album":"Waking Up The City"}
+{"at":"2026-12-07T02:14:52.982Z","type":"event.new","label":"럭키드로우","artist":"앤더블","album":"미니 2집 [Sequence 02: Attraction]","id":22828,"url":"https://makestar.co/event/22828","endAt":"2026-12-13T23:59:59.999999+09:00"}
+{"at":"2026-12-07T02:14:52.982Z","type":"album.new","artist":"LISA","album":"Press Play CD"}

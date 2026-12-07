@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-06T20:47:48.089Z",
-  "lastDeep": "2026-12-06T20:47:48.089Z",
+  "checkedAt": "2026-12-07T02:14:52.982Z",
+  "lastDeep": "2026-12-07T02:14:52.982Z",
   "events": [
     {
       "id": 22907,
@@ -104,6 +104,32 @@
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11062_KICKFLIP_17_banner_sub.jpg_2026-12-03_164024594510.jpg",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11062_KICKFLIP_17_banner_sub.jpg_2026-12-03_164024594510_thumb.jpeg"
+      }
+    },
+    {
+      "id": 22828,
+      "url": "https://makestar.co/event/22828",
+      "type": "LUCKYDRAW",
+      "label": "럭키드로우",
+      "fansign": false,
+      "title": "AND2BLE (앤더블) 미니 2집 ‘Sequence 02: Attraction’ (POCAALBUM) ONLINE LUCKY DRAW EVENT",
+      "titleEn": "AND2BLE (앤더블) THE 2nd MINI ALBUM 'Sequence 02: Attraction' (POCAALBUM) ONLINE LUCKY DRAW EVENT",
+      "album": "미니 2집 [Sequence 02: Attraction]",
+      "albumEn": "2ND MINI ALBUM [Sequence 02: Attraction]",
+      "artist": "앤더블",
+      "artistEn": "AND2BLE",
+      "releaseDate": "2026-10-27",
+      "from": "2026.12.07",
+      "to": "2026.12.13",
+      "startAt": "2026-12-07T11:00:00+09:00",
+      "endAt": "2026-12-13T23:59:59.999999+09:00",
+      "dday": 7,
+      "closing": false,
+      "winnerAt": "2026.12.14",
+      "productId": 11158,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11158_AND2BLE_9_Banner_Sub.jpg_2026-12-02_191138882192.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11158_AND2BLE_9_Banner_Sub.jpg_2026-12-02_191138882192_thumb.jpeg"
       }
     },
     {
@@ -368,6 +394,11 @@
     }
   ],
   "albums": [
+    {
+      "key": "LISA｜Press Play CD",
+      "artist": "LISA",
+      "album": "Press Play CD"
+    },
     {
       "key": "&TEAM｜'Mark on Me' Trailer Photobook Edition",
       "artist": "&TEAM",
