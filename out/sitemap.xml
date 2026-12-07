@@ -2,31 +2,37 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://kpop-album.vercel.app/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://kpop-album.vercel.app/album/lisa-press-play-cd</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://kpop-album.vercel.app/album/lngshot-s-w-i-s-h</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://kpop-album.vercel.app/album/santos-bravos-genesis-vinyl-standard-edition</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://kpop-album.vercel.app/album/santos-bravos-genesis-cd-standard-edition</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://kpop-album.vercel.app/album/team-mark-on-me-trailer-photobook-edition</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -315,12 +321,6 @@
   <url>
     <loc>https://kpop-album.vercel.app/album/seventeen-%EC%A0%95%ED%95%9Cx%EC%A1%B0%EC%8A%88%EC%95%84-1st-mini-album-dreamscape-kit-ver</loc>
     <lastmod>2026-09-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://kpop-album.vercel.app/album/lisa-press-play-cd</loc>
-    <lastmod>2026-11-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -680,31 +680,37 @@
   </url>
   <url>
     <loc>https://kpop-album.vercel.app/en</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://kpop-album.vercel.app/en/album/lisa-press-play-cd</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://kpop-album.vercel.app/en/album/lngshot-s-w-i-s-h</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://kpop-album.vercel.app/en/album/santos-bravos-genesis-vinyl-standard-edition</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://kpop-album.vercel.app/en/album/santos-bravos-genesis-cd-standard-edition</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://kpop-album.vercel.app/en/album/team-mark-on-me-trailer-photobook-edition</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
@@ -993,12 +999,6 @@
   <url>
     <loc>https://kpop-album.vercel.app/en/album/seventeen-%EC%A0%95%ED%95%9Cx%EC%A1%B0%EC%8A%88%EC%95%84-1st-mini-album-dreamscape-kit-ver</loc>
     <lastmod>2026-09-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  <url>
-    <loc>https://kpop-album.vercel.app/en/album/lisa-press-play-cd</loc>
-    <lastmod>2026-11-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.2</priority>
   </url>

@@ -1,6 +1,33 @@
 {
-  "stamp": "2026. 12. 7. 05:48:17",
+  "stamp": "2026. 12. 7. 11:15:27",
   "albums": [
+    {
+      "artistId": 321,
+      "artistEn": "LISA",
+      "album": "Press Play CD",
+      "skuCount": 1,
+      "benefit": true,
+      "deliveryDate": "2026-12-14",
+      "weversePriceMin": 23600,
+      "artist": "LISA",
+      "slug": "lisa-press-play-cd",
+      "versions": 1,
+      "retailers": 4,
+      "benefitCount": 1,
+      "soldCount": 2,
+      "eventCount": 0,
+      "fansignCount": 0,
+      "nextDeadline": {
+        "label": "예약 배송 시작",
+        "at": "2026-12-14T07:00:00+09:00",
+        "rough": "6일 19시간"
+      },
+      "rowCount": 7,
+      "artistKo": "리사",
+      "artistDisplay": "리사(LISA)",
+      "ogImage": "https://cdn-contents.weverseshop.io/public/shop/8e2b267f49165c9466aa4f8774a4d2a9.png",
+      "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/10/12/ViN2SV.png"
+    },
     {
       "artistId": 275,
       "artistEn": "LNGSHOT",
@@ -20,7 +47,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-10T00:00:00+09:00",
-        "rough": "2일 18시간"
+        "rough": "2일 12시간"
       },
       "rowCount": 20,
       "artistKo": null,
@@ -47,7 +74,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-19T17:13:00+09:00",
-        "rough": "74일 11시간"
+        "rough": "74일 5시간"
       },
       "rowCount": 3,
       "artistKo": null,
@@ -74,7 +101,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-19T17:13:00+09:00",
-        "rough": "74일 11시간"
+        "rough": "74일 5시간"
       },
       "rowCount": 3,
       "artistKo": null,
@@ -101,7 +128,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-12T17:08:00+09:00",
-        "rough": "67일 11시간"
+        "rough": "67일 5시간"
       },
       "rowCount": 2,
       "artistKo": null,
@@ -1404,33 +1431,6 @@
         "lastSeen": "2026-09-30"
       },
       "ogCard": "https://kpop-album.vercel.app/og/seventeen-%EC%A0%95%ED%95%9Cx%EC%A1%B0%EC%8A%88%EC%95%84-1st-mini-album-dreamscape-kit-ver.png"
-    },
-    {
-      "artistId": 321,
-      "artistEn": "LISA",
-      "album": "Press Play CD",
-      "skuCount": 1,
-      "benefit": true,
-      "deliveryDate": "2026-11-19",
-      "weversePriceMin": 23600,
-      "artist": "LISA",
-      "slug": "lisa-press-play-cd",
-      "versions": 2,
-      "retailers": 5,
-      "benefitCount": 1,
-      "soldCount": 2,
-      "eventCount": 0,
-      "fansignCount": 0,
-      "nextDeadline": null,
-      "rowCount": 9,
-      "artistKo": "리사",
-      "artistDisplay": "리사(LISA)",
-      "ogImage": "https://cdn-contents.weverseshop.io/public/shop/74a3badf59751d5bcfd8011dbf3a3e70.png",
-      "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/10/12/ViN2SV.png",
-      "expired": {
-        "lastSeen": "2026-11-18"
-      },
-      "ogCard": "https://kpop-album.vercel.app/og/lisa-press-play-cd.png"
     },
     {
       "artistId": 2,
