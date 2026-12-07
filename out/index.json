@@ -1,5 +1,5 @@
 {
-  "stamp": "2026. 12. 7. 11:15:27",
+  "stamp": "2026. 12. 7. 18:24:06",
   "albums": [
     {
       "artistId": 321,
@@ -20,7 +20,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-14T07:00:00+09:00",
-        "rough": "6일 19시간"
+        "rough": "6일 12시간"
       },
       "rowCount": 7,
       "artistKo": "리사",
@@ -47,7 +47,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-10T00:00:00+09:00",
-        "rough": "2일 12시간"
+        "rough": "2일 5시간"
       },
       "rowCount": 20,
       "artistKo": null,
@@ -74,13 +74,13 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-19T17:13:00+09:00",
-        "rough": "74일 5시간"
+        "rough": "73일 22시간"
       },
       "rowCount": 3,
       "artistKo": null,
       "artistDisplay": "Santos Bravos",
-      "ogImage": "https://image.aladin.co.kr/product/40840/80/cover150/c552939058_1.jpg",
-      "cover": "https://image.aladin.co.kr/product/40840/80/cover150/c552939058_1.jpg"
+      "ogImage": "https://image.aladin.co.kr/product/40840/80/cover150/c562939058_1.jpg",
+      "cover": "https://image.aladin.co.kr/product/40840/80/cover150/c562939058_1.jpg"
     },
     {
       "artistId": 267,
@@ -101,13 +101,13 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-19T17:13:00+09:00",
-        "rough": "74일 5시간"
+        "rough": "73일 22시간"
       },
       "rowCount": 3,
       "artistKo": null,
       "artistDisplay": "Santos Bravos",
-      "ogImage": "https://image.aladin.co.kr/product/40840/80/cover150/c552939058_1.jpg",
-      "cover": "https://image.aladin.co.kr/product/40840/80/cover150/c552939058_1.jpg"
+      "ogImage": "https://image.aladin.co.kr/product/40840/80/cover150/c562939058_1.jpg",
+      "cover": "https://image.aladin.co.kr/product/40840/80/cover150/c562939058_1.jpg"
     },
     {
       "artistId": 75,
@@ -128,7 +128,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-12T17:08:00+09:00",
-        "rough": "67일 5시간"
+        "rough": "66일 22시간"
       },
       "rowCount": 2,
       "artistKo": null,
