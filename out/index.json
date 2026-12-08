@@ -1,5 +1,5 @@
 {
-  "stamp": "2026. 12. 8. 08:32:43",
+  "stamp": "2026. 12. 8. 20:37:19",
   "albums": [
     {
       "artistId": 321,
@@ -20,7 +20,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-14T07:00:00+09:00",
-        "rough": "5일 22시간"
+        "rough": "5일 10시간"
       },
       "rowCount": 7,
       "artistKo": "리사",
@@ -47,7 +47,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-10T00:00:00+09:00",
-        "rough": "1일 15시간"
+        "rough": "1일 3시간"
       },
       "rowCount": 20,
       "artistKo": null,
@@ -74,7 +74,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-19T17:13:00+09:00",
-        "rough": "73일 8시간"
+        "rough": "72일 20시간"
       },
       "rowCount": 3,
       "artistKo": null,
@@ -101,40 +101,13 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-19T17:13:00+09:00",
-        "rough": "73일 8시간"
+        "rough": "72일 20시간"
       },
       "rowCount": 3,
       "artistKo": null,
       "artistDisplay": "Santos Bravos",
       "ogImage": "https://image.aladin.co.kr/product/40840/80/cover150/c552939058_1.jpg",
       "cover": "https://image.aladin.co.kr/product/40840/80/cover150/c552939058_1.jpg"
-    },
-    {
-      "artistId": 75,
-      "artistEn": "&TEAM",
-      "album": "'Mark on Me' Trailer Photobook Edition",
-      "skuCount": 1,
-      "benefit": false,
-      "deliveryDate": "2027-02-12",
-      "weversePriceMin": 30480,
-      "artist": "&TEAM",
-      "slug": "team-mark-on-me-trailer-photobook-edition",
-      "versions": 1,
-      "retailers": 2,
-      "benefitCount": 0,
-      "soldCount": 0,
-      "eventCount": 0,
-      "fansignCount": 0,
-      "nextDeadline": {
-        "label": "예약 배송 시작",
-        "at": "2027-02-12T17:08:00+09:00",
-        "rough": "66일 8시간"
-      },
-      "rowCount": 2,
-      "artistKo": null,
-      "artistDisplay": "&TEAM",
-      "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2026/11/23/izt5wA.jpg",
-      "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/11/23/izt5wA.jpg"
     },
     {
       "artistId": 25,
@@ -2808,6 +2781,33 @@
         "lastSeen": "2026-10-19"
       },
       "ogCard": "https://kpop-album.vercel.app/og/plave-5th-mini-album-hyperdrive-random.png"
+    },
+    {
+      "artistId": 75,
+      "artistEn": "&TEAM",
+      "album": "'Mark on Me' Trailer Photobook Edition",
+      "skuCount": 1,
+      "benefit": false,
+      "deliveryDate": "2027-02-12",
+      "weversePriceMin": 30480,
+      "artist": "&TEAM",
+      "slug": "team-mark-on-me-trailer-photobook-edition",
+      "versions": 1,
+      "retailers": 2,
+      "benefitCount": 0,
+      "soldCount": 0,
+      "eventCount": 0,
+      "fansignCount": 0,
+      "nextDeadline": null,
+      "rowCount": 2,
+      "artistKo": null,
+      "artistDisplay": "&TEAM",
+      "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2026/11/23/izt5wA.jpg",
+      "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/11/23/izt5wA.jpg",
+      "expired": {
+        "lastSeen": "2026-12-08"
+      },
+      "ogCard": "https://kpop-album.vercel.app/og/team-mark-on-me-trailer-photobook-edition.png"
     },
     {
       "artistId": 120,
