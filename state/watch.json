@@ -1,7 +1,111 @@
 {
-  "checkedAt": "2026-12-08T00:47:42.489Z",
-  "lastDeep": "2026-12-08T00:47:42.489Z",
+  "checkedAt": "2026-12-08T11:40:20.812Z",
+  "lastDeep": "2026-12-08T11:40:20.812Z",
   "events": [
+    {
+      "id": 22989,
+      "url": "https://makestar.co/event/22989",
+      "type": "MEET&CALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "82MAJOR(82메이저) 2ND SINGLE ALBUM [HEAT] (POCAALBUM) HAPPY NEW YEAR SPECIAL OFFLINE&MEET&CALL EVENT",
+      "titleEn": "82MAJOR(82메이저) 2ND SINGLE ALBUM [HEAT] (POCAALBUM) HAPPY NEW YEAR SPECIAL OFFLINE&MEET&CALL EVENT",
+      "album": "2ND SINGLE ALBUM [HEAT]",
+      "albumEn": "2ND SINGLE ALBUM [HEAT]",
+      "artist": "82MAJOR",
+      "artistEn": "82MAJOR",
+      "releaseDate": "2026-09-01",
+      "from": "2026.12.08",
+      "to": "2026.12.10",
+      "startAt": "2026-12-08T14:00:00+09:00",
+      "endAt": "2026-12-10T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.11",
+      "productId": 11015,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11015_82MAJOR_6_Banner_Sub.jpg_2026-12-07_114202570083.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11015_82MAJOR_6_Banner_Sub.jpg_2026-12-07_114202570083_thumb.jpeg"
+      }
+    },
+    {
+      "id": 22981,
+      "url": "https://makestar.co/event/22981",
+      "type": "MEET&CALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "AND2BLE (앤더블) 미니 2집 ‘Sequence 02: Attraction’ (POCAALBUM) EARLY CHRISTMAS MEET&CALL EVENT",
+      "titleEn": "AND2BLE (앤더블) 2nd Mini Album ‘Sequence 02: Attraction’ (POCAALBUM) EARLY CHRISTMAS MEET&CALL EVENT",
+      "album": "미니 2집 [Sequence 02: Attraction]",
+      "albumEn": "2ND MINI ALBUM [Sequence 02: Attraction]",
+      "artist": "앤더블",
+      "artistEn": "AND2BLE",
+      "releaseDate": "2026-10-27",
+      "from": "2026.12.08",
+      "to": "2026.12.10",
+      "startAt": "2026-12-08T11:00:00+09:00",
+      "endAt": "2026-12-10T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.11",
+      "productId": 11158,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11158_AND2BLE_10_Banner_Sub.jpg_2026-12-07_103319332701.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11158_AND2BLE_10_Banner_Sub.jpg_2026-12-07_103319332701_thumb.jpeg"
+      }
+    },
+    {
+      "id": 22972,
+      "url": "https://makestar.co/event/22972",
+      "type": "MEET&CALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "OURBIRTHDAY [Our Birthday] 1:1 PHOTO&MEET&CALL EVENT PART.2",
+      "titleEn": "OURBIRTHDAY [Our Birthday] 1:1 PHOTO&MEET&CALL EVENT PART.2",
+      "album": "[Our Birthday]",
+      "albumEn": "[Our Birthday]",
+      "artist": "아워벌스데이",
+      "artistEn": "OURBIRTHDAY",
+      "releaseDate": "2026-08-19",
+      "from": "2026.12.08",
+      "to": "2026.12.10",
+      "startAt": "2026-12-08T14:00:00+09:00",
+      "endAt": "2026-12-10T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.11",
+      "productId": 10952,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10952_OURBIRTHDAY_13_Banner_sub.png_2026-12-07_164537280263.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10952_OURBIRTHDAY_13_Banner_sub.png_2026-12-07_164537280263_thumb.jpeg"
+      }
+    },
+    {
+      "id": 22963,
+      "url": "https://makestar.co/event/22963",
+      "type": "SPECIAL EVENT",
+      "label": "SPECIAL EVENT",
+      "fansign": false,
+      "title": "★한정수량★ oftheblue [out of the blue] PRE-ORDER SPECIAL KIT EVENT",
+      "titleEn": "★Limited Quantity★ oftheblue [out of the blue] PRE-ORDER SPECIAL KIT EVENT",
+      "album": "[out of the blue]",
+      "albumEn": "[out of the blue]",
+      "artist": "oftheblue",
+      "artistEn": "oftheblue",
+      "releaseDate": "2027-01-11",
+      "from": "2026.12.08",
+      "to": "2027.01.10",
+      "startAt": "2026-12-08T12:00:00+09:00",
+      "endAt": "2027-01-10T23:59:59.999999+09:00",
+      "dday": 34,
+      "closing": false,
+      "winnerAt": "2027.01.11",
+      "productId": 11302,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11302_OFTHEBLUE_6_banner_sub.png_2026-12-04_164743949938.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11302_OFTHEBLUE_6_banner_sub.png_2026-12-04_164743949938_thumb.jpeg"
+      }
+    },
     {
       "id": 22962,
       "url": "https://makestar.co/event/22962",
@@ -341,6 +445,32 @@
       }
     },
     {
+      "id": 22468,
+      "url": "https://makestar.co/event/22468",
+      "type": "VIDEOCALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "NEXZ(넥스지) 미니4집 <SAUCIN'> VIDEO CALL EVENT",
+      "titleEn": "NEXZ(넥스지) The 4th Mini Album <SAUCIN'> VIDEO CALL EVENT",
+      "album": "미니 4집 [SAUCIN']",
+      "albumEn": "4th Mini Album [SAUCIN']",
+      "artist": "넥스지",
+      "artistEn": "NEXZ",
+      "releaseDate": "2026-08-24",
+      "from": "2026.12.08",
+      "to": "2026.12.10",
+      "startAt": "2026-12-08T10:00:00+09:00",
+      "endAt": "2026-12-10T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.11",
+      "productId": 10965,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10965_NEXZ_20_banner_Sub.jpg_2026-12-02_102528717810.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10965_NEXZ_20_banner_Sub.jpg_2026-12-02_102528717810_thumb.jpeg"
+      }
+    },
+    {
       "id": 21630,
       "url": "https://makestar.co/event/21630",
       "type": "PHOTOCARD",
@@ -450,11 +580,6 @@
       "key": "LISA｜Press Play CD",
       "artist": "LISA",
       "album": "Press Play CD"
-    },
-    {
-      "key": "&TEAM｜'Mark on Me' Trailer Photobook Edition",
-      "artist": "&TEAM",
-      "album": "'Mark on Me' Trailer Photobook Edition"
     },
     {
       "key": "Santos Bravos｜GENESIS Vinyl Standard Edition",
