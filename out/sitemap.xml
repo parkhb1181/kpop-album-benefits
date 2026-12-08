@@ -19,18 +19,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kpop-album.vercel.app/album/santos-bravos-genesis-vinyl-standard-edition</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://kpop-album.vercel.app/album/santos-bravos-genesis-cd-standard-edition</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://kpop-album.vercel.app/album/treasure-the-second-step-chapter-two</loc>
     <lastmod>2026-09-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -625,6 +613,18 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://kpop-album.vercel.app/album/santos-bravos-genesis-vinyl-standard-edition</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://kpop-album.vercel.app/album/santos-bravos-genesis-cd-standard-edition</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://kpop-album.vercel.app/album/team-mark-on-me-trailer-photobook-edition</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
@@ -692,18 +692,6 @@
   </url>
   <url>
     <loc>https://kpop-album.vercel.app/en/album/lngshot-s-w-i-s-h</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://kpop-album.vercel.app/en/album/santos-bravos-genesis-vinyl-standard-edition</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://kpop-album.vercel.app/en/album/santos-bravos-genesis-cd-standard-edition</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
@@ -1299,6 +1287,18 @@
   <url>
     <loc>https://kpop-album.vercel.app/en/album/plave-5th-mini-album-hyperdrive-random</loc>
     <lastmod>2026-10-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://kpop-album.vercel.app/en/album/santos-bravos-genesis-vinyl-standard-edition</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://kpop-album.vercel.app/en/album/santos-bravos-genesis-cd-standard-edition</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.2</priority>
   </url>

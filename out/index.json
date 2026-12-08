@@ -1,5 +1,5 @@
 {
-  "stamp": "2026. 12. 8. 20:40:47",
+  "stamp": "2026. 12. 9. 07:38:33",
   "albums": [
     {
       "artistId": 321,
@@ -20,7 +20,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-14T07:00:00+09:00",
-        "rough": "5일 10시간"
+        "rough": "4일 23시간"
       },
       "rowCount": 7,
       "artistKo": "리사",
@@ -47,67 +47,13 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-10T00:00:00+09:00",
-        "rough": "1일 3시간"
+        "rough": "16시간 20분"
       },
       "rowCount": 20,
       "artistKo": null,
       "artistDisplay": "LNGSHOT",
       "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2026/10/12/1Yunhj.jpg",
       "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/10/12/1Yunhj.jpg"
-    },
-    {
-      "artistId": 267,
-      "artistEn": "Santos Bravos",
-      "album": "GENESIS Vinyl Standard Edition",
-      "skuCount": 1,
-      "benefit": false,
-      "deliveryDate": "2027-02-19",
-      "weversePriceMin": 44323,
-      "artist": "Santos Bravos",
-      "slug": "santos-bravos-genesis-vinyl-standard-edition",
-      "versions": 2,
-      "retailers": 2,
-      "benefitCount": 0,
-      "soldCount": 0,
-      "eventCount": 0,
-      "fansignCount": 0,
-      "nextDeadline": {
-        "label": "예약 배송 시작",
-        "at": "2027-02-19T17:13:00+09:00",
-        "rough": "72일 20시간"
-      },
-      "rowCount": 3,
-      "artistKo": null,
-      "artistDisplay": "Santos Bravos",
-      "ogImage": "https://image.aladin.co.kr/product/40840/80/cover150/c552939058_1.jpg",
-      "cover": "https://image.aladin.co.kr/product/40840/80/cover150/c552939058_1.jpg"
-    },
-    {
-      "artistId": 267,
-      "artistEn": "Santos Bravos",
-      "album": "GENESIS CD Standard Edition",
-      "skuCount": 1,
-      "benefit": false,
-      "deliveryDate": "2027-02-19",
-      "weversePriceMin": 27813,
-      "artist": "Santos Bravos",
-      "slug": "santos-bravos-genesis-cd-standard-edition",
-      "versions": 2,
-      "retailers": 2,
-      "benefitCount": 0,
-      "soldCount": 0,
-      "eventCount": 0,
-      "fansignCount": 0,
-      "nextDeadline": {
-        "label": "예약 배송 시작",
-        "at": "2027-02-19T17:13:00+09:00",
-        "rough": "72일 20시간"
-      },
-      "rowCount": 3,
-      "artistKo": null,
-      "artistDisplay": "Santos Bravos",
-      "ogImage": "https://image.aladin.co.kr/product/40840/80/cover150/c552939058_1.jpg",
-      "cover": "https://image.aladin.co.kr/product/40840/80/cover150/c552939058_1.jpg"
     },
     {
       "artistId": 25,
@@ -2781,6 +2727,60 @@
         "lastSeen": "2026-10-19"
       },
       "ogCard": "https://kpop-album.vercel.app/og/plave-5th-mini-album-hyperdrive-random.png"
+    },
+    {
+      "artistId": 267,
+      "artistEn": "Santos Bravos",
+      "album": "GENESIS Vinyl Standard Edition",
+      "skuCount": 1,
+      "benefit": false,
+      "deliveryDate": "2027-02-19",
+      "weversePriceMin": 44323,
+      "artist": "Santos Bravos",
+      "slug": "santos-bravos-genesis-vinyl-standard-edition",
+      "versions": 2,
+      "retailers": 2,
+      "benefitCount": 0,
+      "soldCount": 0,
+      "eventCount": 0,
+      "fansignCount": 0,
+      "nextDeadline": null,
+      "rowCount": 3,
+      "artistKo": null,
+      "artistDisplay": "Santos Bravos",
+      "ogImage": "https://image.aladin.co.kr/product/40840/80/cover150/c552939058_1.jpg",
+      "cover": "https://image.aladin.co.kr/product/40840/80/cover150/c552939058_1.jpg",
+      "expired": {
+        "lastSeen": "2026-12-08"
+      },
+      "ogCard": "https://kpop-album.vercel.app/og/santos-bravos-genesis-vinyl-standard-edition.png"
+    },
+    {
+      "artistId": 267,
+      "artistEn": "Santos Bravos",
+      "album": "GENESIS CD Standard Edition",
+      "skuCount": 1,
+      "benefit": false,
+      "deliveryDate": "2027-02-19",
+      "weversePriceMin": 27813,
+      "artist": "Santos Bravos",
+      "slug": "santos-bravos-genesis-cd-standard-edition",
+      "versions": 2,
+      "retailers": 2,
+      "benefitCount": 0,
+      "soldCount": 0,
+      "eventCount": 0,
+      "fansignCount": 0,
+      "nextDeadline": null,
+      "rowCount": 3,
+      "artistKo": null,
+      "artistDisplay": "Santos Bravos",
+      "ogImage": "https://image.aladin.co.kr/product/40840/80/cover150/c552939058_1.jpg",
+      "cover": "https://image.aladin.co.kr/product/40840/80/cover150/c552939058_1.jpg",
+      "expired": {
+        "lastSeen": "2026-12-08"
+      },
+      "ogCard": "https://kpop-album.vercel.app/og/santos-bravos-genesis-cd-standard-edition.png"
     },
     {
       "artistId": 75,
