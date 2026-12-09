@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-08T22:38:05.720Z",
-  "lastDeep": "2026-12-08T22:38:05.720Z",
+  "checkedAt": "2026-12-09T07:09:30.899Z",
+  "lastDeep": "2026-12-09T07:09:30.899Z",
   "events": [
     {
       "id": 22989,
@@ -580,6 +580,11 @@
       "key": "LISA｜Press Play CD",
       "artist": "LISA",
       "album": "Press Play CD"
+    },
+    {
+      "key": "CORTIS｜GREENGREEN_playextended",
+      "artist": "CORTIS",
+      "album": "GREENGREEN_playextended"
     },
     {
       "key": "LNGSHOT｜S.W.I.S.H.",
