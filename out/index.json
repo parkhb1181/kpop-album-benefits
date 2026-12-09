@@ -1,5 +1,5 @@
 {
-  "stamp": "2026. 12. 9. 07:38:33",
+  "stamp": "2026. 12. 9. 16:10:01",
   "albums": [
     {
       "artistId": 321,
@@ -20,13 +20,40 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-14T07:00:00+09:00",
-        "rough": "4일 23시간"
+        "rough": "4일 14시간"
       },
       "rowCount": 7,
       "artistKo": "리사",
       "artistDisplay": "리사(LISA)",
       "ogImage": "https://cdn-contents.weverseshop.io/public/shop/8e2b267f49165c9466aa4f8774a4d2a9.png",
       "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/10/12/ViN2SV.png"
+    },
+    {
+      "artistId": 255,
+      "artistEn": "CORTIS",
+      "album": "GREENGREEN_playextended",
+      "skuCount": 4,
+      "benefit": false,
+      "deliveryDate": "2027-01-18",
+      "weversePriceMin": 29700,
+      "artist": "CORTIS",
+      "slug": "cortis-greengreen-playextended",
+      "versions": 13,
+      "retailers": 7,
+      "benefitCount": 0,
+      "soldCount": 12,
+      "eventCount": 0,
+      "fansignCount": 0,
+      "nextDeadline": {
+        "label": "예약 배송 시작",
+        "at": "2027-01-18T07:00:00+09:00",
+        "rough": "39일 14시간"
+      },
+      "rowCount": 51,
+      "artistKo": "코르티스",
+      "artistDisplay": "코르티스(CORTIS)",
+      "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2026/12/07/bY41GK.jpg",
+      "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/12/07/bY41GK.jpg"
     },
     {
       "artistId": 275,
@@ -47,7 +74,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-10T00:00:00+09:00",
-        "rough": "16시간 20분"
+        "rough": "7시간 48분"
       },
       "rowCount": 20,
       "artistKo": null,
@@ -1998,33 +2025,6 @@
         "lastSeen": "2026-12-04"
       },
       "ogCard": "https://kpop-album.vercel.app/og/stayc-metamorphic.png"
-    },
-    {
-      "artistId": 255,
-      "artistEn": "CORTIS",
-      "album": "GREENGREEN_playextended",
-      "skuCount": 1,
-      "benefit": false,
-      "deliveryDate": "2026-11-25",
-      "weversePriceMin": 43000,
-      "artist": "CORTIS",
-      "slug": "cortis-greengreen-playextended",
-      "versions": 12,
-      "retailers": 6,
-      "benefitCount": 0,
-      "soldCount": 13,
-      "eventCount": 0,
-      "fansignCount": 0,
-      "nextDeadline": null,
-      "rowCount": 46,
-      "artistKo": "코르티스",
-      "artistDisplay": "코르티스(CORTIS)",
-      "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2026/11/10/h0vbkX.png",
-      "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/11/10/h0vbkX.png",
-      "expired": {
-        "lastSeen": "2026-11-19"
-      },
-      "ogCard": "https://kpop-album.vercel.app/og/cortis-greengreen-playextended.png"
     },
     {
       "artistId": 129,
