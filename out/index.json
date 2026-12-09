@@ -1,5 +1,5 @@
 {
-  "stamp": "2026. 12. 9. 16:10:01",
+  "stamp": "2026. 12. 9. 21:18:37",
   "albums": [
     {
       "artistId": 321,
@@ -20,7 +20,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-14T07:00:00+09:00",
-        "rough": "4일 14시간"
+        "rough": "4일 9시간"
       },
       "rowCount": 7,
       "artistKo": "리사",
@@ -47,13 +47,13 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-01-18T07:00:00+09:00",
-        "rough": "39일 14시간"
+        "rough": "39일 9시간"
       },
-      "rowCount": 51,
+      "rowCount": 55,
       "artistKo": "코르티스",
       "artistDisplay": "코르티스(CORTIS)",
-      "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2026/12/07/bY41GK.jpg",
-      "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/12/07/bY41GK.jpg"
+      "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2026/09/09/EILQeg.jpg",
+      "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/09/09/EILQeg.jpg"
     },
     {
       "artistId": 275,
@@ -74,7 +74,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-10T00:00:00+09:00",
-        "rough": "7시간 48분"
+        "rough": "2시간 39분"
       },
       "rowCount": 20,
       "artistKo": null,
