@@ -1140,3 +1140,11 @@
 {"at":"2026-12-08T22:38:05.720Z","type":"album.gone","artist":"Santos Bravos","album":"GENESIS Vinyl Standard Edition"}
 {"at":"2026-12-08T22:38:05.720Z","type":"album.gone","artist":"Santos Bravos","album":"GENESIS CD Standard Edition"}
 {"at":"2026-12-09T07:09:30.899Z","type":"album.new","artist":"CORTIS","album":"GREENGREEN_playextended"}
+{"at":"2026-12-10T10:36:56.958Z","type":"event.new","label":"영상통화 팬사인회","artist":"82MAJOR","album":"2ND SINGLE ALBUM [HEAT]","id":22990,"url":"https://makestar.co/event/22990","endAt":"2026-12-10T23:59:59.999999+09:00"}
+{"at":"2026-12-10T10:36:56.958Z","type":"event.new","label":"FANSIGN&PHOTO EVENT","artist":"마크","album":"Studio Album [WINDMILL]","id":22971,"url":"https://makestar.co/event/22971","endAt":"2026-12-11T17:59:59.999999+09:00"}
+{"at":"2026-12-10T10:36:56.958Z","type":"event.new","label":"SPECIAL OFFLINE EVENT","artist":"킥플립","album":"미니 5집 [KICK OFF THE WALL Pt.1]","id":22895,"url":"https://makestar.co/event/22895","endAt":"2026-12-14T00:59:59.999999+09:00"}
+{"at":"2026-12-10T10:36:56.958Z","type":"event.new","label":"FANSIGN&PHOTO EVENT","artist":"NCT 127","album":"정규 7집 [BLINGY]","id":22861,"url":"https://makestar.co/event/22861","endAt":"2026-12-13T23:59:59.999999+09:00"}
+{"at":"2026-12-10T10:36:56.958Z","type":"event.new","label":"영상통화 팬사인회","artist":"도경수","album":"미니 4집 [DOPAMINE]","id":22740,"url":"https://makestar.co/event/22740","endAt":"2026-12-13T23:59:59.999999+09:00"}
+{"at":"2026-12-10T10:36:56.958Z","type":"event.new","label":"영상통화 팬사인회","artist":"키스오브라이프","album":"3rd Single [SWEAT]","id":22486,"url":"https://makestar.co/event/22486","endAt":"2026-12-12T23:59:59.999999+09:00"}
+{"at":"2026-12-10T10:36:56.958Z","type":"event.gone","label":"FANSIGN&PHOTO EVENT","artist":"킥플립","album":"미니 5집 [KICK OFF THE WALL Pt.1]","id":22878}
+{"at":"2026-12-10T10:36:56.958Z","type":"album.gone","artist":"LNGSHOT","album":"S.W.I.S.H."}
