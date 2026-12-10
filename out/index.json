@@ -1,5 +1,5 @@
 {
-  "stamp": "2026. 12. 9. 21:18:37",
+  "stamp": "2026. 12. 10. 19:37:27",
   "albums": [
     {
       "artistId": 321,
@@ -20,7 +20,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-14T07:00:00+09:00",
-        "rough": "4일 9시간"
+        "rough": "3일 11시간"
       },
       "rowCount": 7,
       "artistKo": "리사",
@@ -32,13 +32,13 @@
       "artistId": 255,
       "artistEn": "CORTIS",
       "album": "GREENGREEN_playextended",
-      "skuCount": 4,
+      "skuCount": 2,
       "benefit": false,
       "deliveryDate": "2027-01-18",
       "weversePriceMin": 29700,
       "artist": "CORTIS",
       "slug": "cortis-greengreen-playextended",
-      "versions": 13,
+      "versions": 12,
       "retailers": 7,
       "benefitCount": 0,
       "soldCount": 12,
@@ -47,40 +47,13 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-01-18T07:00:00+09:00",
-        "rough": "39일 9시간"
+        "rough": "38일 11시간"
       },
-      "rowCount": 55,
+      "rowCount": 52,
       "artistKo": "코르티스",
       "artistDisplay": "코르티스(CORTIS)",
-      "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2026/09/09/EILQeg.jpg",
-      "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/09/09/EILQeg.jpg"
-    },
-    {
-      "artistId": 275,
-      "artistEn": "LNGSHOT",
-      "album": "S.W.I.S.H.",
-      "skuCount": 1,
-      "benefit": false,
-      "deliveryDate": "2026-12-10",
-      "weversePriceMin": 10800,
-      "artist": "LNGSHOT",
-      "slug": "lngshot-s-w-i-s-h",
-      "versions": 5,
-      "retailers": 7,
-      "benefitCount": 0,
-      "soldCount": 4,
-      "eventCount": 0,
-      "fansignCount": 0,
-      "nextDeadline": {
-        "label": "예약 배송 시작",
-        "at": "2026-12-10T00:00:00+09:00",
-        "rough": "2시간 39분"
-      },
-      "rowCount": 20,
-      "artistKo": null,
-      "artistDisplay": "LNGSHOT",
-      "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2026/10/12/1Yunhj.jpg",
-      "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/10/12/1Yunhj.jpg"
+      "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2026/12/07/bY41GK.jpg",
+      "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/12/07/bY41GK.jpg"
     },
     {
       "artistId": 25,
@@ -1998,6 +1971,33 @@
         "lastSeen": "2026-11-17"
       },
       "ogCard": "https://kpop-album.vercel.app/og/ampers-one-pathfinder.png"
+    },
+    {
+      "artistId": 275,
+      "artistEn": "LNGSHOT",
+      "album": "S.W.I.S.H.",
+      "skuCount": 1,
+      "benefit": false,
+      "deliveryDate": "2026-12-10",
+      "weversePriceMin": 10800,
+      "artist": "LNGSHOT",
+      "slug": "lngshot-s-w-i-s-h",
+      "versions": 5,
+      "retailers": 7,
+      "benefitCount": 0,
+      "soldCount": 4,
+      "eventCount": 0,
+      "fansignCount": 0,
+      "nextDeadline": null,
+      "rowCount": 20,
+      "artistKo": null,
+      "artistDisplay": "LNGSHOT",
+      "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2026/10/12/1Yunhj.jpg",
+      "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/10/12/1Yunhj.jpg",
+      "expired": {
+        "lastSeen": "2026-12-09"
+      },
+      "ogCard": "https://kpop-album.vercel.app/og/lngshot-s-w-i-s-h.png"
     },
     {
       "artistId": 34,
