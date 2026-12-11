@@ -1,5 +1,5 @@
 {
-  "stamp": "2026. 12. 11. 00:00:56",
+  "stamp": "2026. 12. 11. 12:53:01",
   "albums": [
     {
       "artistId": 321,
@@ -11,8 +11,8 @@
       "weversePriceMin": 23600,
       "artist": "LISA",
       "slug": "lisa-press-play-cd",
-      "versions": 1,
-      "retailers": 4,
+      "versions": 2,
+      "retailers": 5,
       "benefitCount": 1,
       "soldCount": 2,
       "eventCount": 0,
@@ -20,13 +20,148 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-14T07:00:00+09:00",
-        "rough": "3일 6시간"
+        "rough": "2일 18시간"
       },
-      "rowCount": 7,
+      "rowCount": 9,
       "artistKo": "리사",
       "artistDisplay": "리사(LISA)",
       "ogImage": "https://cdn-contents.weverseshop.io/public/shop/8e2b267f49165c9466aa4f8774a4d2a9.png",
       "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/10/12/ViN2SV.png"
+    },
+    {
+      "artistId": 171,
+      "artistEn": "AKB48",
+      "album": "69th Single (Limited Edition A)",
+      "skuCount": 1,
+      "benefit": true,
+      "deliveryDate": "2027-02-24",
+      "weversePriceMin": 29700,
+      "artist": "AKB48",
+      "slug": "akb48-69th-single-limited-edition-a",
+      "versions": 1,
+      "retailers": 1,
+      "benefitCount": 1,
+      "soldCount": 0,
+      "eventCount": 0,
+      "fansignCount": 0,
+      "nextDeadline": {
+        "label": "예약 배송 시작",
+        "at": "2027-02-24T18:00:00+09:00",
+        "rough": "75일 5시간"
+      },
+      "rowCount": 1,
+      "artistKo": null,
+      "artistDisplay": "AKB48",
+      "ogImage": "https://cdn-contents.weverseshop.io/public/shop/ee27325ab7e8be40f762879ccd59f03d.png",
+      "cover": "https://cdn-contents.weverseshop.io/public/shop/1502f522584307bfc61855b4897dd4eb.png"
+    },
+    {
+      "artistId": 171,
+      "artistEn": "AKB48",
+      "album": "69th Single (Limited Edition B)",
+      "skuCount": 1,
+      "benefit": true,
+      "deliveryDate": "2027-02-24",
+      "weversePriceMin": 29700,
+      "artist": "AKB48",
+      "slug": "akb48-69th-single-limited-edition-b",
+      "versions": 1,
+      "retailers": 1,
+      "benefitCount": 1,
+      "soldCount": 0,
+      "eventCount": 0,
+      "fansignCount": 0,
+      "nextDeadline": {
+        "label": "예약 배송 시작",
+        "at": "2027-02-24T18:00:00+09:00",
+        "rough": "75일 5시간"
+      },
+      "rowCount": 1,
+      "artistKo": null,
+      "artistDisplay": "AKB48",
+      "ogImage": "https://cdn-contents.weverseshop.io/public/shop/1f6f9e3038832bad3b26c15016459257.png",
+      "cover": "https://cdn-contents.weverseshop.io/public/shop/2e1258d7a83793efdc167a774c9011c4.png"
+    },
+    {
+      "artistId": 171,
+      "artistEn": "AKB48",
+      "album": "69th Single (Limited Edition C)",
+      "skuCount": 1,
+      "benefit": true,
+      "deliveryDate": "2027-02-24",
+      "weversePriceMin": 29700,
+      "artist": "AKB48",
+      "slug": "akb48-69th-single-limited-edition-c",
+      "versions": 1,
+      "retailers": 1,
+      "benefitCount": 1,
+      "soldCount": 0,
+      "eventCount": 0,
+      "fansignCount": 0,
+      "nextDeadline": {
+        "label": "예약 배송 시작",
+        "at": "2027-02-24T18:00:00+09:00",
+        "rough": "75일 5시간"
+      },
+      "rowCount": 1,
+      "artistKo": null,
+      "artistDisplay": "AKB48",
+      "ogImage": "https://cdn-contents.weverseshop.io/public/shop/c38ceb49f4203c2f750059ec372efbbc.png",
+      "cover": "https://cdn-contents.weverseshop.io/public/shop/cc3842fd9393f9a9e4aa7aa8c23806a3.png"
+    },
+    {
+      "artistId": 171,
+      "artistEn": "AKB48",
+      "album": "69th Single (Standard Edition)",
+      "skuCount": 1,
+      "benefit": true,
+      "deliveryDate": "2027-02-24",
+      "weversePriceMin": 22200,
+      "artist": "AKB48",
+      "slug": "akb48-69th-single-standard-edition",
+      "versions": 1,
+      "retailers": 1,
+      "benefitCount": 1,
+      "soldCount": 0,
+      "eventCount": 0,
+      "fansignCount": 0,
+      "nextDeadline": {
+        "label": "예약 배송 시작",
+        "at": "2027-02-24T18:00:00+09:00",
+        "rough": "75일 5시간"
+      },
+      "rowCount": 1,
+      "artistKo": null,
+      "artistDisplay": "AKB48",
+      "ogImage": "https://cdn-contents.weverseshop.io/public/shop/11c9705d7d5de648c78844d246c0b784.png",
+      "cover": "https://cdn-contents.weverseshop.io/public/shop/63e1f28692c2fdc823aee2fa829ae555.png"
+    },
+    {
+      "artistId": 171,
+      "artistEn": "AKB48",
+      "album": "69th Single 4 Set",
+      "skuCount": 1,
+      "benefit": true,
+      "deliveryDate": "2027-02-24",
+      "weversePriceMin": 111300,
+      "artist": "AKB48",
+      "slug": "akb48-69th-single-4-set",
+      "versions": 1,
+      "retailers": 1,
+      "benefitCount": 1,
+      "soldCount": 0,
+      "eventCount": 0,
+      "fansignCount": 0,
+      "nextDeadline": {
+        "label": "예약 배송 시작",
+        "at": "2027-02-24T18:00:00+09:00",
+        "rough": "75일 5시간"
+      },
+      "rowCount": 1,
+      "artistKo": null,
+      "artistDisplay": "AKB48",
+      "ogImage": "https://cdn-contents.weverseshop.io/public/shop/f48d7d4066471bdc2b6c80ab238f071c.png",
+      "cover": "https://cdn-contents.weverseshop.io/public/shop/450ae5e9fc860a1f8570467feed07c8a.png"
     },
     {
       "artistId": 255,
@@ -47,7 +182,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-01-18T07:00:00+09:00",
-        "rough": "38일 6시간"
+        "rough": "37일 18시간"
       },
       "rowCount": 52,
       "artistKo": "코르티스",
