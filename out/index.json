@@ -1,5 +1,5 @@
 {
-  "stamp": "2026. 12. 11. 12:53:01",
+  "stamp": "2026. 12. 12. 01:02:13",
   "albums": [
     {
       "artistId": 321,
@@ -20,7 +20,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-14T07:00:00+09:00",
-        "rough": "2일 18시간"
+        "rough": "2일 5시간"
       },
       "rowCount": 9,
       "artistKo": "리사",
@@ -47,7 +47,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "75일 5시간"
+        "rough": "74일 16시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -74,7 +74,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "75일 5시간"
+        "rough": "74일 16시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -101,7 +101,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "75일 5시간"
+        "rough": "74일 16시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -128,7 +128,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "75일 5시간"
+        "rough": "74일 16시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -155,7 +155,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "75일 5시간"
+        "rough": "74일 16시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -182,7 +182,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-01-18T07:00:00+09:00",
-        "rough": "37일 18시간"
+        "rough": "37일 5시간"
       },
       "rowCount": 52,
       "artistKo": "코르티스",
