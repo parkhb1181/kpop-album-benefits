@@ -1162,3 +1162,10 @@
 {"at":"2026-12-11T03:52:37.001Z","type":"album.new","artist":"AKB48","album":"69th Single (Limited Edition C)"}
 {"at":"2026-12-11T03:52:37.001Z","type":"album.new","artist":"AKB48","album":"69th Single (Standard Edition)"}
 {"at":"2026-12-11T03:52:37.001Z","type":"album.new","artist":"AKB48","album":"69th Single 4 Set"}
+{"at":"2026-12-11T20:27:18.147Z","type":"event.new","label":"영상통화 팬사인회","artist":"키빗업","album":"2ND EP [NA-GARI]","id":23034,"url":"https://makestar.co/event/23034","endAt":"2026-12-13T23:59:59.999999+09:00"}
+{"at":"2026-12-11T20:27:18.147Z","type":"event.new","label":"영상통화 팬사인회","artist":"앤더블","album":"미니 2집 [Sequence 02: Attraction]","id":23018,"url":"https://makestar.co/event/23018","endAt":"2026-12-15T00:59:59.999999+09:00"}
+{"at":"2026-12-11T20:27:18.147Z","type":"event.new","label":"영상통화 팬사인회","artist":"에잇턴","album":"THE 3RD SINGLE ALBUM [8.X]","id":23003,"url":"https://makestar.co/event/23003","endAt":"2026-12-13T23:59:59.999999+09:00"}
+{"at":"2026-12-11T20:27:18.147Z","type":"event.new","label":"영상통화 팬사인회","artist":"샤오쥔","album":"미니 1집 [Hey, Somebody]","id":22859,"url":"https://makestar.co/event/22859","endAt":"2026-12-13T23:59:59.999999+09:00"}
+{"at":"2026-12-11T20:27:18.147Z","type":"event.new","label":"SPECIAL OFFLINE EVENT","artist":"NiziU","album":"미니 1집 [Sour Grapes]","id":22856,"url":"https://makestar.co/event/22856","endAt":"2026-12-14T23:59:59.999999+09:00"}
+{"at":"2026-12-11T20:27:18.147Z","type":"event.gone","label":"FANSIGN&PHOTO EVENT","artist":"마크","album":"Studio Album [WINDMILL]","id":22971}
+{"at":"2026-12-11T20:27:18.147Z","type":"event.gone","label":"럭키드로우","artist":"마크","album":"Studio Album [WINDMILL]","id":22767}
