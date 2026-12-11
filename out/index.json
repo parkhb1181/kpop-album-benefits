@@ -1,5 +1,5 @@
 {
-  "stamp": "2026. 12. 12. 01:02:13",
+  "stamp": "2026. 12. 12. 05:27:48",
   "albums": [
     {
       "artistId": 321,
@@ -20,7 +20,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-14T07:00:00+09:00",
-        "rough": "2일 5시간"
+        "rough": "2일 1시간"
       },
       "rowCount": 9,
       "artistKo": "리사",
@@ -47,7 +47,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "74일 16시간"
+        "rough": "74일 12시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -74,7 +74,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "74일 16시간"
+        "rough": "74일 12시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -101,7 +101,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "74일 16시간"
+        "rough": "74일 12시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -128,7 +128,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "74일 16시간"
+        "rough": "74일 12시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -155,7 +155,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "74일 16시간"
+        "rough": "74일 12시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -173,8 +173,8 @@
       "weversePriceMin": 29700,
       "artist": "CORTIS",
       "slug": "cortis-greengreen-playextended",
-      "versions": 12,
-      "retailers": 7,
+      "versions": 11,
+      "retailers": 5,
       "benefitCount": 0,
       "soldCount": 12,
       "eventCount": 0,
@@ -182,9 +182,9 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-01-18T07:00:00+09:00",
-        "rough": "37일 5시간"
+        "rough": "37일 1시간"
       },
-      "rowCount": 52,
+      "rowCount": 36,
       "artistKo": "코르티스",
       "artistDisplay": "코르티스(CORTIS)",
       "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2026/12/07/bY41GK.jpg",
