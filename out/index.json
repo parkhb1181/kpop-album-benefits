@@ -1,5 +1,5 @@
 {
-  "stamp": "2026. 12. 13. 00:19:34",
+  "stamp": "2026. 12. 13. 11:22:02",
   "albums": [
     {
       "artistId": 321,
@@ -20,7 +20,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-14T07:00:00+09:00",
-        "rough": "1일 6시간"
+        "rough": "19시간 35분"
       },
       "rowCount": 9,
       "artistKo": "리사",
@@ -47,7 +47,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "73일 17시간"
+        "rough": "73일 6시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -74,7 +74,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "73일 17시간"
+        "rough": "73일 6시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -101,7 +101,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "73일 17시간"
+        "rough": "73일 6시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -128,7 +128,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "73일 17시간"
+        "rough": "73일 6시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -155,7 +155,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "73일 17시간"
+        "rough": "73일 6시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -174,7 +174,7 @@
       "artist": "CORTIS",
       "slug": "cortis-greengreen-playextended",
       "versions": 12,
-      "retailers": 7,
+      "retailers": 6,
       "benefitCount": 0,
       "soldCount": 12,
       "eventCount": 0,
@@ -182,9 +182,9 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-01-18T07:00:00+09:00",
-        "rough": "36일 6시간"
+        "rough": "35일 19시간"
       },
-      "rowCount": 52,
+      "rowCount": 45,
       "artistKo": "코르티스",
       "artistDisplay": "코르티스(CORTIS)",
       "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2026/12/07/bY41GK.jpg",
