@@ -1,33 +1,6 @@
 {
-  "stamp": "2026. 12. 13. 23:06:16",
+  "stamp": "2026. 12. 14. 01:25:42",
   "albums": [
-    {
-      "artistId": 321,
-      "artistEn": "LISA",
-      "album": "Press Play CD",
-      "skuCount": 1,
-      "benefit": true,
-      "deliveryDate": "2026-12-14",
-      "weversePriceMin": 23600,
-      "artist": "LISA",
-      "slug": "lisa-press-play-cd",
-      "versions": 2,
-      "retailers": 5,
-      "benefitCount": 1,
-      "soldCount": 2,
-      "eventCount": 0,
-      "fansignCount": 0,
-      "nextDeadline": {
-        "label": "예약 배송 시작",
-        "at": "2026-12-14T07:00:00+09:00",
-        "rough": "7시간 51분"
-      },
-      "rowCount": 9,
-      "artistKo": "리사",
-      "artistDisplay": "리사(LISA)",
-      "ogImage": "https://cdn-contents.weverseshop.io/public/shop/8e2b267f49165c9466aa4f8774a4d2a9.png",
-      "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/10/12/ViN2SV.png"
-    },
     {
       "artistId": 171,
       "artistEn": "AKB48",
@@ -47,7 +20,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "72일 18시간"
+        "rough": "72일 16시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -74,7 +47,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "72일 18시간"
+        "rough": "72일 16시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -101,7 +74,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "72일 18시간"
+        "rough": "72일 16시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -128,7 +101,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "72일 18시간"
+        "rough": "72일 16시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -155,40 +128,13 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "72일 18시간"
+        "rough": "72일 16시간"
       },
       "rowCount": 1,
       "artistKo": null,
       "artistDisplay": "AKB48",
       "ogImage": "https://cdn-contents.weverseshop.io/public/shop/f48d7d4066471bdc2b6c80ab238f071c.png",
       "cover": "https://cdn-contents.weverseshop.io/public/shop/450ae5e9fc860a1f8570467feed07c8a.png"
-    },
-    {
-      "artistId": 255,
-      "artistEn": "CORTIS",
-      "album": "GREENGREEN_playextended",
-      "skuCount": 1,
-      "benefit": false,
-      "deliveryDate": "2027-01-18",
-      "weversePriceMin": 29700,
-      "artist": "CORTIS",
-      "slug": "cortis-greengreen-playextended",
-      "versions": 12,
-      "retailers": 7,
-      "benefitCount": 0,
-      "soldCount": 12,
-      "eventCount": 0,
-      "fansignCount": 0,
-      "nextDeadline": {
-        "label": "예약 배송 시작",
-        "at": "2027-01-18T07:00:00+09:00",
-        "rough": "35일 7시간"
-      },
-      "rowCount": 51,
-      "artistKo": "코르티스",
-      "artistDisplay": "코르티스(CORTIS)",
-      "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2026/12/07/bY41GK.jpg",
-      "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/12/07/bY41GK.jpg"
     },
     {
       "artistId": 25,
@@ -1487,6 +1433,33 @@
       "ogCard": "https://kpop-album.vercel.app/og/seventeen-%EC%A0%95%ED%95%9Cx%EC%A1%B0%EC%8A%88%EC%95%84-1st-mini-album-dreamscape-kit-ver.png"
     },
     {
+      "artistId": 321,
+      "artistEn": "LISA",
+      "album": "Press Play CD",
+      "skuCount": 1,
+      "benefit": true,
+      "deliveryDate": "2026-12-14",
+      "weversePriceMin": 23600,
+      "artist": "LISA",
+      "slug": "lisa-press-play-cd",
+      "versions": 2,
+      "retailers": 5,
+      "benefitCount": 1,
+      "soldCount": 2,
+      "eventCount": 0,
+      "fansignCount": 0,
+      "nextDeadline": null,
+      "rowCount": 9,
+      "artistKo": "리사",
+      "artistDisplay": "리사(LISA)",
+      "ogImage": "https://cdn-contents.weverseshop.io/public/shop/8e2b267f49165c9466aa4f8774a4d2a9.png",
+      "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/10/12/ViN2SV.png",
+      "expired": {
+        "lastSeen": "2026-12-13"
+      },
+      "ogCard": "https://kpop-album.vercel.app/og/lisa-press-play-cd.png"
+    },
+    {
       "artistId": 2,
       "artistEn": "BTS",
       "album": "'ARIRANG' (Deluxe Vinyl)",
@@ -1998,6 +1971,33 @@
         "lastSeen": "2026-11-26"
       },
       "ogCard": "https://kpop-album.vercel.app/og/cortis-greengreen.png"
+    },
+    {
+      "artistId": 255,
+      "artistEn": "CORTIS",
+      "album": "GREENGREEN_playextended",
+      "skuCount": 1,
+      "benefit": false,
+      "deliveryDate": "2027-01-18",
+      "weversePriceMin": 29700,
+      "artist": "CORTIS",
+      "slug": "cortis-greengreen-playextended",
+      "versions": 12,
+      "retailers": 7,
+      "benefitCount": 0,
+      "soldCount": 12,
+      "eventCount": 0,
+      "fansignCount": 0,
+      "nextDeadline": null,
+      "rowCount": 51,
+      "artistKo": "코르티스",
+      "artistDisplay": "코르티스(CORTIS)",
+      "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2026/12/07/bY41GK.jpg",
+      "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/12/07/bY41GK.jpg",
+      "expired": {
+        "lastSeen": "2026-12-13"
+      },
+      "ogCard": "https://kpop-album.vercel.app/og/cortis-greengreen-playextended.png"
     },
     {
       "artistId": 164,
