@@ -1169,3 +1169,5 @@
 {"at":"2026-12-11T20:27:18.147Z","type":"event.new","label":"SPECIAL OFFLINE EVENT","artist":"NiziU","album":"미니 1집 [Sour Grapes]","id":22856,"url":"https://makestar.co/event/22856","endAt":"2026-12-14T23:59:59.999999+09:00"}
 {"at":"2026-12-11T20:27:18.147Z","type":"event.gone","label":"FANSIGN&PHOTO EVENT","artist":"마크","album":"Studio Album [WINDMILL]","id":22971}
 {"at":"2026-12-11T20:27:18.147Z","type":"event.gone","label":"럭키드로우","artist":"마크","album":"Studio Album [WINDMILL]","id":22767}
+{"at":"2026-12-13T02:21:31.642Z","type":"event.new","label":"럭키드로우","artist":"나연","album":"SINGLE “NA-sty”","id":22491,"url":"https://makestar.co/event/22491","endAt":"2026-12-17T23:59:59.999999+09:00"}
+{"at":"2026-12-13T02:21:31.642Z","type":"event.gone","label":"영상통화 팬사인회","artist":"키스오브라이프","album":"3rd Single [SWEAT]","id":22486}
