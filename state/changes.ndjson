@@ -1181,3 +1181,4 @@
 {"at":"2026-12-13T16:24:57.518Z","type":"event.gone","label":"예약 특전 포토카드","artist":"김지웅","album":"1st EP [NOISE IN BLUE]","id":22520}
 {"at":"2026-12-13T16:24:57.518Z","type":"album.gone","artist":"LISA","album":"Press Play CD"}
 {"at":"2026-12-13T16:24:57.518Z","type":"album.gone","artist":"CORTIS","album":"GREENGREEN_playextended"}
+{"at":"2026-12-14T06:37:27.274Z","type":"event.new","label":"영상통화 팬사인회","artist":"이븐","album":"6th Mini Album [on our noise]","id":22832,"url":"https://makestar.co/event/22832","endAt":"2026-12-16T23:59:59.999999+09:00"}

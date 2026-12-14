@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-13T16:24:57.518Z",
-  "lastDeep": "2026-12-13T16:24:57.518Z",
+  "checkedAt": "2026-12-14T06:37:27.274Z",
+  "lastDeep": "2026-12-14T06:37:27.274Z",
   "events": [
     {
       "id": 23018,
@@ -182,6 +182,32 @@
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11063_NIZIU_10_banner_sub.png_2026-12-08_163241670849.png",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11063_NIZIU_10_banner_sub.png_2026-12-08_163241670849_thumb.jpeg"
+      }
+    },
+    {
+      "id": 22832,
+      "url": "https://makestar.co/event/22832",
+      "type": "MEET&CALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "이븐 (EVNNE) 6th Mini Album [on: our noise] SPECIAL OFFLINE&MEET&CALL EVENT",
+      "titleEn": "이븐 (EVNNE) 6th Mini Album [on: our noise] SPECIAL OFFLINE&MEET&CALL EVENT",
+      "album": "6th Mini Album [on our noise]",
+      "albumEn": "6th Mini Album [on our noise]",
+      "artist": "이븐",
+      "artistEn": "EVNNE",
+      "releaseDate": "2026-10-19",
+      "from": "2026.12.14",
+      "to": "2026.12.16",
+      "startAt": "2026-12-14T15:00:00+09:00",
+      "endAt": "2026-12-16T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.17",
+      "productId": 11169,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11169_EVNNE_4_banner_sub.png_2026-12-10_140356341449.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11169_EVNNE_4_banner_sub.png_2026-12-10_140356341449_thumb.jpeg"
       }
     },
     {
