@@ -1186,3 +1186,7 @@
 {"at":"2026-12-15T02:45:29.648Z","type":"event.new","label":"FANSIGN&PHOTO EVENT","artist":"마크","album":"Studio Album [WINDMILL]","id":22986,"url":"https://makestar.co/event/22986","endAt":"2026-12-17T23:59:59.999999+09:00"}
 {"at":"2026-12-15T02:45:29.648Z","type":"event.gone","label":"영상통화 팬사인회","artist":"앤더블","album":"미니 2집 [Sequence 02: Attraction]","id":23018}
 {"at":"2026-12-15T02:45:29.648Z","type":"event.gone","label":"SPECIAL OFFLINE EVENT","artist":"NiziU","album":"미니 1집 [Sour Grapes]","id":22856}
+{"at":"2026-12-15T22:37:51.283Z","type":"event.new","label":"예약 특전 포토카드","artist":"누에라","album":"Mini Album [TOAST]","id":23047,"url":"https://makestar.co/event/23047","endAt":"2027-01-05T23:59:59.999999+09:00"}
+{"at":"2026-12-15T22:37:51.283Z","type":"event.new","label":"예약 특전 포토카드","artist":"누에라","album":"Mini Album [TOAST]","id":23046,"url":"https://makestar.co/event/23046","endAt":"2027-01-05T23:59:59.999999+09:00"}
+{"at":"2026-12-15T22:37:51.283Z","type":"event.new","label":"대면 팬사인회","artist":"엔하이픈","album":"[THE SIN : PARALLEL WORLD]","id":22831,"url":"https://makestar.co/event/22831","endAt":"2026-12-22T00:59:59.999999+09:00"}
+{"at":"2026-12-15T22:37:51.283Z","type":"event.new","label":"PHOTO EVENT","artist":"도경수","album":"미니 4집 [DOPAMINE]","id":22741,"url":"https://makestar.co/event/22741","endAt":"2026-12-17T23:59:59.999999+09:00"}
