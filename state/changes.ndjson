@@ -1192,3 +1192,4 @@
 {"at":"2026-12-15T22:37:51.283Z","type":"event.new","label":"PHOTO EVENT","artist":"도경수","album":"미니 4집 [DOPAMINE]","id":22741,"url":"https://makestar.co/event/22741","endAt":"2026-12-17T23:59:59.999999+09:00"}
 {"at":"2026-12-16T09:58:01.455Z","type":"event.new","label":"영상통화 팬사인회","artist":"NCT 127","album":"정규 7집 [BLINGY]","id":22976,"url":"https://makestar.co/event/22976","endAt":"2026-12-20T23:59:59.999999+09:00"}
 {"at":"2026-12-16T09:58:01.455Z","type":"event.new","label":"대면 팬사인회","artist":"EXO-KASE","album":"미니 1집 [Waking Up The City]","id":22899,"url":"https://makestar.co/event/22899","endAt":"2026-12-20T23:59:59.999999+09:00"}
+{"at":"2026-12-16T19:50:09.788Z","type":"event.gone","label":"영상통화 팬사인회","artist":"이븐","album":"6th Mini Album [on our noise]","id":22832}
