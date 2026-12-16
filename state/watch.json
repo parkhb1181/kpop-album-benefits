@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-15T22:37:51.283Z",
-  "lastDeep": "2026-12-15T22:37:51.283Z",
+  "checkedAt": "2026-12-16T09:58:01.455Z",
+  "lastDeep": "2026-12-16T09:58:01.455Z",
   "events": [
     {
       "id": 23050,
@@ -104,6 +104,32 @@
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11293_MARK_LEE_4_banner_sub.png_2026-12-09_132708926716.png",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11293_MARK_LEE_4_banner_sub.png_2026-12-09_132708926716_thumb.jpeg"
+      }
+    },
+    {
+      "id": 22976,
+      "url": "https://makestar.co/event/22976",
+      "type": "VIDEOCALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "NCT 127 The 7th Album ‘BLINGY’ 1:1 VIDEO CALL IN TAIPEI",
+      "titleEn": "NCT 127 The 7th Album ‘BLINGY’ 1:1 VIDEO CALL IN TAIPEI",
+      "album": "정규 7집 [BLINGY]",
+      "albumEn": "7th Full Album [BLINGY]",
+      "artist": "NCT 127",
+      "artistEn": "NCT 127",
+      "releaseDate": "2026-08-24",
+      "from": "2026.12.16",
+      "to": "2026.12.20",
+      "startAt": "2026-12-16T15:00:00+09:00",
+      "endAt": "2026-12-20T23:59:59.999999+09:00",
+      "dday": 5,
+      "closing": false,
+      "winnerAt": "2026.12.21",
+      "productId": 10940,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10940_NCT_127_18_BANNER_SUB.png_2026-12-15_144553751949.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10940_NCT_127_18_BANNER_SUB.png_2026-12-15_144553751949_thumb.jpeg"
       }
     },
     {
@@ -234,6 +260,32 @@
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/R.E.D_%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80_%EC%8D%B8%EB%84%A4%EC%9D%BC_2.jpg_2026-12-03_150731361507.jpg",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/R.E.D_%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80_%EC%8D%B8%EB%84%A4%EC%9D%BC_2.jpg_2026-12-03_150731361507_thumb.jpeg"
+      }
+    },
+    {
+      "id": 22899,
+      "url": "https://makestar.co/event/22899",
+      "type": "FANSIGN",
+      "label": "대면 팬사인회",
+      "fansign": true,
+      "title": "EXO-KASE The 1st Mini Album ‘Waking Up The City’ FANSIGN EVENT IN KUALA LUMPUR",
+      "titleEn": "EXO-KASE The 1st Mini Album ‘Waking Up The City’ FANSIGN EVENT IN KUALA LUMPUR",
+      "album": "미니 1집 [Waking Up The City]",
+      "albumEn": "1st Mini Album [Waking Up The City]",
+      "artist": "EXO-KASE",
+      "artistEn": "EXO-KASE",
+      "releaseDate": "2026-12-01",
+      "from": "2026.12.16",
+      "to": "2026.12.20",
+      "startAt": "2026-12-16T18:00:00+09:00",
+      "endAt": "2026-12-20T23:59:59.999999+09:00",
+      "dday": 5,
+      "closing": false,
+      "winnerAt": "2026.12.21",
+      "productId": 11320,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11320_EXO-KASE_5_Banner_thumb.jpg_2026-12-15_174429447559.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11320_EXO-KASE_5_Banner_thumb.jpg_2026-12-15_174429447559_thumb.jpeg"
       }
     },
     {
