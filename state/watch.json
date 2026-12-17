@@ -1,7 +1,85 @@
 {
-  "checkedAt": "2026-12-17T01:16:32.256Z",
-  "lastDeep": "2026-12-17T01:16:32.256Z",
+  "checkedAt": "2026-12-17T07:34:13.033Z",
+  "lastDeep": "2026-12-17T07:34:13.033Z",
   "events": [
+    {
+      "id": 23091,
+      "url": "https://makestar.co/event/23091",
+      "type": "VIDEOCALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "TUNEXX 2ND MINI ALBUM [BLUE MODE] VIDEO CALL EVENT",
+      "titleEn": "TUNEXX 2ND MINI ALBUM [BLUE MODE] VIDEO CALL EVENT",
+      "album": "미니 2집 [BLUE MODE]",
+      "albumEn": "2nd Mini Album [BLUE MODE]",
+      "artist": "튜넥스",
+      "artistEn": "TUNEXX",
+      "releaseDate": "2026-09-02",
+      "from": "2026.12.17",
+      "to": "2026.12.19",
+      "startAt": "2026-12-17T15:00:00+09:00",
+      "endAt": "2026-12-19T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.21",
+      "productId": 10988,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10988_TUNEXX_6_Thumb.jpg_2026-12-16_152214907118.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10988_TUNEXX_6_Thumb.jpg_2026-12-16_152214907118_thumb.jpeg"
+      }
+    },
+    {
+      "id": 23073,
+      "url": "https://makestar.co/event/23073",
+      "type": "MEET&CALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "oftheblue [out of the blue] PRE-ORDER MEET&CALL EVENT",
+      "titleEn": "oftheblue [out of the blue] PRE-ORDER MEET&CALL EVENT",
+      "album": "[out of the blue]",
+      "albumEn": "[out of the blue]",
+      "artist": "oftheblue",
+      "artistEn": "oftheblue",
+      "releaseDate": "2027-01-11",
+      "from": "2026.12.17",
+      "to": "2026.12.19",
+      "startAt": "2026-12-17T12:00:00+09:00",
+      "endAt": "2026-12-19T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.21",
+      "productId": 11302,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11302_OFTHEBLUE_7_banner_sub.png_2026-12-16_115606498045.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11302_OFTHEBLUE_7_banner_sub.png_2026-12-16_115606498045_thumb.jpeg"
+      }
+    },
+    {
+      "id": 23067,
+      "url": "https://makestar.co/event/23067",
+      "type": "FANSIGN&PHOTO EVENT",
+      "label": "FANSIGN&PHOTO EVENT",
+      "fansign": false,
+      "title": "CHAERYEONG(ITZY) <Lovesick> FANSIGN & PHOTO & VIDEO CALL EVENT IN HONGKONG",
+      "titleEn": "CHAERYEONG(ITZY) <Lovesick> FANSIGN & PHOTO & VIDEO CALL EVENT IN HONGKONG",
+      "album": "미니 1집 [Lovesick]",
+      "albumEn": "1st Mini Album [Lovesick]",
+      "artist": "채령",
+      "artistEn": "CHAERYEONG",
+      "releaseDate": "2026-11-09",
+      "from": "2026.12.17",
+      "to": "2026.12.21",
+      "startAt": "2026-12-17T16:00:00+09:00",
+      "endAt": "2026-12-21T00:59:59.999999+09:00",
+      "dday": 4,
+      "closing": false,
+      "winnerAt": "2026.12.21",
+      "productId": 11148,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11148_CHAERYEONG_10_banner_sub.png_2026-12-15_183834727588.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11148_CHAERYEONG_10_banner_sub.png_2026-12-15_183834727588_thumb.jpeg"
+      }
+    },
     {
       "id": 23050,
       "url": "https://makestar.co/event/23050",
@@ -78,6 +156,58 @@
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11536_NOUERA_1_banner_sub.png_2026-12-14_174726418451.png",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11536_NOUERA_1_banner_sub.png_2026-12-14_174726418451_thumb.jpeg"
+      }
+    },
+    {
+      "id": 23026,
+      "url": "https://makestar.co/event/23026",
+      "type": "MEET&CALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "MCND 7th Mini Album [Devil Youth Club] MEET&CALL EVENT",
+      "titleEn": "MCND 7th Mini Album [Devil Youth Club] MEET&CALL EVENT",
+      "album": "7th Mini Album [Devil Youth Club]",
+      "albumEn": "7th Mini Album [Devil Youth Club]",
+      "artist": "MCND",
+      "artistEn": "MCND",
+      "releaseDate": "2026-09-10",
+      "from": "2026.12.17",
+      "to": "2026.12.21",
+      "startAt": "2026-12-17T15:00:00+09:00",
+      "endAt": "2026-12-21T23:59:59.999999+09:00",
+      "dday": 5,
+      "closing": false,
+      "winnerAt": "2026.12.22",
+      "productId": 11056,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11056_MCND_3_Banner_Sub.png_2026-12-15_171339476152.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11056_MCND_3_Banner_Sub.png_2026-12-15_171339476152_thumb.jpeg"
+      }
+    },
+    {
+      "id": 23020,
+      "url": "https://makestar.co/event/23020",
+      "type": "MEET&CALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "NMIXX 6th EP [Strange Muse] MEET&CALL EVENT",
+      "titleEn": "NMIXX 6th EP [Strange Muse] MEET&CALL EVENT",
+      "album": "미니 6집 [Strange Muse]",
+      "albumEn": "6th Mini Album [Strange Muse]",
+      "artist": "엔믹스",
+      "artistEn": "NMIXX",
+      "releaseDate": "2026-10-19",
+      "from": "2026.12.17",
+      "to": "2026.12.19",
+      "startAt": "2026-12-17T12:00:00+09:00",
+      "endAt": "2026-12-19T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.21",
+      "productId": 11113,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11113_NMIXX_12_banner_sub.png_2026-12-15_173320691739.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11113_NMIXX_12_banner_sub.png_2026-12-15_173320691739_thumb.jpeg"
       }
     },
     {
