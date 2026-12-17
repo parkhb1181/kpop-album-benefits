@@ -1,5 +1,5 @@
 {
-  "stamp": "2026. 12. 17. 15:51:29",
+  "stamp": "2026. 12. 17. 16:34:40",
   "albums": [
     {
       "artistId": 171,
@@ -20,7 +20,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "69일 2시간"
+        "rough": "69일 1시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -47,7 +47,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "69일 2시간"
+        "rough": "69일 1시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -74,7 +74,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "69일 2시간"
+        "rough": "69일 1시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -101,7 +101,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "69일 2시간"
+        "rough": "69일 1시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -128,7 +128,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "69일 2시간"
+        "rough": "69일 1시간"
       },
       "rowCount": 1,
       "artistKo": null,
