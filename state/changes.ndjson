@@ -1198,3 +1198,9 @@
 {"at":"2026-12-17T07:34:13.033Z","type":"event.new","label":"FANSIGN&PHOTO EVENT","artist":"채령","album":"미니 1집 [Lovesick]","id":23067,"url":"https://makestar.co/event/23067","endAt":"2026-12-21T00:59:59.999999+09:00"}
 {"at":"2026-12-17T07:34:13.033Z","type":"event.new","label":"영상통화 팬사인회","artist":"MCND","album":"7th Mini Album [Devil Youth Club]","id":23026,"url":"https://makestar.co/event/23026","endAt":"2026-12-21T23:59:59.999999+09:00"}
 {"at":"2026-12-17T07:34:13.033Z","type":"event.new","label":"영상통화 팬사인회","artist":"엔믹스","album":"미니 6집 [Strange Muse]","id":23020,"url":"https://makestar.co/event/23020","endAt":"2026-12-19T23:59:59.999999+09:00"}
+{"at":"2026-12-17T19:20:20.656Z","type":"event.gone","label":"FANSIGN&PHOTO EVENT","artist":"마크","album":"Studio Album [WINDMILL]","id":22986}
+{"at":"2026-12-17T19:20:20.656Z","type":"event.gone","label":"PHOTO EVENT","artist":"도경수","album":"미니 4집 [DOPAMINE]","id":22741}
+{"at":"2026-12-17T19:20:20.656Z","type":"event.gone","label":"럭키드로우","artist":"나연","album":"SINGLE “NA-sty”","id":22491}
+{"at":"2026-12-17T19:20:20.656Z","type":"event.gone","label":"예약 특전 포토카드","artist":"알파드라이브원","album":"2027 SEASON’S GREETINGS","id":21630}
+{"at":"2026-12-17T19:20:20.656Z","type":"event.gone","label":"예약 특전 포토카드","artist":"이즈나","album":"2027 SEASON’S GREETINGS [VACATION CLUB with izna]","id":21574}
+{"at":"2026-12-17T19:20:20.656Z","type":"event.gone","label":"예약 특전 포토카드","artist":"ZEROBASEONE","album":"2027 SEASON'S GREETINGS [FARMER'S LAB]","id":21573}
