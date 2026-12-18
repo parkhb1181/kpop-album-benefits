@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-18T01:58:27.507Z",
-  "lastDeep": "2026-12-18T01:58:27.507Z",
+  "checkedAt": "2026-12-18T07:56:43.695Z",
+  "lastDeep": "2026-12-18T07:56:43.695Z",
   "events": [
     {
       "id": 23091,
@@ -81,6 +81,58 @@
       }
     },
     {
+      "id": 23059,
+      "url": "https://makestar.co/event/23059",
+      "type": "SPECIAL OFFLINE EVENT",
+      "label": "SPECIAL OFFLINE EVENT",
+      "fansign": false,
+      "title": "ATEEZ(에이티즈) 15TH MINI ALBUM [GOLDEN HOUR : Part.6] (POCAALBUM) 1:1 SPECIAL OFFLINE EVENT",
+      "titleEn": "ATEEZ(에이티즈) 15TH MINI ALBUM [GOLDEN HOUR : Part.6] (POCAALBUM) 1:1 SPECIAL OFFLINE EVENT",
+      "album": "15TH MINI ALBUM [GOLDEN HOUR : Part.6]",
+      "albumEn": "15TH MINI ALBUM [GOLDEN HOUR : Part.6]",
+      "artist": "에이티즈",
+      "artistEn": "ATEEZ",
+      "releaseDate": "2026-11-13",
+      "from": "2026.12.18",
+      "to": "2026.12.20",
+      "startAt": "2026-12-18T15:00:00+09:00",
+      "endAt": "2026-12-20T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.21",
+      "productId": 11205,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11205_ATEEZ_6_Banner_Sub.jpg_2026-12-16_200209675224.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11205_ATEEZ_6_Banner_Sub.jpg_2026-12-16_200209675224_thumb.jpeg"
+      }
+    },
+    {
+      "id": 23058,
+      "url": "https://makestar.co/event/23058",
+      "type": "VIDEOCALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "KickFlip The 5th Mini Album 'KICK OFF THE WALL Pt. 1' Video Call Event Part.3",
+      "titleEn": "KickFlip The 5th Mini Album ‘KICK OFF THE WALL Pt. 1’ Video Call Event Part.3",
+      "album": "미니 5집 [KICK OFF THE WALL Pt.1]",
+      "albumEn": "5th Mini Album [KICK OFF THE WALL Pt.1]",
+      "artist": "킥플립",
+      "artistEn": "KickFlip",
+      "releaseDate": "2026-10-06",
+      "from": "2026.12.18",
+      "to": "2026.12.20",
+      "startAt": "2026-12-18T15:00:00+09:00",
+      "endAt": "2026-12-20T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.21",
+      "productId": 11062,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11062_KICKFLIP_21_banner_sub.jpg_2026-12-17_105533456816.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11062_KICKFLIP_21_banner_sub.jpg_2026-12-17_105533456816_thumb.jpeg"
+      }
+    },
+    {
       "id": 23050,
       "url": "https://makestar.co/event/23050",
       "type": "LUCKYDRAW",
@@ -104,6 +156,32 @@
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11320_EXO-KASE_7_Banner_thumb.jpg_2026-12-14_110604642456.jpg",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11320_EXO-KASE_7_Banner_thumb.jpg_2026-12-14_110604642456_thumb.jpeg"
+      }
+    },
+    {
+      "id": 23049,
+      "url": "https://makestar.co/event/23049",
+      "type": "LUCKYDRAW",
+      "label": "럭키드로우",
+      "fansign": false,
+      "title": "AHOF (아홉) 미니 3집 [RUN TO YOU] (DIGIPACK Ver.) LUCKY DRAW EVENT",
+      "titleEn": "AHOF (아홉) The 3rd Mini Album [RUN TO YOU] (DIGIPACK Ver.) LUCKY DRAW EVENT",
+      "album": "미니 3집 [RUN TO YOU]",
+      "albumEn": "3rd Mini Album [RUN TO YOU]",
+      "artist": "아홉",
+      "artistEn": "AHOF",
+      "releaseDate": "2026-07-08",
+      "from": "2026.12.18",
+      "to": "2026.12.22",
+      "startAt": "2026-12-18T15:00:00+09:00",
+      "endAt": "2026-12-22T23:59:59.999999+09:00",
+      "dday": 5,
+      "closing": false,
+      "winnerAt": "2026.12.23",
+      "productId": 10797,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10797_AHOF_5_Sub.png_2026-12-16_190405461359.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10797_AHOF_5_Sub.png_2026-12-16_190405461359_thumb.jpeg"
       }
     },
     {
@@ -237,6 +315,32 @@
       }
     },
     {
+      "id": 22964,
+      "url": "https://makestar.co/event/22964",
+      "type": "FANSIGN&PHOTO EVENT",
+      "label": "FANSIGN&PHOTO EVENT",
+      "fansign": false,
+      "title": "KickFlip The 5th Mini Album [KICK OFF THE WALL Pt. 1] (POCAALBUM Ver.) FANSIGN & PHOTO & 1:1 BAKERY EVENT IN SINGAPORE",
+      "titleEn": "KickFlip The 5th Mini Album [KICK OFF THE WALL Pt. 1] (POCAALBUM Ver.) FANSIGN & PHOTO & 1:1 BAKERY EVENT IN SINGAPORE",
+      "album": "미니 5집 [KICK OFF THE WALL Pt.1]",
+      "albumEn": "5th Mini Album [KICK OFF THE WALL Pt.1]",
+      "artist": "킥플립",
+      "artistEn": "KickFlip",
+      "releaseDate": "2026-10-06",
+      "from": "2026.12.18",
+      "to": "2026.12.22",
+      "startAt": "2026-12-18T16:00:00+09:00",
+      "endAt": "2026-12-22T00:59:59.999999+09:00",
+      "dday": 4,
+      "closing": false,
+      "winnerAt": "2026.12.22",
+      "productId": 11062,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11062_KICKFLIP_19_banner_sub.jpg_2026-12-16_125229014770.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11062_KICKFLIP_19_banner_sub.jpg_2026-12-16_125229014770_thumb.jpeg"
+      }
+    },
+    {
       "id": 22963,
       "url": "https://makestar.co/event/22963",
       "type": "SPECIAL EVENT",
@@ -286,6 +390,32 @@
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11302_OFTHEBLUE_5_banner_sub.png_2026-12-04_165455866044.png",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11302_OFTHEBLUE_5_banner_sub.png_2026-12-04_165455866044_thumb.jpeg"
+      }
+    },
+    {
+      "id": 22958,
+      "url": "https://makestar.co/event/22958",
+      "type": "ONLINE PHOTO&CALL",
+      "label": "ONLINE PHOTO&CALL",
+      "fansign": false,
+      "title": "ATEEZ(에이티즈) 15TH MINI ALBUM [GOLDEN HOUR : Part.6] (POCAALBUM) FIRST 1:1 ONLINE PHOTO&CALL EVENT",
+      "titleEn": "ATEEZ(에이티즈) 15TH MINI ALBUM [GOLDEN HOUR : Part.6] (POCAALBUM) FIRST 1:1 ONLINE PHOTO&CALL EVENT",
+      "album": "15TH MINI ALBUM [GOLDEN HOUR : Part.6]",
+      "albumEn": "15TH MINI ALBUM [GOLDEN HOUR : Part.6]",
+      "artist": "에이티즈",
+      "artistEn": "ATEEZ",
+      "releaseDate": "2026-11-13",
+      "from": "2026.12.18",
+      "to": "2026.12.20",
+      "startAt": "2026-12-18T15:00:00+09:00",
+      "endAt": "2026-12-20T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.22",
+      "productId": 11205,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11205_ATEEZ_5_Banner_Sub.jpg_2026-12-15_144453540516.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11205_ATEEZ_5_Banner_Sub.jpg_2026-12-15_144453540516_thumb.jpeg"
       }
     },
     {
@@ -496,6 +626,11 @@
       "key": "AKB48｜69th Single 4 Set",
       "artist": "AKB48",
       "album": "69th Single 4 Set"
+    },
+    {
+      "key": "WOOAH｜Wish With W : Vol.5",
+      "artist": "WOOAH",
+      "album": "Wish With W : Vol.5"
     }
   ]
 }
