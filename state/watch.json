@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-18T07:56:43.695Z",
-  "lastDeep": "2026-12-18T07:56:43.695Z",
+  "checkedAt": "2026-12-18T14:45:13.805Z",
+  "lastDeep": "2026-12-18T14:45:13.805Z",
   "events": [
     {
       "id": 23091,
@@ -289,6 +289,32 @@
       }
     },
     {
+      "id": 22987,
+      "url": "https://makestar.co/event/22987",
+      "type": "MEET&CALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "Mark Lee Studio Album [WINDMILL] SPECIAL DRAWING CLASS in JAKARTA",
+      "titleEn": "Mark Lee Studio Album [WINDMILL] SPECIAL DRAWING CLASS in JAKARTA",
+      "album": "Studio Album [WINDMILL]",
+      "albumEn": "Studio Album [WINDMILL]",
+      "artist": "마크",
+      "artistEn": "Mark Lee",
+      "releaseDate": "2026-12-04",
+      "from": "2026.12.18",
+      "to": "2026.12.20",
+      "startAt": "2026-12-18T18:00:00+09:00",
+      "endAt": "2026-12-20T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.21",
+      "productId": 11293,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11293_MARK_LEE_5_banner_sub.png_2026-12-17_185257498994.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11293_MARK_LEE_5_banner_sub.png_2026-12-17_185257498994_thumb.jpeg"
+      }
+    },
+    {
       "id": 22976,
       "url": "https://makestar.co/event/22976",
       "type": "VIDEOCALL",
@@ -546,6 +572,32 @@
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11238_ENHYPEN_7_Banner_Sub.jpg_2026-12-11_190413370963.jpg",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11238_ENHYPEN_7_Banner_Sub.jpg_2026-12-11_190413370963_thumb.jpeg"
+      }
+    },
+    {
+      "id": 22824,
+      "url": "https://makestar.co/event/22824",
+      "type": "MEET&CALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "도경수(D.O.) DOPAMINE - The 4th Mini Album MEET&CALL EVENT IN HONG KONG",
+      "titleEn": "도경수(D.O.) DOPAMINE - The 4th Mini Album MEET&CALL EVENT IN HONG KONG",
+      "album": "미니 4집 [DOPAMINE]",
+      "albumEn": "4TH MINI ALBUM [DOPAMINE]",
+      "artist": "도경수",
+      "artistEn": "D.O.",
+      "releaseDate": "2026-09-08",
+      "from": "2026.12.18",
+      "to": "2026.12.22",
+      "startAt": "2026-12-18T17:00:00+09:00",
+      "endAt": "2026-12-22T23:59:59.999999+09:00",
+      "dday": 5,
+      "closing": false,
+      "winnerAt": "2026.12.23",
+      "productId": 11017,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11017_D.O._12_Banner_thumb.jpg_2026-12-08_143802567216.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11017_D.O._12_Banner_thumb.jpg_2026-12-08_143802567216_thumb.jpeg"
       }
     },
     {
