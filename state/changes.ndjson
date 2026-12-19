@@ -1212,3 +1212,6 @@
 {"at":"2026-12-18T07:56:43.695Z","type":"album.new","artist":"WOOAH","album":"Wish With W : Vol.5"}
 {"at":"2026-12-18T14:45:13.805Z","type":"event.new","label":"영상통화 팬사인회","artist":"마크","album":"Studio Album [WINDMILL]","id":22987,"url":"https://makestar.co/event/22987","endAt":"2026-12-20T23:59:59.999999+09:00"}
 {"at":"2026-12-18T14:45:13.805Z","type":"event.new","label":"영상통화 팬사인회","artist":"도경수","album":"미니 4집 [DOPAMINE]","id":22824,"url":"https://makestar.co/event/22824","endAt":"2026-12-22T23:59:59.999999+09:00"}
+{"at":"2026-12-19T17:55:19.972Z","type":"event.gone","label":"영상통화 팬사인회","artist":"튜넥스","album":"미니 2집 [BLUE MODE]","id":23091}
+{"at":"2026-12-19T17:55:19.972Z","type":"event.gone","label":"영상통화 팬사인회","artist":"oftheblue","album":"[out of the blue]","id":23073}
+{"at":"2026-12-19T17:55:19.972Z","type":"event.gone","label":"영상통화 팬사인회","artist":"엔믹스","album":"미니 6집 [Strange Muse]","id":23020}
