@@ -1,7 +1,33 @@
 {
-  "checkedAt": "2026-12-20T02:25:08.130Z",
-  "lastDeep": "2026-12-20T02:25:08.130Z",
+  "checkedAt": "2026-12-20T08:34:14.539Z",
+  "lastDeep": "2026-12-20T08:34:14.539Z",
   "events": [
+    {
+      "id": 23134,
+      "url": "https://makestar.co/event/23134",
+      "type": "MEET&CALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "OURBIRTHDAY [Our Birthday] 1:1 SPECIAL OFFLINE&MEET&CALL EVENT",
+      "titleEn": "OURBIRTHDAY [Our Birthday] 1:1 SPECIAL OFFLINE&MEET&CALL EVENT",
+      "album": "[Our Birthday]",
+      "albumEn": "[Our Birthday]",
+      "artist": "아워벌스데이",
+      "artistEn": "OURBIRTHDAY",
+      "releaseDate": "2026-08-19",
+      "from": "2026.12.20",
+      "to": "2026.12.22",
+      "startAt": "2026-12-20T14:00:00+09:00",
+      "endAt": "2026-12-22T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.23",
+      "productId": 10952,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10952_OURBIRTHDAY_14_Banner_sub.png_2026-12-18_104818677071.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10952_OURBIRTHDAY_14_Banner_sub.png_2026-12-18_104818677071_thumb.jpeg"
+      }
+    },
     {
       "id": 23067,
       "url": "https://makestar.co/event/23067",
