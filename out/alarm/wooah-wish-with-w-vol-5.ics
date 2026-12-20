@@ -3,29 +3,28 @@ VERSION:2.0
 PRODID:-//kpop-album-benefits//KR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:우아(WOOAH) Wish With W : Vol.5 마감
+X-WR-CALNAME:WOOAH Wish With W : Vol.5 마감
 X-WR-TIMEZONE:Asia/Seoul
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:wooah-wish-with-w-vol-5-release@kpop-album-benefits
-DTSTAMP:20261220T055416Z
+DTSTAMP:20261220T083630Z
 DTSTART:20261229T090000Z
 DTEND:20261229T093000Z
-SUMMARY:우아(WOOAH) Wish With W : Vol.5 — 예약 배송 시작
+SUMMARY:WOOAH Wish With W : Vol.5 — 예약 배송 시작
 DESCRIPTION:위버스샵 기준. 판매처마다 다를 수 있습니다
 URL:https://kpop-album.vercel.app/album/wooah-wish-with-w-vol-5.html
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:우아(WOOAH) Wish With W : Vol.5 — 예약 배송 시작 (하
- 루 전)
+DESCRIPTION:WOOAH Wish With W : Vol.5 — 예약 배송 시작 (하루 전)
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT1H
-DESCRIPTION:우아(WOOAH) Wish With W : Vol.5 — 예약 배송 시작 (1
- 시간 전)
+DESCRIPTION:WOOAH Wish With W : Vol.5 — 예약 배송 시작 (1시간 전
+ )
 END:VALARM
 END:VEVENT
 END:VCALENDAR
