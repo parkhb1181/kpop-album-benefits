@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-20T22:21:49.326Z",
-  "lastDeep": "2026-12-20T22:21:49.326Z",
+  "checkedAt": "2026-12-21T01:27:49.576Z",
+  "lastDeep": "2026-12-21T01:27:49.576Z",
   "events": [
     {
       "id": 23134,
@@ -208,6 +208,32 @@
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11302_OFTHEBLUE_5_banner_sub.png_2026-12-04_165455866044.png",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11302_OFTHEBLUE_5_banner_sub.png_2026-12-04_165455866044_thumb.jpeg"
+      }
+    },
+    {
+      "id": 22957,
+      "url": "https://makestar.co/event/22957",
+      "type": "MEET&CALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "NEXZ(넥스지) 미니4집 <SAUCIN’> MEET&CALL&PHOTO EVENT",
+      "titleEn": "NEXZ(넥스지) The 4th Mini Album <SAUCIN'> MEET&CALL&PHOTO EVENT",
+      "album": "미니 4집 [SAUCIN']",
+      "albumEn": "4th Mini Album [SAUCIN']",
+      "artist": "넥스지",
+      "artistEn": "NEXZ",
+      "releaseDate": "2026-08-24",
+      "from": "2026.12.21",
+      "to": "2026.12.23",
+      "startAt": "2026-12-21T10:00:00+09:00",
+      "endAt": "2026-12-23T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.24",
+      "productId": 10965,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10965_NEXZ_23_banner_Sub.jpg_2026-12-16_202208798591.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10965_NEXZ_23_banner_Sub.jpg_2026-12-16_202208798591_thumb.jpeg"
       }
     },
     {
