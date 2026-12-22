@@ -1,5 +1,5 @@
 {
-  "stamp": "2026. 12. 22. 04:39:34",
+  "stamp": "2026. 12. 22. 13:16:13",
   "albums": [
     {
       "artistId": 215,
@@ -20,7 +20,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-01-04T14:00:00+09:00",
-        "rough": "13일 9시간"
+        "rough": "13일 0시간"
       },
       "rowCount": 25,
       "artistKo": "지수",
@@ -47,7 +47,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "64일 13시간"
+        "rough": "64일 4시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -74,7 +74,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "64일 13시간"
+        "rough": "64일 4시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -101,7 +101,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "64일 13시간"
+        "rough": "64일 4시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -128,7 +128,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "64일 13시간"
+        "rough": "64일 4시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -155,7 +155,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "64일 13시간"
+        "rough": "64일 4시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -182,7 +182,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-29T18:00:00+09:00",
-        "rough": "7일 13시간"
+        "rough": "7일 4시간"
       },
       "rowCount": 6,
       "artistKo": "우아",
