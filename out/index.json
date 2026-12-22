@@ -1,5 +1,5 @@
 {
-  "stamp": "2026. 12. 23. 02:23:08",
+  "stamp": "2026. 12. 23. 03:52:30",
   "albums": [
     {
       "artistId": 215,
@@ -12,7 +12,7 @@
       "artist": "JISOO",
       "slug": "jisoo-click",
       "versions": 5,
-      "retailers": 6,
+      "retailers": 7,
       "benefitCount": 1,
       "soldCount": 1,
       "eventCount": 0,
@@ -20,9 +20,9 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-01-04T14:00:00+09:00",
-        "rough": "12일 11시간"
+        "rough": "12일 10시간"
       },
-      "rowCount": 21,
+      "rowCount": 25,
       "artistKo": "지수",
       "artistDisplay": "지수(JISOO)",
       "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2026/12/21/OKkmta.jpg",
@@ -47,7 +47,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "63일 15시간"
+        "rough": "63일 14시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -74,7 +74,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "63일 15시간"
+        "rough": "63일 14시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -101,7 +101,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "63일 15시간"
+        "rough": "63일 14시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -128,7 +128,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "63일 15시간"
+        "rough": "63일 14시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -155,7 +155,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "63일 15시간"
+        "rough": "63일 14시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -174,7 +174,7 @@
       "artist": "WOOAH",
       "slug": "wooah-wish-with-w-vol-5",
       "versions": 1,
-      "retailers": 5,
+      "retailers": 6,
       "benefitCount": 0,
       "soldCount": 1,
       "eventCount": 0,
@@ -182,9 +182,9 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-29T18:00:00+09:00",
-        "rough": "6일 15시간"
+        "rough": "6일 14시간"
       },
-      "rowCount": 5,
+      "rowCount": 6,
       "artistKo": "우아",
       "artistDisplay": "우아(WOOAH)",
       "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2026/12/18/rz7IRX.jpg",
