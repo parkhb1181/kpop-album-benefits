@@ -1,7 +1,33 @@
 {
-  "checkedAt": "2026-12-21T23:37:57.088Z",
-  "lastDeep": "2026-12-21T23:37:57.088Z",
+  "checkedAt": "2026-12-22T04:15:45.181Z",
+  "lastDeep": "2026-12-22T04:15:45.181Z",
   "events": [
+    {
+      "id": 23252,
+      "url": "https://makestar.co/event/23252",
+      "type": "SHOWCASE",
+      "label": "SHOWCASE",
+      "fansign": false,
+      "title": "oftheblue DEBUT SHOWCASE EVENT",
+      "titleEn": "oftheblue DEBUT SHOWCASE EVENT",
+      "album": "[out of the blue]",
+      "albumEn": "[out of the blue]",
+      "artist": "oftheblue",
+      "artistEn": "oftheblue",
+      "releaseDate": "2027-01-11",
+      "from": "2026.12.22",
+      "to": "2026.12.26",
+      "startAt": "2026-12-22T12:00:00+09:00",
+      "endAt": "2026-12-26T23:59:59.999999+09:00",
+      "dday": 5,
+      "closing": false,
+      "winnerAt": "2026.12.29",
+      "productId": 11302,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11302_OFTHEBLUE_8_banner_sub.png_2026-12-21_175415110876.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11302_OFTHEBLUE_8_banner_sub.png_2026-12-21_175415110876_thumb.jpeg"
+      }
+    },
     {
       "id": 23134,
       "url": "https://makestar.co/event/23134",
