@@ -1236,3 +1236,6 @@
 {"at":"2026-12-22T11:56:38.630Z","type":"event.new","label":"예약 특전 포토카드","artist":"슈퍼주니어 D&E","album":"[THE 15/15 Part 1]","id":23265,"url":"https://makestar.co/event/23265","endAt":"2027-01-03T23:59:59.999999+09:00"}
 {"at":"2026-12-22T11:56:38.630Z","type":"event.new","label":"예약 특전 포토카드","artist":"온앤오프","album":"10th Mini Album [NOCTURNE]","id":23216,"url":"https://makestar.co/event/23216","endAt":"2027-01-10T23:59:59.999999+09:00"}
 {"at":"2026-12-22T11:56:38.630Z","type":"event.new","label":"영상통화 팬사인회","artist":"올아워즈","album":"미니 6집 [UNBOUND]","id":23109,"url":"https://makestar.co/event/23109","endAt":"2026-12-24T23:59:59.999999+09:00"}
+{"at":"2026-12-22T18:52:01.889Z","type":"event.gone","label":"영상통화 팬사인회","artist":"아워벌스데이","album":"[Our Birthday]","id":23134}
+{"at":"2026-12-22T18:52:01.889Z","type":"event.gone","label":"럭키드로우","artist":"아홉","album":"미니 3집 [RUN TO YOU]","id":23049}
+{"at":"2026-12-22T18:52:01.889Z","type":"event.gone","label":"영상통화 팬사인회","artist":"도경수","album":"미니 4집 [DOPAMINE]","id":22824}
