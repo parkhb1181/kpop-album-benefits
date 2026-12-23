@@ -1,7 +1,33 @@
 {
-  "checkedAt": "2026-12-23T03:39:40.145Z",
-  "lastDeep": "2026-12-23T03:39:40.145Z",
+  "checkedAt": "2026-12-23T10:56:01.984Z",
+  "lastDeep": "2026-12-23T10:56:01.984Z",
   "events": [
+    {
+      "id": 23319,
+      "url": "https://makestar.co/event/23319",
+      "type": "PHOTOCARD",
+      "label": "예약 특전 포토카드",
+      "fansign": false,
+      "title": "리노 (Lee Know) Special Solo Album [KNOW] PRE-ORDER PHOTOCARD EVENT",
+      "titleEn": "리노 (Lee Know) Special Solo Album [KNOW] PRE-ORDER PHOTOCARD EVENT",
+      "album": "SPECIAL MINI ALBUM [KNOW]",
+      "albumEn": "SPECIAL MINI ALBUM [KNOW]",
+      "artist": "리노",
+      "artistEn": "LEE KNOW",
+      "releaseDate": "2027-01-19",
+      "from": "2026.12.23",
+      "to": "2027.01.18",
+      "startAt": "2026-12-23T15:00:00+09:00",
+      "endAt": "2027-01-18T23:59:59.999999+09:00",
+      "dday": 27,
+      "closing": false,
+      "winnerAt": null,
+      "productId": 11576,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11576_LEE_KNOW_1_Banner_Thumb.png_2026-12-23_113552145068.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11576_LEE_KNOW_1_Banner_Thumb.png_2026-12-23_113552145068_thumb.jpeg"
+      }
+    },
     {
       "id": 23273,
       "url": "https://makestar.co/event/23273",
@@ -130,6 +156,32 @@
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11559_ZEROBASEONE_1_Banner_Sub.jpg_2026-12-18_161918590356.jpg",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11559_ZEROBASEONE_1_Banner_Sub.jpg_2026-12-18_161918590356_thumb.jpeg"
+      }
+    },
+    {
+      "id": 23111,
+      "url": "https://makestar.co/event/23111",
+      "type": "SHOWCASE",
+      "label": "SHOWCASE",
+      "fansign": false,
+      "title": "NouerA Mini Album [TOAST] SHOWCASE INVITATION EVENT",
+      "titleEn": "NouerA Mini Album [TOAST] SHOWCASE INVITATION EVENT",
+      "album": "Mini Album [TOAST]",
+      "albumEn": "Mini Album [TOAST]",
+      "artist": "누에라",
+      "artistEn": "NouerA",
+      "releaseDate": "2027-01-06",
+      "from": "2026.12.23",
+      "to": "2026.12.28",
+      "startAt": "2026-12-23T15:00:00+09:00",
+      "endAt": "2026-12-28T23:59:59.999999+09:00",
+      "dday": 6,
+      "closing": false,
+      "winnerAt": "2026.12.29",
+      "productId": 11536,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11536_NOUERA_4_Banner_Sub.jpg_2026-12-18_100720006148.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11536_NOUERA_4_Banner_Sub.jpg_2026-12-18_100720006148_thumb.jpeg"
       }
     },
     {
@@ -390,6 +442,32 @@
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/R.E.D_%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80_%EC%8D%B8%EB%84%A4%EC%9D%BC_2.jpg_2026-12-03_150731361507.jpg",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/R.E.D_%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80_%EC%8D%B8%EB%84%A4%EC%9D%BC_2.jpg_2026-12-03_150731361507_thumb.jpeg"
+      }
+    },
+    {
+      "id": 22902,
+      "url": "https://makestar.co/event/22902",
+      "type": "PHOTO EVENT",
+      "label": "PHOTO EVENT",
+      "fansign": false,
+      "title": "EXO-KASE The 1st Mini Album 'Waking Up The City' PHOTO EVENT IN KUALA LUMPUR",
+      "titleEn": "EXO-KASE The 1st Mini Album 'Waking Up The City' PHOTO EVENT IN KUALA LUMPUR",
+      "album": "미니 1집 [Waking Up The City]",
+      "albumEn": "1st Mini Album [Waking Up The City]",
+      "artist": "EXO-KASE",
+      "artistEn": "EXO-KASE",
+      "releaseDate": "2026-12-01",
+      "from": "2026.12.23",
+      "to": "2026.12.27",
+      "startAt": "2026-12-23T18:00:00+09:00",
+      "endAt": "2026-12-27T23:59:59.999999+09:00",
+      "dday": 5,
+      "closing": false,
+      "winnerAt": "2026.12.28",
+      "productId": 11320,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11320_EXO-KASE_6_Banner_thumb.jpg_2026-12-18_141215087880.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11320_EXO-KASE_6_Banner_thumb.jpg_2026-12-18_141215087880_thumb.jpeg"
       }
     },
     {
