@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-22T23:39:27.335Z",
-  "lastDeep": "2026-12-22T23:39:27.335Z",
+  "checkedAt": "2026-12-23T03:39:40.145Z",
+  "lastDeep": "2026-12-23T03:39:40.145Z",
   "events": [
     {
       "id": 23273,
@@ -416,6 +416,32 @@
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11193_ERIC_1_Banner_Thumb.jpg_2026-11-23_115510159519.jpg",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11193_ERIC_1_Banner_Thumb.jpg_2026-11-23_115510159519_thumb.jpeg"
+      }
+    },
+    {
+      "id": 22196,
+      "url": "https://makestar.co/event/22196",
+      "type": "LUCKYDRAW",
+      "label": "럭키드로우",
+      "fansign": false,
+      "title": "WINTER SPECIAL LUCKY DRAW EVENT BLACKPINK · BABYMONSTER · TREASURE · KANG SEUNG YOON",
+      "titleEn": "WINTER SPECIAL LUCKY DRAW EVENT BLACKPINK · BABYMONSTER · TREASURE · KANG SEUNG YOON",
+      "album": "WINTER SPECIAL LUCKY DRAW EVENT",
+      "albumEn": "WINTER SPECIAL LUCKY DRAW EVENT",
+      "artist": "YG",
+      "artistEn": "YG",
+      "releaseDate": "2026-11-13",
+      "from": "2026.12.23",
+      "to": "2026.12.30",
+      "startAt": "2026-12-23T12:00:00+09:00",
+      "endAt": "2026-12-30T00:59:59.999999+09:00",
+      "dday": 7,
+      "closing": false,
+      "winnerAt": null,
+      "productId": 11349,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11349_YG_1_Banner_thumb.jpg_2026-12-14_105104066908.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11349_YG_1_Banner_thumb.jpg_2026-12-14_105104066908_thumb.jpeg"
       }
     },
     {
