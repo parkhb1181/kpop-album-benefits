@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-23T22:15:27.509Z",
-  "lastDeep": "2026-12-23T22:15:27.509Z",
+  "checkedAt": "2026-12-24T02:51:04.009Z",
+  "lastDeep": "2026-12-24T02:51:04.009Z",
   "events": [
     {
       "id": 23319,
@@ -156,6 +156,32 @@
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11559_ZEROBASEONE_1_Banner_Sub.jpg_2026-12-18_161918590356.jpg",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11559_ZEROBASEONE_1_Banner_Sub.jpg_2026-12-18_161918590356_thumb.jpeg"
+      }
+    },
+    {
+      "id": 23122,
+      "url": "https://makestar.co/event/23122",
+      "type": "MEET&CALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "NiziU(니쥬) Korea 1st Mini Album “Sour Grapes” SPECIAL MEET&CALL EVENT",
+      "titleEn": "NiziU(니쥬) Korea 1st Mini Album “Sour Grapes” SPECIAL MEET&CALL EVENT",
+      "album": "미니 1집 [Sour Grapes]",
+      "albumEn": "1st Mini Album [Sour Grapes]",
+      "artist": "NiziU",
+      "artistEn": "NiziU",
+      "releaseDate": "2026-09-28",
+      "from": "2026.12.24",
+      "to": "2026.12.26",
+      "startAt": "2026-12-24T10:00:00+09:00",
+      "endAt": "2026-12-26T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.28",
+      "productId": 11063,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11063_NIZIU_11_banner_sub.png_2026-12-22_114103352603.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11063_NIZIU_11_banner_sub.png_2026-12-22_114103352603_thumb.jpeg"
       }
     },
     {
