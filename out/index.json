@@ -1,6 +1,33 @@
 {
-  "stamp": "2026. 12. 24. 16:00:14",
+  "stamp": "2026. 12. 24. 18:50:33",
   "albums": [
+    {
+      "artistId": 215,
+      "artistEn": "JISOO",
+      "album": "blur",
+      "skuCount": 2,
+      "benefit": true,
+      "deliveryDate": "2027-04-02",
+      "weversePriceMin": 32900,
+      "artist": "JISOO",
+      "slug": "jisoo-blur",
+      "versions": 2,
+      "retailers": 6,
+      "benefitCount": 2,
+      "soldCount": 1,
+      "eventCount": 2,
+      "fansignCount": 0,
+      "nextDeadline": {
+        "label": "SPECIAL EVENT 응모 마감",
+        "at": "2026-12-27T23:59:59.999999+09:00",
+        "rough": "3일 5시간"
+      },
+      "rowCount": 13,
+      "artistKo": "지수",
+      "artistDisplay": "지수(JISOO)",
+      "ogImage": "https://cdn-contents.weverseshop.io/public/shop/16e65a73069df368fb828e4f0ee57a25.png",
+      "cover": "https://media.ktown4u.com/products/resize/thumbnail/2026/12/24/5lyrSB.jpg"
+    },
     {
       "artistId": 215,
       "artistEn": "JISOO",
@@ -20,7 +47,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-01-04T14:00:00+09:00",
-        "rough": "10일 21시간"
+        "rough": "10일 19시간"
       },
       "rowCount": 25,
       "artistKo": "지수",
@@ -47,7 +74,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "62일 1시간"
+        "rough": "61일 23시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -74,7 +101,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "62일 1시간"
+        "rough": "61일 23시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -101,7 +128,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "62일 1시간"
+        "rough": "61일 23시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -128,7 +155,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "62일 1시간"
+        "rough": "61일 23시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -155,7 +182,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "62일 1시간"
+        "rough": "61일 23시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -182,7 +209,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-29T18:00:00+09:00",
-        "rough": "5일 1시간"
+        "rough": "4일 23시간"
       },
       "rowCount": 6,
       "artistKo": "우아",
