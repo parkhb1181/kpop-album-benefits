@@ -1256,3 +1256,4 @@
 {"at":"2026-12-24T09:50:07.170Z","type":"event.new","label":"ONLINE PHOTO&CALL","artist":"장한음","album":"The 2nd EP Album [DAYDREAM]","id":23064,"url":"https://makestar.co/event/23064","endAt":"2026-12-26T23:59:59.999999+09:00"}
 {"at":"2026-12-24T09:50:07.170Z","type":"event.new","label":"영상통화 팬사인회","artist":"유어즈","album":"1st EP [B]","id":23019,"url":"https://makestar.co/event/23019","endAt":"2026-12-26T23:59:59.999999+09:00"}
 {"at":"2026-12-24T09:50:07.170Z","type":"album.new","artist":"JISOO","album":"blur"}
+{"at":"2026-12-24T17:03:11.615Z","type":"event.gone","label":"영상통화 팬사인회","artist":"올아워즈","album":"미니 6집 [UNBOUND]","id":23109}
