@@ -1,7 +1,59 @@
 {
-  "checkedAt": "2026-12-24T02:51:04.009Z",
-  "lastDeep": "2026-12-24T02:51:04.009Z",
+  "checkedAt": "2026-12-24T09:50:07.170Z",
+  "lastDeep": "2026-12-24T09:50:07.170Z",
   "events": [
+    {
+      "id": 23342,
+      "url": "https://makestar.co/event/23342",
+      "type": "MEET&CALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "IDID Single Album 'FLY!' MEET&CALL EVENT",
+      "titleEn": "IDID Single Album 'FLY!' MEET&CALL EVENT",
+      "album": "Single Album [FLY!] ",
+      "albumEn": "Single Album [FLY!] ",
+      "artist": "아이딧",
+      "artistEn": "IDID",
+      "releaseDate": "2026-05-27",
+      "from": "2026.12.24",
+      "to": "2026.12.26",
+      "startAt": "2026-12-24T15:00:00+09:00",
+      "endAt": "2026-12-26T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.28",
+      "productId": 10658,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10658_IDID_7_Sub.png_2026-12-24_113303927206.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10658_IDID_7_Sub.png_2026-12-24_113303927206_thumb.jpeg"
+      }
+    },
+    {
+      "id": 23337,
+      "url": "https://makestar.co/event/23337",
+      "type": "PHOTOCARD",
+      "label": "예약 특전 포토카드",
+      "fansign": false,
+      "title": "JISOO The First Studio Album [blur] PRE-ORDER PHOTOCARD EVENT",
+      "titleEn": "JISOO The First Studio Album [blur] PRE-ORDER PHOTOCARD EVENT",
+      "album": "The First Studio Album [blur]",
+      "albumEn": "The First Studio Album [blur]",
+      "artist": "지수",
+      "artistEn": "JISOO",
+      "releaseDate": "2027-04-02",
+      "from": "2026.12.24",
+      "to": "2027.04.01",
+      "startAt": "2026-12-24T18:00:00+09:00",
+      "endAt": "2027-04-01T23:59:59.999999+09:00",
+      "dday": 99,
+      "closing": false,
+      "winnerAt": null,
+      "productId": 11591,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11591_JISOO_2_Banner_Sub_v2.jpg_2026-12-24_145615414921.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11591_JISOO_2_Banner_Sub_v2.jpg_2026-12-24_145615414921_thumb.jpeg"
+      }
+    },
     {
       "id": 23319,
       "url": "https://makestar.co/event/23319",
@@ -26,6 +78,32 @@
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11576_LEE_KNOW_1_Banner_Thumb.png_2026-12-23_113552145068.png",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11576_LEE_KNOW_1_Banner_Thumb.png_2026-12-23_113552145068_thumb.jpeg"
+      }
+    },
+    {
+      "id": 23305,
+      "url": "https://makestar.co/event/23305",
+      "type": "SPECIAL EVENT",
+      "label": "SPECIAL EVENT",
+      "fansign": false,
+      "title": "JISOO The First Studio Album [blur] ‘CHU-GETHER PARTY’",
+      "titleEn": "JISOO The First Studio Album [blur] ‘CHU-GETHER PARTY’",
+      "album": "The First Studio Album [blur]",
+      "albumEn": "The First Studio Album [blur]",
+      "artist": "지수",
+      "artistEn": "JISOO",
+      "releaseDate": "2027-04-02",
+      "from": "2026.12.24",
+      "to": "2026.12.27",
+      "startAt": "2026-12-24T18:00:00+09:00",
+      "endAt": "2026-12-27T23:59:59.999999+09:00",
+      "dday": 4,
+      "closing": false,
+      "winnerAt": "2026.12.28",
+      "productId": 11591,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11591_JISOO_1_Banner_Sub.jpg_2026-12-23_103900339609.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11591_JISOO_1_Banner_Sub.jpg_2026-12-23_103900339609_thumb.jpeg"
       }
     },
     {
@@ -107,6 +185,32 @@
       }
     },
     {
+      "id": 23225,
+      "url": "https://makestar.co/event/23225",
+      "type": "ONLINE PHOTO&CALL",
+      "label": "ONLINE PHOTO&CALL",
+      "fansign": false,
+      "title": "LNGSHOT EP [S.W.I.S.H.] (Standard Ver.) FIRST 1:1 ONLINE PHOTO&CALL EVENT",
+      "titleEn": "LNGSHOT EP [S.W.I.S.H.] (Standard Ver.) FIRST 1:1 ONLINE PHOTO&CALL EVENT",
+      "album": "EP [S.W.I.S.H.]",
+      "albumEn": "EP [S.W.I.S.H.]",
+      "artist": "롱샷",
+      "artistEn": "LNGSHOT",
+      "releaseDate": "2026-11-10",
+      "from": "2026.12.24",
+      "to": "2026.12.26",
+      "startAt": "2026-12-24T15:00:00+09:00",
+      "endAt": "2026-12-26T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.28",
+      "productId": 11159,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11159_LNGSHOT_3_banner_sub.png_2026-12-22_182013317144.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11159_LNGSHOT_3_banner_sub.png_2026-12-22_182013317144_thumb.jpeg"
+      }
+    },
+    {
       "id": 23216,
       "url": "https://makestar.co/event/23216",
       "type": "PHOTOCARD",
@@ -185,6 +289,32 @@
       }
     },
     {
+      "id": 23115,
+      "url": "https://makestar.co/event/23115",
+      "type": "MEET&CALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "CHAERYEONG(ITZY) <Lovesick> SPECIAL OFFLINE & VIDEO CALL EVENT IN HONGKONG",
+      "titleEn": "CHAERYEONG(ITZY) <Lovesick> SPECIAL OFFLINE & VIDEO CALL EVENT IN HONGKONG",
+      "album": "미니 1집 [Lovesick]",
+      "albumEn": "1st Mini Album [Lovesick]",
+      "artist": "채령",
+      "artistEn": "CHAERYEONG",
+      "releaseDate": "2026-11-09",
+      "from": "2026.12.24",
+      "to": "2026.12.28",
+      "startAt": "2026-12-24T16:00:00+09:00",
+      "endAt": "2026-12-28T00:59:59.999999+09:00",
+      "dday": 4,
+      "closing": false,
+      "winnerAt": "2026.12.28",
+      "productId": 11148,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11148_CHAERYEONG_11_Banner_thumb.jpg_2026-12-18_102439627550.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11148_CHAERYEONG_11_Banner_thumb.jpg_2026-12-18_102439627550_thumb.jpeg"
+      }
+    },
+    {
       "id": 23111,
       "url": "https://makestar.co/event/23111",
       "type": "SHOWCASE",
@@ -237,6 +367,58 @@
       }
     },
     {
+      "id": 23090,
+      "url": "https://makestar.co/event/23090",
+      "type": "MEET&CALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "NouerA Mini Album [TOAST] POCAALBUM (TOAST ver.) SPECIAL OFFLINE & MEET & CALL EVENT",
+      "titleEn": "NouerA Mini Album [TOAST] POCAALBUM (TOAST ver.) SPECIAL OFFLINE & MEET & CALL EVENT",
+      "album": "Mini Album [TOAST]",
+      "albumEn": "Mini Album [TOAST]",
+      "artist": "누에라",
+      "artistEn": "NouerA",
+      "releaseDate": "2027-01-06",
+      "from": "2026.12.24",
+      "to": "2026.12.26",
+      "startAt": "2026-12-24T15:00:00+09:00",
+      "endAt": "2026-12-26T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.28",
+      "productId": 11536,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11536_NOUERA_3_Banner_Sub_v2.jpg_2026-12-23_163525492605.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11536_NOUERA_3_Banner_Sub_v2.jpg_2026-12-23_163525492605_thumb.jpeg"
+      }
+    },
+    {
+      "id": 23064,
+      "url": "https://makestar.co/event/23064",
+      "type": "ONLINE PHOTO&CALL",
+      "label": "ONLINE PHOTO&CALL",
+      "fansign": false,
+      "title": "JANG HANEUM The 2nd EP [DAYDREAM]  1:1 ONLINE PHOTO&CALL EVENT PART.2",
+      "titleEn": "JANG HANEUM The 2nd EP [DAYDREAM]  1:1 ONLINE PHOTO&CALL EVENT PART.2",
+      "album": "The 2nd EP Album [DAYDREAM]",
+      "albumEn": "The 2nd EP Album [DAYDREAM]",
+      "artist": "장한음",
+      "artistEn": "JANG HANEUM",
+      "releaseDate": "2026-03-31",
+      "from": "2026.12.24",
+      "to": "2026.12.26",
+      "startAt": "2026-12-24T15:00:00+09:00",
+      "endAt": "2026-12-26T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.28",
+      "productId": 10404,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10404_JANG_HANEUM_25_banner_sub.png_2026-12-15_182533169498.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10404_JANG_HANEUM_25_banner_sub.png_2026-12-15_182533169498_thumb.jpeg"
+      }
+    },
+    {
       "id": 23047,
       "url": "https://makestar.co/event/23047",
       "type": "PHOTOCARD",
@@ -286,6 +468,32 @@
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11536_NOUERA_1_banner_sub.png_2026-12-14_174726418451.png",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11536_NOUERA_1_banner_sub.png_2026-12-14_174726418451_thumb.jpeg"
+      }
+    },
+    {
+      "id": 23019,
+      "url": "https://makestar.co/event/23019",
+      "type": "MEET&CALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "유어즈 (YUHZ) 1st EP [B] SPECIAL OFFLINE&MEET&CALL EVENT",
+      "titleEn": "유어즈 (YUHZ) 1st EP [B] SPECIAL OFFLINE&MEET&CALL EVENT",
+      "album": "1st EP [B]",
+      "albumEn": "1st EP [B]",
+      "artist": "유어즈",
+      "artistEn": "YUHZ",
+      "releaseDate": "2026-10-21",
+      "from": "2026.12.24",
+      "to": "2026.12.26",
+      "startAt": "2026-12-24T14:00:00+09:00",
+      "endAt": "2026-12-26T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.28",
+      "productId": 11190,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/11190_YUHZ_4_Banner_Sub.jpg_2026-12-18_163323092778.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/11190_YUHZ_4_Banner_Sub.jpg_2026-12-18_163323092778_thumb.jpeg"
       }
     },
     {
@@ -498,6 +706,11 @@
     }
   ],
   "albums": [
+    {
+      "key": "JISOO｜blur",
+      "artist": "JISOO",
+      "album": "blur"
+    },
     {
       "key": "AKB48｜69th Single (Limited Edition A)",
       "artist": "AKB48",

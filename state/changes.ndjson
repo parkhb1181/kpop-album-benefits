@@ -1247,3 +1247,12 @@
 {"at":"2026-12-23T17:44:33.619Z","type":"event.gone","label":"영상통화 팬사인회","artist":"넥스지","album":"미니 4집 [SAUCIN']","id":22957}
 {"at":"2026-12-23T17:44:33.619Z","type":"event.gone","label":"예약 특전 포토카드","artist":"ERIC","album":"2026 ERIC Seoul Fanmeeting ‘꽃보다 손영재’ Official MD","id":22475}
 {"at":"2026-12-24T02:51:04.009Z","type":"event.new","label":"영상통화 팬사인회","artist":"NiziU","album":"미니 1집 [Sour Grapes]","id":23122,"url":"https://makestar.co/event/23122","endAt":"2026-12-26T23:59:59.999999+09:00"}
+{"at":"2026-12-24T09:50:07.170Z","type":"event.new","label":"영상통화 팬사인회","artist":"아이딧","album":"Single Album [FLY!] ","id":23342,"url":"https://makestar.co/event/23342","endAt":"2026-12-26T23:59:59.999999+09:00"}
+{"at":"2026-12-24T09:50:07.170Z","type":"event.new","label":"예약 특전 포토카드","artist":"지수","album":"The First Studio Album [blur]","id":23337,"url":"https://makestar.co/event/23337","endAt":"2027-04-01T23:59:59.999999+09:00"}
+{"at":"2026-12-24T09:50:07.170Z","type":"event.new","label":"SPECIAL EVENT","artist":"지수","album":"The First Studio Album [blur]","id":23305,"url":"https://makestar.co/event/23305","endAt":"2026-12-27T23:59:59.999999+09:00"}
+{"at":"2026-12-24T09:50:07.170Z","type":"event.new","label":"ONLINE PHOTO&CALL","artist":"롱샷","album":"EP [S.W.I.S.H.]","id":23225,"url":"https://makestar.co/event/23225","endAt":"2026-12-26T23:59:59.999999+09:00"}
+{"at":"2026-12-24T09:50:07.170Z","type":"event.new","label":"영상통화 팬사인회","artist":"채령","album":"미니 1집 [Lovesick]","id":23115,"url":"https://makestar.co/event/23115","endAt":"2026-12-28T00:59:59.999999+09:00"}
+{"at":"2026-12-24T09:50:07.170Z","type":"event.new","label":"영상통화 팬사인회","artist":"누에라","album":"Mini Album [TOAST]","id":23090,"url":"https://makestar.co/event/23090","endAt":"2026-12-26T23:59:59.999999+09:00"}
+{"at":"2026-12-24T09:50:07.170Z","type":"event.new","label":"ONLINE PHOTO&CALL","artist":"장한음","album":"The 2nd EP Album [DAYDREAM]","id":23064,"url":"https://makestar.co/event/23064","endAt":"2026-12-26T23:59:59.999999+09:00"}
+{"at":"2026-12-24T09:50:07.170Z","type":"event.new","label":"영상통화 팬사인회","artist":"유어즈","album":"1st EP [B]","id":23019,"url":"https://makestar.co/event/23019","endAt":"2026-12-26T23:59:59.999999+09:00"}
+{"at":"2026-12-24T09:50:07.170Z","type":"album.new","artist":"JISOO","album":"blur"}
