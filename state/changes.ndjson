@@ -1258,3 +1258,6 @@
 {"at":"2026-12-24T09:50:07.170Z","type":"album.new","artist":"JISOO","album":"blur"}
 {"at":"2026-12-24T17:03:11.615Z","type":"event.gone","label":"영상통화 팬사인회","artist":"올아워즈","album":"미니 6집 [UNBOUND]","id":23109}
 {"at":"2026-12-25T09:19:38.264Z","type":"event.new","label":"영상통화 팬사인회","artist":"앤더블","album":"미니 2집 [Sequence 02: Attraction]","id":23251,"url":"https://makestar.co/event/23251","endAt":"2026-12-28T23:59:59.999999+09:00"}
+{"at":"2026-12-26T08:09:11.621Z","type":"event.new","label":"영상통화 팬사인회","artist":"에이티즈","album":"15TH MINI ALBUM [GOLDEN HOUR : Part.6]","id":23343,"url":"https://makestar.co/event/23343","endAt":"2026-12-28T23:59:59.999999+09:00"}
+{"at":"2026-12-26T08:09:11.621Z","type":"event.new","label":"럭키드로우","artist":"아르테미스","album":"<Hyper-Ego>","id":23280,"url":"https://makestar.co/event/23280","endAt":"2026-12-30T23:59:59.999999+09:00"}
+{"at":"2026-12-26T08:09:11.621Z","type":"event.new","label":"PHOTO EVENT","artist":"엔하이픈","album":"[THE SIN : PARALLEL WORLD]","id":22833,"url":"https://makestar.co/event/22833","endAt":"2027-01-02T00:59:59.999999+09:00"}

@@ -1,7 +1,33 @@
 {
-  "checkedAt": "2026-12-26T01:46:49.838Z",
-  "lastDeep": "2026-12-26T01:46:49.838Z",
+  "checkedAt": "2026-12-26T08:09:11.621Z",
+  "lastDeep": "2026-12-26T08:09:11.621Z",
   "events": [
+    {
+      "id": 23343,
+      "url": "https://makestar.co/event/23343",
+      "type": "MEET&CALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "ATEEZ(에이티즈) 15TH MINI ALBUM [GOLDEN HOUR : Part.6] (POCAALBUM) NEW YEAR 1:1 MEET&CALL",
+      "titleEn": "ATEEZ 15TH MINI ALBUM [GOLDEN HOUR : Part.6] (POCAALBUM) NEW YEAR 1:1 MEET&CALL",
+      "album": "15TH MINI ALBUM [GOLDEN HOUR : Part.6]",
+      "albumEn": "15TH MINI ALBUM [GOLDEN HOUR : Part.6]",
+      "artist": "에이티즈",
+      "artistEn": "ATEEZ",
+      "releaseDate": "2026-11-13",
+      "from": "2026.12.26",
+      "to": "2026.12.28",
+      "startAt": "2026-12-26T11:00:00+09:00",
+      "endAt": "2026-12-28T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.29",
+      "productId": 11205,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11205_ATEEZ_2_Banner_Sub.jpg_2026-10-23_120145640359.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11205_ATEEZ_2_Banner_Sub.jpg_2026-10-23_120145640359_thumb.jpeg"
+      }
+    },
     {
       "id": 23342,
       "url": "https://makestar.co/event/23342",
@@ -104,6 +130,32 @@
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11591_JISOO_1_Banner_Sub.jpg_2026-12-23_103900339609.jpg",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11591_JISOO_1_Banner_Sub.jpg_2026-12-23_103900339609_thumb.jpeg"
+      }
+    },
+    {
+      "id": 23280,
+      "url": "https://makestar.co/event/23280",
+      "type": "LUCKYDRAW",
+      "label": "럭키드로우",
+      "fansign": false,
+      "title": "ARTMS <Hyper-Ego> LUCKY DRAW EVENT PART.3",
+      "titleEn": "ARTMS <Hyper-Ego> LUCKY DRAW EVENT PART.3",
+      "album": "<Hyper-Ego>",
+      "albumEn": "<Hyper-Ego>",
+      "artist": "아르테미스",
+      "artistEn": "ARTMS",
+      "releaseDate": "2026-08-07",
+      "from": "2026.12.26",
+      "to": "2026.12.30",
+      "startAt": "2026-12-26T15:00:00+09:00",
+      "endAt": "2026-12-30T23:59:59.999999+09:00",
+      "dday": 5,
+      "closing": false,
+      "winnerAt": null,
+      "productId": 10883,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10883_ARTMS_7_Banner_sub.png_2026-12-23_104325123246.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10883_ARTMS_7_Banner_sub.png_2026-12-23_104325123246_thumb.jpeg"
       }
     },
     {
@@ -650,6 +702,32 @@
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11320_EXO-KASE_6_Banner_thumb.jpg_2026-12-18_141215087880.jpg",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11320_EXO-KASE_6_Banner_thumb.jpg_2026-12-18_141215087880_thumb.jpeg"
+      }
+    },
+    {
+      "id": 22833,
+      "url": "https://makestar.co/event/22833",
+      "type": "PHOTO EVENT",
+      "label": "PHOTO EVENT",
+      "fansign": false,
+      "title": "ENHYPEN 'THE SIN : PARALLEL WORLD' Photo Event in HONG KONG",
+      "titleEn": "ENHYPEN 'THE SIN : PARALLEL WORLD' Photo Event in HONG KONG",
+      "album": "[THE SIN : PARALLEL WORLD]",
+      "albumEn": "[THE SIN : PARALLEL WORLD]",
+      "artist": "엔하이픈",
+      "artistEn": "ENHYPEN",
+      "releaseDate": "2026-11-23",
+      "from": "2026.12.26",
+      "to": "2027.01.02",
+      "startAt": "2026-12-26T12:00:00+09:00",
+      "endAt": "2027-01-02T00:59:59.999999+09:00",
+      "dday": 7,
+      "closing": false,
+      "winnerAt": "2027.01.04",
+      "productId": 11238,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11238_ENHYPEN_8_Banner_Sub.jpg_2026-12-24_131510537036.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11238_ENHYPEN_8_Banner_Sub.jpg_2026-12-24_131510537036_thumb.jpeg"
       }
     },
     {
