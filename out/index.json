@@ -1,5 +1,5 @@
 {
-  "stamp": "2026. 12. 26. 02:01:35",
+  "stamp": "2026. 12. 26. 15:59:07",
   "albums": [
     {
       "artistId": 215,
@@ -12,7 +12,7 @@
       "artist": "JISOO",
       "slug": "jisoo-blur",
       "versions": 2,
-      "retailers": 6,
+      "retailers": 5,
       "benefitCount": 2,
       "soldCount": 1,
       "eventCount": 2,
@@ -20,9 +20,9 @@
       "nextDeadline": {
         "label": "SPECIAL EVENT 응모 마감",
         "at": "2026-12-27T23:59:59.999999+09:00",
-        "rough": "1일 21시간"
+        "rough": "1일 7시간"
       },
-      "rowCount": 13,
+      "rowCount": 11,
       "artistKo": "지수",
       "artistDisplay": "지수(JISOO)",
       "ogImage": "https://cdn-contents.weverseshop.io/public/shop/16e65a73069df368fb828e4f0ee57a25.png",
@@ -39,7 +39,7 @@
       "artist": "JISOO",
       "slug": "jisoo-click",
       "versions": 5,
-      "retailers": 7,
+      "retailers": 6,
       "benefitCount": 1,
       "soldCount": 1,
       "eventCount": 0,
@@ -47,9 +47,9 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-01-04T14:00:00+09:00",
-        "rough": "9일 11시간"
+        "rough": "8일 21시간"
       },
-      "rowCount": 25,
+      "rowCount": 21,
       "artistKo": "지수",
       "artistDisplay": "지수(JISOO)",
       "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2026/12/21/OKkmta.jpg",
@@ -74,7 +74,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "60일 15시간"
+        "rough": "60일 1시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -101,7 +101,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "60일 15시간"
+        "rough": "60일 1시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -128,7 +128,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "60일 15시간"
+        "rough": "60일 1시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -155,7 +155,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "60일 15시간"
+        "rough": "60일 1시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -182,7 +182,7 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T18:00:00+09:00",
-        "rough": "60일 15시간"
+        "rough": "60일 1시간"
       },
       "rowCount": 1,
       "artistKo": null,
@@ -201,7 +201,7 @@
       "artist": "WOOAH",
       "slug": "wooah-wish-with-w-vol-5",
       "versions": 1,
-      "retailers": 6,
+      "retailers": 5,
       "benefitCount": 0,
       "soldCount": 1,
       "eventCount": 0,
@@ -209,9 +209,9 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2026-12-29T18:00:00+09:00",
-        "rough": "3일 15시간"
+        "rough": "3일 1시간"
       },
-      "rowCount": 6,
+      "rowCount": 5,
       "artistKo": "우아",
       "artistDisplay": "우아(WOOAH)",
       "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2026/12/18/rz7IRX.jpg",
