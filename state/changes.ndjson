@@ -1283,3 +1283,13 @@
 {"at":"2026-12-28T07:11:22.587Z","type":"event.new","label":"영상통화 팬사인회","artist":"엔믹스","album":"미니 6집 [Strange Muse]","id":23070,"url":"https://makestar.co/event/23070","endAt":"2026-12-30T23:59:59.999999+09:00"}
 {"at":"2026-12-28T07:11:22.587Z","type":"album.new","artist":"ERIC","album":"THE ENERGY PART.1"}
 {"at":"2026-12-28T07:11:22.587Z","type":"album.new","artist":"KAWAII LAB.","album":"두근뚜근?"}
+{"at":"2026-12-28T17:49:31.478Z","type":"event.new","label":"PHOTO EVENT","artist":"도경수","album":"미니 4집 [DOPAMINE]","id":22825,"url":"https://makestar.co/event/22825","endAt":"2026-12-30T23:59:59.999999+09:00"}
+{"at":"2026-12-28T17:49:31.478Z","type":"event.gone","label":"영상통화 팬사인회","artist":"에이티즈","album":"15TH MINI ALBUM [GOLDEN HOUR : Part.6]","id":23343}
+{"at":"2026-12-28T17:49:31.478Z","type":"event.gone","label":"영상통화 팬사인회","artist":"앤더블","album":"미니 2집 [Sequence 02: Attraction]","id":23251}
+{"at":"2026-12-28T17:49:31.478Z","type":"event.gone","label":"SHOWCASE","artist":"누에라","album":"Mini Album [TOAST]","id":23111}
+{"at":"2026-12-28T17:49:31.478Z","type":"album.gone","artist":"AKB48","album":"69th Single 4 Set"}
+{"at":"2026-12-28T17:49:31.478Z","type":"album.gone","artist":"AKB48","album":"69th Single (Standard Edition)"}
+{"at":"2026-12-28T17:49:31.478Z","type":"album.gone","artist":"AKB48","album":"69th Single (Limited Edition C)"}
+{"at":"2026-12-28T17:49:31.478Z","type":"album.gone","artist":"AKB48","album":"69th Single (Limited Edition B)"}
+{"at":"2026-12-28T17:49:31.478Z","type":"album.gone","artist":"AKB48","album":"69th Single (Limited Edition A)"}
+{"at":"2026-12-28T17:49:31.478Z","type":"album.gone","artist":"WOOAH","album":"Wish With W : Vol.5"}

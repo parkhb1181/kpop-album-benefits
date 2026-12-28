@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-28T07:11:22.587Z",
-  "lastDeep": "2026-12-28T07:11:22.587Z",
+  "checkedAt": "2026-12-28T17:49:31.478Z",
+  "lastDeep": "2026-12-28T17:49:31.478Z",
   "events": [
     {
       "id": 23345,
@@ -19,8 +19,8 @@
       "to": "2026.12.30",
       "startAt": "2026-12-28T15:00:00+09:00",
       "endAt": "2026-12-30T23:59:59.999999+09:00",
-      "dday": 3,
-      "closing": false,
+      "dday": 2,
+      "closing": true,
       "winnerAt": "2026.12.31",
       "productId": 10833,
       "image": {
@@ -45,39 +45,13 @@
       "to": "2027.01.17",
       "startAt": "2026-12-28T11:00:00+09:00",
       "endAt": "2027-01-17T23:59:59.999999+09:00",
-      "dday": 21,
+      "dday": 20,
       "closing": false,
       "winnerAt": null,
       "productId": 11601,
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11601_CUTIE_STREET_1_banner_sub.png_2026-12-24_105759745264.png",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11601_CUTIE_STREET_1_banner_sub.png_2026-12-24_105759745264_thumb.jpeg"
-      }
-    },
-    {
-      "id": 23343,
-      "url": "https://makestar.co/event/23343",
-      "type": "MEET&CALL",
-      "label": "영상통화 팬사인회",
-      "fansign": true,
-      "title": "ATEEZ(에이티즈) 15TH MINI ALBUM [GOLDEN HOUR : Part.6] (POCAALBUM) NEW YEAR 1:1 MEET&CALL",
-      "titleEn": "ATEEZ 15TH MINI ALBUM [GOLDEN HOUR : Part.6] (POCAALBUM) NEW YEAR 1:1 MEET&CALL",
-      "album": "15TH MINI ALBUM [GOLDEN HOUR : Part.6]",
-      "albumEn": "15TH MINI ALBUM [GOLDEN HOUR : Part.6]",
-      "artist": "에이티즈",
-      "artistEn": "ATEEZ",
-      "releaseDate": "2026-11-13",
-      "from": "2026.12.26",
-      "to": "2026.12.28",
-      "startAt": "2026-12-26T11:00:00+09:00",
-      "endAt": "2026-12-28T23:59:59.999999+09:00",
-      "dday": 1,
-      "closing": true,
-      "winnerAt": "2026.12.29",
-      "productId": 11205,
-      "image": {
-        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11205_ATEEZ_2_Banner_Sub.jpg_2026-10-23_120145640359.jpg",
-        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11205_ATEEZ_2_Banner_Sub.jpg_2026-10-23_120145640359_thumb.jpeg"
       }
     },
     {
@@ -97,7 +71,7 @@
       "to": "2027.04.01",
       "startAt": "2026-12-24T18:00:00+09:00",
       "endAt": "2027-04-01T23:59:59.999999+09:00",
-      "dday": 95,
+      "dday": 94,
       "closing": false,
       "winnerAt": null,
       "productId": 11591,
@@ -123,7 +97,7 @@
       "to": "2027.01.20",
       "startAt": "2026-12-28T15:00:00+09:00",
       "endAt": "2027-01-20T23:59:59.999999+09:00",
-      "dday": 24,
+      "dday": 23,
       "closing": false,
       "winnerAt": null,
       "productId": 11592,
@@ -149,7 +123,7 @@
       "to": "2027.01.18",
       "startAt": "2026-12-23T15:00:00+09:00",
       "endAt": "2027-01-18T23:59:59.999999+09:00",
-      "dday": 22,
+      "dday": 21,
       "closing": false,
       "winnerAt": null,
       "productId": 11576,
@@ -175,8 +149,8 @@
       "to": "2026.12.30",
       "startAt": "2026-12-28T14:00:00+09:00",
       "endAt": "2026-12-30T23:59:59.999999+09:00",
-      "dday": 3,
-      "closing": false,
+      "dday": 2,
+      "closing": true,
       "winnerAt": "2026.12.31",
       "productId": 11559,
       "image": {
@@ -201,8 +175,8 @@
       "to": "2026.12.30",
       "startAt": "2026-12-26T15:00:00+09:00",
       "endAt": "2026-12-30T23:59:59.999999+09:00",
-      "dday": 3,
-      "closing": false,
+      "dday": 2,
+      "closing": true,
       "winnerAt": null,
       "productId": 10883,
       "image": {
@@ -227,7 +201,7 @@
       "to": "2027.01.04",
       "startAt": "2026-12-22T14:00:00+09:00",
       "endAt": "2027-01-04T23:59:59.999999+09:00",
-      "dday": 8,
+      "dday": 7,
       "closing": false,
       "winnerAt": null,
       "productId": 11588,
@@ -253,39 +227,13 @@
       "to": "2027.01.03",
       "startAt": "2026-12-22T15:00:00+09:00",
       "endAt": "2027-01-03T23:59:59.999999+09:00",
-      "dday": 7,
+      "dday": 6,
       "closing": false,
       "winnerAt": null,
       "productId": 11586,
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11586_SUPER_JUNIOR_-_D%26E_1_thumb.png_2026-12-21_144249189868.png",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11586_SUPER_JUNIOR_-_DE_1_thumb.png_2026-12-21_144249189868_thumb.jpeg"
-      }
-    },
-    {
-      "id": 23251,
-      "url": "https://makestar.co/event/23251",
-      "type": "MEET&CALL",
-      "label": "영상통화 팬사인회",
-      "fansign": true,
-      "title": "AND2BLE 2nd Mini Album ‘Sequence 02: Attraction’ MEET&CALL EVENT IN TAIPEI",
-      "titleEn": "AND2BLE 2nd Mini Album ‘Sequence 02: Attraction’ MEET&CALL EVENT IN TAIPEI",
-      "album": "미니 2집 [Sequence 02: Attraction]",
-      "albumEn": "2ND MINI ALBUM [Sequence 02: Attraction]",
-      "artist": "앤더블",
-      "artistEn": "AND2BLE",
-      "releaseDate": "2026-10-27",
-      "from": "2026.12.25",
-      "to": "2026.12.28",
-      "startAt": "2026-12-25T18:00:00+09:00",
-      "endAt": "2026-12-28T23:59:59.999999+09:00",
-      "dday": 1,
-      "closing": true,
-      "winnerAt": "2026.12.29",
-      "productId": 11158,
-      "image": {
-        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11158_AND2BLE_12_Banner_Sub.jpg_2026-12-24_104058367441.jpg",
-        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11158_AND2BLE_12_Banner_Sub.jpg_2026-12-24_104058367441_thumb.jpeg"
       }
     },
     {
@@ -305,8 +253,8 @@
       "to": "2026.12.30",
       "startAt": "2026-12-28T14:00:00+09:00",
       "endAt": "2026-12-30T23:59:59.999999+09:00",
-      "dday": 3,
-      "closing": false,
+      "dday": 2,
+      "closing": true,
       "winnerAt": "2026.12.31",
       "productId": 11015,
       "image": {
@@ -331,7 +279,7 @@
       "to": "2027.01.10",
       "startAt": "2026-12-22T14:00:00+09:00",
       "endAt": "2027-01-10T23:59:59.999999+09:00",
-      "dday": 14,
+      "dday": 13,
       "closing": false,
       "winnerAt": null,
       "productId": 11571,
@@ -357,39 +305,13 @@
       "to": "2027.01.17",
       "startAt": "2026-12-21T14:00:00+09:00",
       "endAt": "2027-01-17T23:59:59.999999+09:00",
-      "dday": 21,
+      "dday": 20,
       "closing": false,
       "winnerAt": null,
       "productId": 11559,
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11559_ZEROBASEONE_1_Banner_Sub.jpg_2026-12-18_161918590356.jpg",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11559_ZEROBASEONE_1_Banner_Sub.jpg_2026-12-18_161918590356_thumb.jpeg"
-      }
-    },
-    {
-      "id": 23111,
-      "url": "https://makestar.co/event/23111",
-      "type": "SHOWCASE",
-      "label": "SHOWCASE",
-      "fansign": false,
-      "title": "NouerA Mini Album [TOAST] SHOWCASE INVITATION EVENT",
-      "titleEn": "NouerA Mini Album [TOAST] SHOWCASE INVITATION EVENT",
-      "album": "Mini Album [TOAST]",
-      "albumEn": "Mini Album [TOAST]",
-      "artist": "누에라",
-      "artistEn": "NouerA",
-      "releaseDate": "2027-01-06",
-      "from": "2026.12.23",
-      "to": "2026.12.28",
-      "startAt": "2026-12-23T15:00:00+09:00",
-      "endAt": "2026-12-28T23:59:59.999999+09:00",
-      "dday": 1,
-      "closing": true,
-      "winnerAt": "2026.12.29",
-      "productId": 11536,
-      "image": {
-        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11536_NOUERA_4_Banner_Sub.jpg_2026-12-18_100720006148.jpg",
-        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11536_NOUERA_4_Banner_Sub.jpg_2026-12-18_100720006148_thumb.jpeg"
       }
     },
     {
@@ -409,7 +331,7 @@
       "to": "2027.01.03",
       "startAt": "2026-12-27T19:00:00+09:00",
       "endAt": "2027-01-03T00:59:59.999999+09:00",
-      "dday": 6,
+      "dday": 5,
       "closing": false,
       "winnerAt": "2027.01.04",
       "productId": 11320,
@@ -435,8 +357,8 @@
       "to": "2026.12.30",
       "startAt": "2026-12-28T12:00:00+09:00",
       "endAt": "2026-12-30T23:59:59.999999+09:00",
-      "dday": 3,
-      "closing": false,
+      "dday": 2,
+      "closing": true,
       "winnerAt": "2026.12.31",
       "productId": 11113,
       "image": {
@@ -461,7 +383,7 @@
       "to": "2027.01.05",
       "startAt": "2026-12-15T14:00:00+09:00",
       "endAt": "2027-01-05T23:59:59.999999+09:00",
-      "dday": 9,
+      "dday": 8,
       "closing": false,
       "winnerAt": null,
       "productId": 11536,
@@ -487,7 +409,7 @@
       "to": "2027.01.05",
       "startAt": "2026-12-15T14:00:00+09:00",
       "endAt": "2027-01-05T23:59:59.999999+09:00",
-      "dday": 9,
+      "dday": 8,
       "closing": false,
       "winnerAt": null,
       "productId": 11536,
@@ -513,7 +435,7 @@
       "to": "2027.01.10",
       "startAt": "2026-12-08T12:00:00+09:00",
       "endAt": "2027-01-10T23:59:59.999999+09:00",
-      "dday": 14,
+      "dday": 13,
       "closing": false,
       "winnerAt": "2027.01.11",
       "productId": 11302,
@@ -539,7 +461,7 @@
       "to": "2027.01.10",
       "startAt": "2026-12-07T12:00:00+09:00",
       "endAt": "2027-01-10T23:59:59.999999+09:00",
-      "dday": 14,
+      "dday": 13,
       "closing": false,
       "winnerAt": "2027.01.11",
       "productId": 11302,
@@ -565,13 +487,39 @@
       "to": "2027.01.02",
       "startAt": "2026-12-26T12:00:00+09:00",
       "endAt": "2027-01-02T00:59:59.999999+09:00",
-      "dday": 5,
+      "dday": 4,
       "closing": false,
       "winnerAt": "2027.01.04",
       "productId": 11238,
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11238_ENHYPEN_8_Banner_Sub.jpg_2026-12-24_131510537036.jpg",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11238_ENHYPEN_8_Banner_Sub.jpg_2026-12-24_131510537036_thumb.jpeg"
+      }
+    },
+    {
+      "id": 22825,
+      "url": "https://makestar.co/event/22825",
+      "type": "PHOTO EVENT",
+      "label": "PHOTO EVENT",
+      "fansign": false,
+      "title": "도경수(D.O.) DOPAMINE - The 4th Mini Album PHOTO EVENT IN HONG KONG",
+      "titleEn": "도경수(D.O.) DOPAMINE - The 4th Mini Album PHOTO EVENT IN HONG KONG",
+      "album": "미니 4집 [DOPAMINE]",
+      "albumEn": "4TH MINI ALBUM [DOPAMINE]",
+      "artist": "도경수",
+      "artistEn": "D.O.",
+      "releaseDate": "2026-09-08",
+      "from": "2026.12.28",
+      "to": "2026.12.30",
+      "startAt": "2026-12-28T18:00:00+09:00",
+      "endAt": "2026-12-30T23:59:59.999999+09:00",
+      "dday": 2,
+      "closing": true,
+      "winnerAt": "2026.12.31",
+      "productId": 11017,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11017_D.O._13_Banner_thumb.jpg_2026-12-24_133741030966.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11017_D.O._13_Banner_thumb.jpg_2026-12-24_133741030966_thumb.jpeg"
       }
     },
     {
@@ -591,7 +539,7 @@
       "to": "2026.12.30",
       "startAt": "2026-12-23T12:00:00+09:00",
       "endAt": "2026-12-30T00:59:59.999999+09:00",
-      "dday": 2,
+      "dday": 1,
       "closing": true,
       "winnerAt": null,
       "productId": 11349,
@@ -642,36 +590,6 @@
       "key": "KAWAII LAB.｜두근뚜근?",
       "artist": "KAWAII LAB.",
       "album": "두근뚜근?"
-    },
-    {
-      "key": "AKB48｜69th Single 4 Set",
-      "artist": "AKB48",
-      "album": "69th Single 4 Set"
-    },
-    {
-      "key": "AKB48｜69th Single (Standard Edition)",
-      "artist": "AKB48",
-      "album": "69th Single (Standard Edition)"
-    },
-    {
-      "key": "AKB48｜69th Single (Limited Edition C)",
-      "artist": "AKB48",
-      "album": "69th Single (Limited Edition C)"
-    },
-    {
-      "key": "AKB48｜69th Single (Limited Edition B)",
-      "artist": "AKB48",
-      "album": "69th Single (Limited Edition B)"
-    },
-    {
-      "key": "AKB48｜69th Single (Limited Edition A)",
-      "artist": "AKB48",
-      "album": "69th Single (Limited Edition A)"
-    },
-    {
-      "key": "WOOAH｜Wish With W : Vol.5",
-      "artist": "WOOAH",
-      "album": "Wish With W : Vol.5"
     },
     {
       "key": "JISOO｜CLICK",
