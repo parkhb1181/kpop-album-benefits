@@ -1275,3 +1275,11 @@
 {"at":"2026-12-27T16:11:18.486Z","type":"event.gone","label":"예약 특전 포토카드","artist":"레비","album":"2027 SEASONS GREETINGS [SANDWAVE]","id":22906}
 {"at":"2026-12-27T16:11:18.486Z","type":"event.gone","label":"예약 특전 포토카드","artist":"R.E.D","album":"2027 SEASONS GREETINGS [NOCTURNE]","id":22905}
 {"at":"2026-12-27T16:11:18.486Z","type":"event.gone","label":"PHOTO EVENT","artist":"EXO-KASE","album":"미니 1집 [Waking Up The City]","id":22902}
+{"at":"2026-12-28T07:11:22.587Z","type":"event.new","label":"영상통화 팬사인회","artist":"에잇턴","album":"THE 3RD SINGLE ALBUM [8.X]","id":23345,"url":"https://makestar.co/event/23345","endAt":"2026-12-30T23:59:59.999999+09:00"}
+{"at":"2026-12-28T07:11:22.587Z","type":"event.new","label":"예약 특전 포토카드","artist":"큐티 스트릿","album":"1st Single [두근뚜근?]","id":23344,"url":"https://makestar.co/event/23344","endAt":"2027-01-17T23:59:59.999999+09:00"}
+{"at":"2026-12-28T07:11:22.587Z","type":"event.new","label":"예약 특전 포토카드","artist":"ERIC","album":"1st EP [THE ENERGY PART.1]","id":23335,"url":"https://makestar.co/event/23335","endAt":"2027-01-20T23:59:59.999999+09:00"}
+{"at":"2026-12-28T07:11:22.587Z","type":"event.new","label":"영상통화 팬사인회","artist":"ZEROBASEONE","album":"7th Mini Album [Fine Control]","id":23310,"url":"https://makestar.co/event/23310","endAt":"2026-12-30T23:59:59.999999+09:00"}
+{"at":"2026-12-28T07:11:22.587Z","type":"event.new","label":"영상통화 팬사인회","artist":"82MAJOR","album":"2ND SINGLE ALBUM [HEAT]","id":23243,"url":"https://makestar.co/event/23243","endAt":"2026-12-30T23:59:59.999999+09:00"}
+{"at":"2026-12-28T07:11:22.587Z","type":"event.new","label":"영상통화 팬사인회","artist":"엔믹스","album":"미니 6집 [Strange Muse]","id":23070,"url":"https://makestar.co/event/23070","endAt":"2026-12-30T23:59:59.999999+09:00"}
+{"at":"2026-12-28T07:11:22.587Z","type":"album.new","artist":"ERIC","album":"THE ENERGY PART.1"}
+{"at":"2026-12-28T07:11:22.587Z","type":"album.new","artist":"KAWAII LAB.","album":"두근뚜근?"}

@@ -1,7 +1,59 @@
 {
-  "checkedAt": "2026-12-28T00:17:41.209Z",
-  "lastDeep": "2026-12-28T00:17:41.209Z",
+  "checkedAt": "2026-12-28T07:11:22.587Z",
+  "lastDeep": "2026-12-28T07:11:22.587Z",
   "events": [
+    {
+      "id": 23345,
+      "url": "https://makestar.co/event/23345",
+      "type": "MEET&CALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "8TURN (에잇턴) THE 3RD SINGLE ALBUM [8.X] (POCAALBUM) SPECIAL OFFLINE&MEET&CALL EVENT",
+      "titleEn": "8TURN (에잇턴) THE 3RD SINGLE ALBUM [8.X] (POCAALBUM) SPECIAL OFFLINE&MEET&CALL EVENT",
+      "album": "THE 3RD SINGLE ALBUM [8.X]",
+      "albumEn": "THE 3RD SINGLE ALBUM [8.X]",
+      "artist": "에잇턴",
+      "artistEn": "8TURN",
+      "releaseDate": "2026-07-21",
+      "from": "2026.12.28",
+      "to": "2026.12.30",
+      "startAt": "2026-12-28T15:00:00+09:00",
+      "endAt": "2026-12-30T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.31",
+      "productId": 10833,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10833_8TURN_7_Banner_Sub.jpg_2026-12-28_115239655655.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10833_8TURN_7_Banner_Sub.jpg_2026-12-28_115239655655_thumb.jpeg"
+      }
+    },
+    {
+      "id": 23344,
+      "url": "https://makestar.co/event/23344",
+      "type": "PHOTOCARD",
+      "label": "예약 특전 포토카드",
+      "fansign": false,
+      "title": "CUTIE STREET KR 1st Single [두근뚜근?] 발매 기념 예약 판매 특전 이벤트",
+      "titleEn": "CUTIE STREET KR 1st Single [두근뚜근?] Release Celebration Pre-Order Benefit Event",
+      "album": "1st Single [두근뚜근?]",
+      "albumEn": "1st Single [두근뚜근?]",
+      "artist": "큐티 스트릿",
+      "artistEn": "CUTIE STREET",
+      "releaseDate": "2027-01-18",
+      "from": "2026.12.28",
+      "to": "2027.01.17",
+      "startAt": "2026-12-28T11:00:00+09:00",
+      "endAt": "2027-01-17T23:59:59.999999+09:00",
+      "dday": 21,
+      "closing": false,
+      "winnerAt": null,
+      "productId": 11601,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11601_CUTIE_STREET_1_banner_sub.png_2026-12-24_105759745264.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11601_CUTIE_STREET_1_banner_sub.png_2026-12-24_105759745264_thumb.jpeg"
+      }
+    },
     {
       "id": 23343,
       "url": "https://makestar.co/event/23343",
@@ -55,6 +107,32 @@
       }
     },
     {
+      "id": 23335,
+      "url": "https://makestar.co/event/23335",
+      "type": "PHOTOCARD",
+      "label": "예약 특전 포토카드",
+      "fansign": false,
+      "title": "ERIC 1st EP [THE ENERGY PART.1] PRE-ORDER PHOTOCARD EVENT",
+      "titleEn": "ERIC 1st EP [THE ENERGY PART.1] PRE-ORDER PHOTOCARD EVENT",
+      "album": "1st EP [THE ENERGY PART.1]",
+      "albumEn": "1st EP [THE ENERGY PART.1]",
+      "artist": "ERIC",
+      "artistEn": "ERIC",
+      "releaseDate": "2027-01-21",
+      "from": "2026.12.28",
+      "to": "2027.01.20",
+      "startAt": "2026-12-28T15:00:00+09:00",
+      "endAt": "2027-01-20T23:59:59.999999+09:00",
+      "dday": 24,
+      "closing": false,
+      "winnerAt": null,
+      "productId": 11592,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11592_ERIC_1_Banner_Thumb.jpg_2026-12-24_164538254820.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11592_ERIC_1_Banner_Thumb.jpg_2026-12-24_164538254820_thumb.jpeg"
+      }
+    },
+    {
       "id": 23319,
       "url": "https://makestar.co/event/23319",
       "type": "PHOTOCARD",
@@ -78,6 +156,32 @@
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11576_LEE_KNOW_1_Banner_Thumb.png_2026-12-23_113552145068.png",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11576_LEE_KNOW_1_Banner_Thumb.png_2026-12-23_113552145068_thumb.jpeg"
+      }
+    },
+    {
+      "id": 23310,
+      "url": "https://makestar.co/event/23310",
+      "type": "MEET&CALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "ZEROBASEONE The 7th Mini Album [Fine Control] 발매 기념 대면 사인회 & 1:1 영상 통화 이벤트",
+      "titleEn": "ZEROBASEONE The 7th Mini Album [Fine Control] Release Celebration Face-to-Face Fansign Event & 1:1 Video Call Event",
+      "album": "7th Mini Album [Fine Control]",
+      "albumEn": "7th Mini Album [Fine Control]",
+      "artist": "ZEROBASEONE",
+      "artistEn": "ZEROBASEONE",
+      "releaseDate": "2027-01-18",
+      "from": "2026.12.28",
+      "to": "2026.12.30",
+      "startAt": "2026-12-28T14:00:00+09:00",
+      "endAt": "2026-12-30T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.31",
+      "productId": 11559,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11559_ZEROBASEONE_2_Banner_Sub.jpg_2026-12-24_175218902876.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11559_ZEROBASEONE_2_Banner_Sub.jpg_2026-12-24_175218902876_thumb.jpeg"
       }
     },
     {
@@ -185,6 +289,32 @@
       }
     },
     {
+      "id": 23243,
+      "url": "https://makestar.co/event/23243",
+      "type": "MEET&CALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "82MAJOR(82메이저) 2ND SINGLE ALBUM [HEAT] (POCAALBUM) SPECIAL OFFLINE&MEET&CALL EVENT PART.3",
+      "titleEn": "82MAJOR(82메이저) 2ND SINGLE ALBUM [HEAT] (POCAALBUM) SPECIAL OFFLINE&MEET&CALL EVENT PART.3",
+      "album": "2ND SINGLE ALBUM [HEAT]",
+      "albumEn": "2ND SINGLE ALBUM [HEAT]",
+      "artist": "82MAJOR",
+      "artistEn": "82MAJOR",
+      "releaseDate": "2026-09-01",
+      "from": "2026.12.28",
+      "to": "2026.12.30",
+      "startAt": "2026-12-28T14:00:00+09:00",
+      "endAt": "2026-12-30T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.31",
+      "productId": 11015,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11015_82MAJOR_8_Banner_Sub.jpg_2026-12-21_160425462901.jpg",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11015_82MAJOR_8_Banner_Sub.jpg_2026-12-21_160425462901_thumb.jpeg"
+      }
+    },
+    {
       "id": 23216,
       "url": "https://makestar.co/event/23216",
       "type": "PHOTOCARD",
@@ -286,6 +416,32 @@
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11320_EXO-KASE_9_Banner_thumb.jpg_2026-12-24_172650183083.jpg",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11320_EXO-KASE_9_Banner_thumb.jpg_2026-12-24_172650183083_thumb.jpeg"
+      }
+    },
+    {
+      "id": 23070,
+      "url": "https://makestar.co/event/23070",
+      "type": "MEET&CALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "NMIXX 6th EP [Strange Muse] MEET&CALL EVENT",
+      "titleEn": "NMIXX 6th EP [Strange Muse] MEET&CALL EVENT",
+      "album": "미니 6집 [Strange Muse]",
+      "albumEn": "6th Mini Album [Strange Muse]",
+      "artist": "엔믹스",
+      "artistEn": "NMIXX",
+      "releaseDate": "2026-10-19",
+      "from": "2026.12.28",
+      "to": "2026.12.30",
+      "startAt": "2026-12-28T12:00:00+09:00",
+      "endAt": "2026-12-30T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2026.12.31",
+      "productId": 11113,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11113_NMIXX_13_banner_sub.png_2026-12-24_113554392318.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11113_NMIXX_13_banner_sub.png_2026-12-24_113554392318_thumb.jpeg"
       }
     },
     {
@@ -473,9 +629,19 @@
   ],
   "albums": [
     {
+      "key": "ERIC｜THE ENERGY PART.1",
+      "artist": "ERIC",
+      "album": "THE ENERGY PART.1"
+    },
+    {
       "key": "JISOO｜blur",
       "artist": "JISOO",
       "album": "blur"
+    },
+    {
+      "key": "KAWAII LAB.｜두근뚜근?",
+      "artist": "KAWAII LAB.",
+      "album": "두근뚜근?"
     },
     {
       "key": "AKB48｜69th Single 4 Set",
