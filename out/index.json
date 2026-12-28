@@ -1,5 +1,5 @@
 {
-  "stamp": "2026. 12. 29. 02:50:02",
+  "stamp": "2026. 12. 29. 05:36:39",
   "albums": [
     {
       "artistId": 215,
@@ -12,7 +12,7 @@
       "artist": "JISOO",
       "slug": "jisoo-blur",
       "versions": 2,
-      "retailers": 6,
+      "retailers": 5,
       "benefitCount": 2,
       "soldCount": 1,
       "eventCount": 1,
@@ -20,9 +20,9 @@
       "nextDeadline": {
         "label": "예약 특전 포토카드 응모 마감",
         "at": "2027-04-01T23:59:59.999999+09:00",
-        "rough": "93일 21시간"
+        "rough": "93일 18시간"
       },
-      "rowCount": 18,
+      "rowCount": 15,
       "artistKo": "지수",
       "artistDisplay": "지수(JISOO)",
       "ogImage": "https://cdn-contents.weverseshop.io/public/shop/7b9ac9a2462d6e8608797462f860ad8f.png",
@@ -38,8 +38,8 @@
       "weversePriceMin": 13300,
       "artist": "KAWAII LAB.",
       "slug": "kawaii-lab-두근뚜근",
-      "versions": 3,
-      "retailers": 5,
+      "versions": 2,
+      "retailers": 4,
       "benefitCount": 2,
       "soldCount": 1,
       "eventCount": 1,
@@ -47,9 +47,9 @@
       "nextDeadline": {
         "label": "예약 특전 포토카드 응모 마감",
         "at": "2027-01-17T23:59:59.999999+09:00",
-        "rough": "19일 21시간"
+        "rough": "19일 18시간"
       },
-      "rowCount": 19,
+      "rowCount": 8,
       "artistKo": "큐티 스트리트",
       "artistDisplay": "큐티 스트리트(KAWAII LAB.)",
       "ogImage": "https://cdn-contents.weverseshop.io/public/shop/d31d2cabc768185ab23e8b8999201638.png",
@@ -66,7 +66,7 @@
       "artist": "JISOO",
       "slug": "jisoo-click",
       "versions": 5,
-      "retailers": 6,
+      "retailers": 5,
       "benefitCount": 1,
       "soldCount": 1,
       "eventCount": 0,
@@ -74,9 +74,9 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-01-04T14:00:00+09:00",
-        "rough": "6일 11시간"
+        "rough": "6일 8시간"
       },
-      "rowCount": 21,
+      "rowCount": 17,
       "artistKo": "지수",
       "artistDisplay": "지수(JISOO)",
       "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2026/12/21/OKkmta.jpg",
@@ -92,8 +92,8 @@
       "weversePriceMin": 9700,
       "artist": "ERIC",
       "slug": "eric-the-energy-part-1",
-      "versions": 7,
-      "retailers": 5,
+      "versions": 6,
+      "retailers": 4,
       "benefitCount": 1,
       "soldCount": 1,
       "eventCount": 1,
@@ -101,9 +101,9 @@
       "nextDeadline": {
         "label": "예약 특전 포토카드 응모 마감",
         "at": "2027-01-20T23:59:59.999999+09:00",
-        "rough": "22일 21시간"
+        "rough": "22일 18시간"
       },
-      "rowCount": 22,
+      "rowCount": 17,
       "artistKo": "에릭",
       "artistDisplay": "에릭(ERIC)",
       "ogImage": "https://cdn-contents.weverseshop.io/public/shop/73e6c6f327494d4f4d036d74899b5d89.png",
