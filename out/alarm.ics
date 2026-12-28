@@ -8,29 +8,8 @@ X-WR-TIMEZONE:Asia/Seoul
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:wooah-wish-with-w-vol-5-release@kpop-album-benefits
-DTSTAMP:20261228T074511Z
-DTSTART:20261229T090000Z
-DTEND:20261229T093000Z
-SUMMARY:우아(WOOAH) Wish With W : Vol.5 — 예약 배송 시작
-DESCRIPTION:위버스샵 기준. 판매처마다 다를 수 있습니다
-URL:https://kpop-album.vercel.app/album/wooah-wish-with-w-vol-5.html
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:우아(WOOAH) Wish With W : Vol.5 — 예약 배송 시작 (하
- 루 전)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT1H
-DESCRIPTION:우아(WOOAH) Wish With W : Vol.5 — 예약 배송 시작 (1
- 시간 전)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:jisoo-click-release@kpop-album-benefits
-DTSTAMP:20261228T074511Z
+DTSTAMP:20261228T175209Z
 DTSTART:20270104T050000Z
 DTEND:20270104T053000Z
 SUMMARY:지수(JISOO) CLICK — 예약 배송 시작
@@ -49,7 +28,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:kawaii-lab-두근뚜근-evt23344@kpop-album-benefits
-DTSTAMP:20261228T074511Z
+DTSTAMP:20261228T175209Z
 DTSTART:20270117T145959Z
 DTEND:20270117T152959Z
 SUMMARY:큐티 스트리트(KAWAII LAB.) 두근뚜근? — 예약 특전 
@@ -72,7 +51,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:kawaii-lab-두근뚜근-release@kpop-album-benefits
-DTSTAMP:20261228T074511Z
+DTSTAMP:20261228T175209Z
 DTSTART:20270117T220000Z
 DTEND:20270117T223000Z
 SUMMARY:큐티 스트리트(KAWAII LAB.) 두근뚜근? — 예약 배송 
@@ -94,7 +73,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eric-the-energy-part-1-evt23335@kpop-album-benefits
-DTSTAMP:20261228T074511Z
+DTSTAMP:20261228T175209Z
 DTSTART:20270120T145959Z
 DTEND:20270120T152959Z
 SUMMARY:에릭(ERIC) THE ENERGY PART.1 — 예약 특전 포토카드 응
@@ -117,7 +96,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eric-the-energy-part-1-release@kpop-album-benefits
-DTSTAMP:20261228T074511Z
+DTSTAMP:20261228T175209Z
 DTSTART:20270121T090000Z
 DTEND:20270121T093000Z
 SUMMARY:에릭(ERIC) THE ENERGY PART.1 — 예약 배송 시작
@@ -137,115 +116,8 @@ DESCRIPTION:에릭(ERIC) THE ENERGY PART.1 — 예약 배송 시작 (1시
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:akb48-69th-single-4-set-release@kpop-album-benefits
-DTSTAMP:20261228T074511Z
-DTSTART:20270224T090000Z
-DTEND:20270224T093000Z
-SUMMARY:AKB48 69th Single 4 Set — 예약 배송 시작
-DESCRIPTION:위버스샵 기준. 판매처마다 다를 수 있습니다
-URL:https://kpop-album.vercel.app/album/akb48-69th-single-4-set.html
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:AKB48 69th Single 4 Set — 예약 배송 시작 (하루 전)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT1H
-DESCRIPTION:AKB48 69th Single 4 Set — 예약 배송 시작 (1시간 전)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:akb48-69th-single-standard-edition-release@kpop-album-benefits
-DTSTAMP:20261228T074511Z
-DTSTART:20270224T090000Z
-DTEND:20270224T093000Z
-SUMMARY:AKB48 69th Single (Standard Edition) — 예약 배송 시작
-DESCRIPTION:위버스샵 기준. 판매처마다 다를 수 있습니다
-URL:https://kpop-album.vercel.app/album/akb48-69th-single-standard-edition.
- html
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:AKB48 69th Single (Standard Edition) — 예약 배송 시작 (
- 하루 전)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT1H
-DESCRIPTION:AKB48 69th Single (Standard Edition) — 예약 배송 시작 (
- 1시간 전)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:akb48-69th-single-limited-edition-c-release@kpop-album-benefits
-DTSTAMP:20261228T074511Z
-DTSTART:20270224T090000Z
-DTEND:20270224T093000Z
-SUMMARY:AKB48 69th Single (Limited Edition C) — 예약 배송 시작
-DESCRIPTION:위버스샵 기준. 판매처마다 다를 수 있습니다
-URL:https://kpop-album.vercel.app/album/akb48-69th-single-limited-edition-c
- .html
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:AKB48 69th Single (Limited Edition C) — 예약 배송 시작 
- (하루 전)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT1H
-DESCRIPTION:AKB48 69th Single (Limited Edition C) — 예약 배송 시작 
- (1시간 전)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:akb48-69th-single-limited-edition-b-release@kpop-album-benefits
-DTSTAMP:20261228T074511Z
-DTSTART:20270224T090000Z
-DTEND:20270224T093000Z
-SUMMARY:AKB48 69th Single (Limited Edition B) — 예약 배송 시작
-DESCRIPTION:위버스샵 기준. 판매처마다 다를 수 있습니다
-URL:https://kpop-album.vercel.app/album/akb48-69th-single-limited-edition-b
- .html
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:AKB48 69th Single (Limited Edition B) — 예약 배송 시작 
- (하루 전)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT1H
-DESCRIPTION:AKB48 69th Single (Limited Edition B) — 예약 배송 시작 
- (1시간 전)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:akb48-69th-single-limited-edition-a-release@kpop-album-benefits
-DTSTAMP:20261228T074511Z
-DTSTART:20270224T090000Z
-DTEND:20270224T093000Z
-SUMMARY:AKB48 69th Single (Limited Edition A) — 예약 배송 시작
-DESCRIPTION:위버스샵 기준. 판매처마다 다를 수 있습니다
-URL:https://kpop-album.vercel.app/album/akb48-69th-single-limited-edition-a
- .html
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:AKB48 69th Single (Limited Edition A) — 예약 배송 시작 
- (하루 전)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT1H
-DESCRIPTION:AKB48 69th Single (Limited Edition A) — 예약 배송 시작 
- (1시간 전)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:jisoo-blur-evt23337@kpop-album-benefits
-DTSTAMP:20261228T074511Z
+DTSTAMP:20261228T175209Z
 DTSTART:20270401T145959Z
 DTEND:20270401T152959Z
 SUMMARY:지수(JISOO) blur — 예약 특전 포토카드 응모 마감
@@ -267,7 +139,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:jisoo-blur-release@kpop-album-benefits
-DTSTAMP:20261228T074511Z
+DTSTAMP:20261228T175209Z
 DTSTART:20270402T050000Z
 DTEND:20270402T053000Z
 SUMMARY:지수(JISOO) blur — 예약 배송 시작
