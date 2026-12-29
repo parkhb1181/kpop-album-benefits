@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-29T01:28:49.237Z",
-  "lastDeep": "2026-12-29T01:28:49.237Z",
+  "checkedAt": "2026-12-29T08:46:27.346Z",
+  "lastDeep": "2026-12-29T08:46:27.346Z",
   "events": [
     {
       "id": 23345,
@@ -159,6 +159,32 @@
       }
     },
     {
+      "id": 23301,
+      "url": "https://makestar.co/event/23301",
+      "type": "SPECIAL OFFLINE EVENT",
+      "label": "SPECIAL OFFLINE EVENT",
+      "fansign": false,
+      "title": "LNGSHOT EP [S.W.I.S.H.] (Standard Ver.) FANSIGN & SPECIAL 1:1 DRAWING EVENT IN PARIS",
+      "titleEn": "LNGSHOT EP [S.W.I.S.H.] (Standard Ver.) FANSIGN & SPECIAL 1:1 DRAWING EVENT IN PARIS",
+      "album": "EP [S.W.I.S.H.]",
+      "albumEn": "EP [S.W.I.S.H.]",
+      "artist": "롱샷",
+      "artistEn": "LNGSHOT",
+      "releaseDate": "2026-11-10",
+      "from": "2026.12.29",
+      "to": "2027.01.02",
+      "startAt": "2026-12-29T15:00:00+09:00",
+      "endAt": "2027-01-02T23:59:59.999999+09:00",
+      "dday": 5,
+      "closing": false,
+      "winnerAt": "2027.01.04",
+      "productId": 11159,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11159_LNGSHOT_4_banner_sub.png_2026-12-28_123903138269.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11159_LNGSHOT_4_banner_sub.png_2026-12-28_123903138269_thumb.jpeg"
+      }
+    },
+    {
       "id": 23280,
       "url": "https://makestar.co/event/23280",
       "type": "LUCKYDRAW",
@@ -234,6 +260,84 @@
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11586_SUPER_JUNIOR_-_D%26E_1_thumb.png_2026-12-21_144249189868.png",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11586_SUPER_JUNIOR_-_DE_1_thumb.png_2026-12-21_144249189868_thumb.jpeg"
+      }
+    },
+    {
+      "id": 23254,
+      "url": "https://makestar.co/event/23254",
+      "type": "PHOTOCARD",
+      "label": "예약 특전 포토카드",
+      "fansign": false,
+      "title": "PIPPP 1st EP [PINK AURORA] PRE-ORDER PHOTOCARD EVENT",
+      "titleEn": "PIPPP 1st EP [PINK AURORA] PRE-ORDER PHOTOCARD EVENT",
+      "album": "1st EP [PINK AURORA]",
+      "albumEn": "1st EP [PINK AURORA]",
+      "artist": "PIPPP",
+      "artistEn": "PIPPP",
+      "releaseDate": "2027-01-18",
+      "from": "2026.12.29",
+      "to": "2027.01.17",
+      "startAt": "2026-12-29T15:00:00+09:00",
+      "endAt": "2027-01-17T23:59:59.999999+09:00",
+      "dday": 20,
+      "closing": false,
+      "winnerAt": null,
+      "productId": 11582,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11582_PIPPP_2_BANNER_SUB.png_2026-12-23_141304010167.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11582_PIPPP_2_BANNER_SUB.png_2026-12-23_141304010167_thumb.jpeg"
+      }
+    },
+    {
+      "id": 23253,
+      "url": "https://makestar.co/event/23253",
+      "type": "SHOWCASE",
+      "label": "SHOWCASE",
+      "fansign": false,
+      "title": "PIPPP 1st EP [PINK AURORA] SHOWCASE INVITATION EVENT",
+      "titleEn": "PIPPP 1st EP [PINK AURORA] SHOWCASE INVITATION EVENT",
+      "album": "1st EP [PINK AURORA]",
+      "albumEn": "1st EP [PINK AURORA]",
+      "artist": "PIPPP",
+      "artistEn": "PIPPP",
+      "releaseDate": "2027-01-18",
+      "from": "2026.12.29",
+      "to": "2027.01.06",
+      "startAt": "2026-12-29T15:00:00+09:00",
+      "endAt": "2027-01-06T23:59:59.999999+09:00",
+      "dday": 9,
+      "closing": false,
+      "winnerAt": "2027.01.07",
+      "productId": 11582,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11582_PIPPP_1_BANNER_SUB.png_2026-12-24_183421066047.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11582_PIPPP_1_BANNER_SUB.png_2026-12-24_183421066047_thumb.jpeg"
+      }
+    },
+    {
+      "id": 23248,
+      "url": "https://makestar.co/event/23248",
+      "type": "PHOTOCARD",
+      "label": "예약 특전 포토카드",
+      "fansign": false,
+      "title": "윤산하 Special Single Album [SUN & GLOVES] PRE-ORDER PHOTOCARD EVENT",
+      "titleEn": "YOON SAN-HA Special Single Album [SUN & GLOVES] PRE-ORDER PHOTOCARD EVENT",
+      "album": "Special Single Album [SUN & GLOVES]",
+      "albumEn": "Special Single Album [SUN & GLOVES]",
+      "artist": "윤산하",
+      "artistEn": "Yoon Sanha",
+      "releaseDate": "2027-01-12",
+      "from": "2026.12.29",
+      "to": "2027.01.11",
+      "startAt": "2026-12-29T14:00:00+09:00",
+      "endAt": "2027-01-11T23:59:59.999999+09:00",
+      "dday": 14,
+      "closing": false,
+      "winnerAt": "2027.01.12",
+      "productId": 11580,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11580_YOON_SANHA_1_thumb.png_2026-12-28_160524056129.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11580_YOON_SANHA_1_thumb.png_2026-12-28_160524056129_thumb.jpeg"
       }
     },
     {
@@ -577,6 +681,11 @@
   ],
   "albums": [
     {
+      "key": "PIPPP｜PINK AURORA",
+      "artist": "PIPPP",
+      "album": "PINK AURORA"
+    },
+    {
       "key": "ERIC｜THE ENERGY PART.1",
       "artist": "ERIC",
       "album": "THE ENERGY PART.1"
@@ -590,6 +699,11 @@
       "key": "KAWAII LAB.｜두근뚜근?",
       "artist": "KAWAII LAB.",
       "album": "두근뚜근?"
+    },
+    {
+      "key": "YOON SAN-HA｜SUN & GLOVES",
+      "artist": "YOON SAN-HA",
+      "album": "SUN & GLOVES"
     },
     {
       "key": "JISOO｜CLICK",

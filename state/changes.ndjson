@@ -1293,3 +1293,9 @@
 {"at":"2026-12-28T17:49:31.478Z","type":"album.gone","artist":"AKB48","album":"69th Single (Limited Edition B)"}
 {"at":"2026-12-28T17:49:31.478Z","type":"album.gone","artist":"AKB48","album":"69th Single (Limited Edition A)"}
 {"at":"2026-12-28T17:49:31.478Z","type":"album.gone","artist":"WOOAH","album":"Wish With W : Vol.5"}
+{"at":"2026-12-29T08:46:27.346Z","type":"event.new","label":"SPECIAL OFFLINE EVENT","artist":"롱샷","album":"EP [S.W.I.S.H.]","id":23301,"url":"https://makestar.co/event/23301","endAt":"2027-01-02T23:59:59.999999+09:00"}
+{"at":"2026-12-29T08:46:27.346Z","type":"event.new","label":"예약 특전 포토카드","artist":"PIPPP","album":"1st EP [PINK AURORA]","id":23254,"url":"https://makestar.co/event/23254","endAt":"2027-01-17T23:59:59.999999+09:00"}
+{"at":"2026-12-29T08:46:27.346Z","type":"event.new","label":"SHOWCASE","artist":"PIPPP","album":"1st EP [PINK AURORA]","id":23253,"url":"https://makestar.co/event/23253","endAt":"2027-01-06T23:59:59.999999+09:00"}
+{"at":"2026-12-29T08:46:27.346Z","type":"event.new","label":"예약 특전 포토카드","artist":"윤산하","album":"Special Single Album [SUN & GLOVES]","id":23248,"url":"https://makestar.co/event/23248","endAt":"2027-01-11T23:59:59.999999+09:00"}
+{"at":"2026-12-29T08:46:27.346Z","type":"album.new","artist":"PIPPP","album":"PINK AURORA"}
+{"at":"2026-12-29T08:46:27.346Z","type":"album.new","artist":"YOON SAN-HA","album":"SUN & GLOVES"}
