@@ -1302,3 +1302,5 @@
 {"at":"2026-12-29T16:56:41.305Z","type":"event.new","label":"FANSIGN&PHOTO EVENT","artist":"NCT WISH","album":"미니 4집 [I SPY]","id":23360,"url":"https://makestar.co/event/23360","endAt":"2027-01-02T23:59:59.999999+09:00"}
 {"at":"2026-12-29T16:56:41.305Z","type":"event.gone","label":"럭키드로우","artist":"YG","album":"WINTER SPECIAL LUCKY DRAW EVENT","id":22196}
 {"at":"2026-12-30T03:01:05.141Z","type":"album.new","artist":"CORTIS","album":"2026 Year-End with CORTIS"}
+{"at":"2026-12-30T10:42:44.731Z","type":"event.new","label":"영상통화 팬사인회","artist":"싸이커스","album":"8TH MINI ALBUM [ROUTE ZERO : The CALLING]","id":23307,"url":"https://makestar.co/event/23307","endAt":"2027-01-01T11:59:59.999999+09:00"}
+{"at":"2026-12-30T10:42:44.731Z","type":"event.new","label":"영상통화 팬사인회","artist":"PIPPP","album":"1st EP [PINK AURORA]","id":23277,"url":"https://makestar.co/event/23277","endAt":"2027-01-03T23:59:59.999999+09:00"}
