@@ -1,5 +1,5 @@
 {
-  "stamp": "2026. 12. 31. 02:26:47",
+  "stamp": "2026. 12. 31. 03:06:40",
   "albums": [
     {
       "artistId": 334,
@@ -20,7 +20,7 @@
       "nextDeadline": {
         "label": "영상통화 팬사인회 응모 마감",
         "at": "2027-01-03T23:59:59.999999+09:00",
-        "rough": "3일 21시간"
+        "rough": "3일 20시간"
       },
       "rowCount": 24,
       "artistKo": "핍",
@@ -39,7 +39,7 @@
       "artist": "JISOO",
       "slug": "jisoo-blur",
       "versions": 2,
-      "retailers": 4,
+      "retailers": 5,
       "benefitCount": 2,
       "soldCount": 1,
       "eventCount": 1,
@@ -47,9 +47,9 @@
       "nextDeadline": {
         "label": "예약 특전 포토카드 응모 마감",
         "at": "2027-04-01T23:59:59.999999+09:00",
-        "rough": "91일 21시간"
+        "rough": "91일 20시간"
       },
-      "rowCount": 11,
+      "rowCount": 13,
       "artistKo": "지수",
       "artistDisplay": "지수(JISOO)",
       "ogImage": "https://cdn-contents.weverseshop.io/public/shop/7b9ac9a2462d6e8608797462f860ad8f.png",
@@ -74,7 +74,7 @@
       "nextDeadline": {
         "label": "예약 특전 포토카드 응모 마감",
         "at": "2027-01-17T23:59:59.999999+09:00",
-        "rough": "17일 21시간"
+        "rough": "17일 20시간"
       },
       "rowCount": 8,
       "artistKo": "큐티 스트리트",
@@ -93,7 +93,7 @@
       "artist": "ERIC",
       "slug": "eric-the-energy-part-1",
       "versions": 6,
-      "retailers": 4,
+      "retailers": 5,
       "benefitCount": 1,
       "soldCount": 1,
       "eventCount": 1,
@@ -101,9 +101,9 @@
       "nextDeadline": {
         "label": "예약 특전 포토카드 응모 마감",
         "at": "2027-01-20T23:59:59.999999+09:00",
-        "rough": "20일 21시간"
+        "rough": "20일 20시간"
       },
-      "rowCount": 17,
+      "rowCount": 22,
       "artistKo": "에릭",
       "artistDisplay": "에릭(ERIC)",
       "ogImage": "https://cdn-contents.weverseshop.io/public/shop/73e6c6f327494d4f4d036d74899b5d89.png",
@@ -120,7 +120,7 @@
       "artist": "JISOO",
       "slug": "jisoo-click",
       "versions": 5,
-      "retailers": 4,
+      "retailers": 5,
       "benefitCount": 1,
       "soldCount": 1,
       "eventCount": 0,
@@ -128,9 +128,9 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-01-04T14:00:00+09:00",
-        "rough": "4일 11시간"
+        "rough": "4일 10시간"
       },
-      "rowCount": 13,
+      "rowCount": 17,
       "artistKo": "지수",
       "artistDisplay": "지수(JISOO)",
       "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2026/12/21/OKkmta.jpg",
@@ -147,7 +147,7 @@
       "artist": "YOON SAN-HA",
       "slug": "yoon-san-ha-sun-gloves",
       "versions": 4,
-      "retailers": 4,
+      "retailers": 5,
       "benefitCount": 1,
       "soldCount": 1,
       "eventCount": 1,
@@ -155,9 +155,9 @@
       "nextDeadline": {
         "label": "예약 특전 포토카드 응모 마감",
         "at": "2027-01-11T23:59:59.999999+09:00",
-        "rough": "11일 21시간"
+        "rough": "11일 20시간"
       },
-      "rowCount": 8,
+      "rowCount": 9,
       "artistKo": "윤산하",
       "artistDisplay": "윤산하(YOON SAN-HA)",
       "ogImage": "https://media.ktown4u.com/products/resize/thumbnail/2026/12/29/QAxgIm.jpg",
@@ -173,8 +173,8 @@
       "weversePriceMin": 19700,
       "artist": "CORTIS",
       "slug": "cortis-2026-year-end-with-cortis",
-      "versions": 2,
-      "retailers": 2,
+      "versions": 15,
+      "retailers": 3,
       "benefitCount": 1,
       "soldCount": 0,
       "eventCount": 0,
@@ -182,13 +182,13 @@
       "nextDeadline": {
         "label": "예약 배송 시작",
         "at": "2027-02-24T07:00:00+09:00",
-        "rough": "55일 4시간"
+        "rough": "55일 3시간"
       },
-      "rowCount": 4,
+      "rowCount": 24,
       "artistKo": null,
       "artistDisplay": "CORTIS",
       "ogImage": "https://cdn-contents.weverseshop.io/public/shop/b181cb882079febfec3f74740226436d.png",
-      "cover": "https://cdn-contents.weverseshop.io/public/shop/93e6933353c29e744db7e9c83cfd940c.png"
+      "cover": "https://godomall.speedycdn.net/c03670ee9f741fa0343b16321feede3e/goods/1000019692/image/main/1000019692_main_097.jpg"
     },
     {
       "artistId": 25,
