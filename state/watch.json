@@ -1,7 +1,33 @@
 {
-  "checkedAt": "2026-12-31T03:53:29.656Z",
-  "lastDeep": "2026-12-31T03:53:29.656Z",
+  "checkedAt": "2026-12-31T11:55:41.399Z",
+  "lastDeep": "2026-12-31T11:55:41.399Z",
   "events": [
+    {
+      "id": 23362,
+      "url": "https://makestar.co/event/23362",
+      "type": "PHOTOCARD",
+      "label": "예약 특전 포토카드",
+      "fansign": false,
+      "title": "2026 ONEW (온유) CONCERT [ONEW THE LIVE : Q] VIEWING CODE 예약 판매 특전 증정 이벤트",
+      "titleEn": "2026 ONEW CONCERT [ONEW THE LIVE : Q] VIEWING CODE Pre-Order Benefit Giveaway Event",
+      "album": "2026 ONEW CONCERT [ONEW THE LIVE : Q] VIEWING CODE",
+      "albumEn": "2026 ONEW CONCERT [ONEW THE LIVE : Q] VIEWING CODE",
+      "artist": "온유",
+      "artistEn": "ONEW",
+      "releaseDate": "2027-02-25",
+      "from": "2026.12.31",
+      "to": "2027.01.06",
+      "startAt": "2026-12-31T15:00:00+09:00",
+      "endAt": "2027-01-06T23:59:59.999999+09:00",
+      "dday": 7,
+      "closing": false,
+      "winnerAt": null,
+      "productId": 11602,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11602_ONEW_1_banner_sub.png_2026-12-29_100922470758.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11602_ONEW_1_banner_sub.png_2026-12-29_100922470758_thumb.jpeg"
+      }
+    },
     {
       "id": 23360,
       "url": "https://makestar.co/event/23360",
@@ -393,6 +419,32 @@
       }
     },
     {
+      "id": 23116,
+      "url": "https://makestar.co/event/23116",
+      "type": "FANSIGN&PHOTO EVENT",
+      "label": "FANSIGN&PHOTO EVENT",
+      "fansign": false,
+      "title": "Mark Lee Studio Album [WINDMILL] FANSIGN & PHOTO EVENT in JAKARTA Part 2",
+      "titleEn": "Mark Lee Studio Album [WINDMILL] FANSIGN & PHOTO EVENT in JAKARTA Part 2",
+      "album": "Studio Album [WINDMILL]",
+      "albumEn": "Studio Album [WINDMILL]",
+      "artist": "마크",
+      "artistEn": "Mark Lee",
+      "releaseDate": "2026-12-04",
+      "from": "2026.12.31",
+      "to": "2027.01.03",
+      "startAt": "2026-12-31T18:00:00+09:00",
+      "endAt": "2027-01-03T23:59:59.999999+09:00",
+      "dday": 4,
+      "closing": false,
+      "winnerAt": "2027.01.04",
+      "productId": 11293,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11293_MARK_LEE_6_banner_sub.png_2026-12-30_123108734671.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11293_MARK_LEE_6_banner_sub.png_2026-12-30_123108734671_thumb.jpeg"
+      }
+    },
+    {
       "id": 23098,
       "url": "https://makestar.co/event/23098",
       "type": "FANSIGN&PHOTO EVENT",
@@ -416,6 +468,32 @@
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11320_EXO-KASE_9_Banner_thumb.jpg_2026-12-24_172650183083.jpg",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11320_EXO-KASE_9_Banner_thumb.jpg_2026-12-24_172650183083_thumb.jpeg"
+      }
+    },
+    {
+      "id": 23088,
+      "url": "https://makestar.co/event/23088",
+      "type": "MEET&CALL",
+      "label": "영상통화 팬사인회",
+      "fansign": true,
+      "title": "틴탑 (TEEN TOP) 11TH MINI ALBUM [DON'T STOP] (POCAALBUM) SPECIAL OFFLINE&MEET&CALL EVENT",
+      "titleEn": "틴탑 (TEEN TOP) 11TH MINI ALBUM [DON'T STOP] (POCAALBUM) SPECIAL OFFLINE&MEET&CALL EVENT",
+      "album": "11th EP [DON’T STOP]",
+      "albumEn": "11th EP [DON’T STOP]",
+      "artist": "Teen Top",
+      "artistEn": "Teen Top",
+      "releaseDate": "2026-10-15",
+      "from": "2026.12.31",
+      "to": "2027.01.03",
+      "startAt": "2026-12-31T15:00:00+09:00",
+      "endAt": "2027-01-03T23:59:59.999999+09:00",
+      "dday": 4,
+      "closing": false,
+      "winnerAt": "2027.01.04",
+      "productId": 11171,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11206_TEEN_TOP_3_banner_sub.png_2026-12-28_145119381045.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11206_TEEN_TOP_3_banner_sub.png_2026-12-28_145119381045_thumb.jpeg"
       }
     },
     {

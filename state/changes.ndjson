@@ -1310,3 +1310,6 @@
 {"at":"2026-12-30T18:06:01.513Z","type":"event.gone","label":"영상통화 팬사인회","artist":"82MAJOR","album":"2ND SINGLE ALBUM [HEAT]","id":23243}
 {"at":"2026-12-30T18:06:01.513Z","type":"event.gone","label":"영상통화 팬사인회","artist":"엔믹스","album":"미니 6집 [Strange Muse]","id":23070}
 {"at":"2026-12-30T18:06:01.513Z","type":"event.gone","label":"PHOTO EVENT","artist":"도경수","album":"미니 4집 [DOPAMINE]","id":22825}
+{"at":"2026-12-31T11:55:41.399Z","type":"event.new","label":"예약 특전 포토카드","artist":"온유","album":"2026 ONEW CONCERT [ONEW THE LIVE : Q] VIEWING CODE","id":23362,"url":"https://makestar.co/event/23362","endAt":"2027-01-06T23:59:59.999999+09:00"}
+{"at":"2026-12-31T11:55:41.399Z","type":"event.new","label":"FANSIGN&PHOTO EVENT","artist":"마크","album":"Studio Album [WINDMILL]","id":23116,"url":"https://makestar.co/event/23116","endAt":"2027-01-03T23:59:59.999999+09:00"}
+{"at":"2026-12-31T11:55:41.399Z","type":"event.new","label":"영상통화 팬사인회","artist":"Teen Top","album":"11th EP [DON’T STOP]","id":23088,"url":"https://makestar.co/event/23088","endAt":"2027-01-03T23:59:59.999999+09:00"}
