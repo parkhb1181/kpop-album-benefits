@@ -1,7 +1,33 @@
 {
-  "checkedAt": "2027-01-02T02:48:30.740Z",
-  "lastDeep": "2027-01-02T02:48:30.740Z",
+  "checkedAt": "2027-01-02T09:53:15.309Z",
+  "lastDeep": "2027-01-02T09:53:15.309Z",
   "events": [
+    {
+      "id": 23385,
+      "url": "https://makestar.co/event/23385",
+      "type": "SPECIAL EVENT",
+      "label": "SPECIAL EVENT",
+      "fansign": false,
+      "title": "oftheblue 1st EP [out of the blue] THE BLIND PREMIUM EVENT",
+      "titleEn": "oftheblue 1st EP [out of the blue] THE BLIND PREMIUM EVENT",
+      "album": "[out of the blue]",
+      "albumEn": "[out of the blue]",
+      "artist": "oftheblue",
+      "artistEn": "oftheblue",
+      "releaseDate": "2027-01-11",
+      "from": "2027.01.02",
+      "to": "2027.01.05",
+      "startAt": "2027-01-02T12:00:00+09:00",
+      "endAt": "2027-01-05T23:59:59.999999+09:00",
+      "dday": 4,
+      "closing": false,
+      "winnerAt": "2027.01.06",
+      "productId": 11302,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11302_OFTHEBLUE_10_banner_sub.png_2026-12-31_123943720499.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11302_OFTHEBLUE_10_banner_sub.png_2026-12-31_123943720499_thumb.jpeg"
+      }
+    },
     {
       "id": 23362,
       "url": "https://makestar.co/event/23362",
@@ -156,6 +182,32 @@
       "image": {
         "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11576_LEE_KNOW_1_Banner_Thumb.png_2026-12-23_113552145068.png",
         "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_11576_LEE_KNOW_1_Banner_Thumb.png_2026-12-23_113552145068_thumb.jpeg"
+      }
+    },
+    {
+      "id": 23302,
+      "url": "https://makestar.co/event/23302",
+      "type": "ONLINE PHOTO&CALL",
+      "label": "ONLINE PHOTO&CALL",
+      "fansign": false,
+      "title": "OURBIRTHDAY [Our Birthday] FIRST 1:1 ONLINE PHOTO&CALL EVENT",
+      "titleEn": "OURBIRTHDAY [Our Birthday] FIRST 1:1 ONLINE PHOTO&CALL EVENT",
+      "album": "[Our Birthday]",
+      "albumEn": "[Our Birthday]",
+      "artist": "아워벌스데이",
+      "artistEn": "OURBIRTHDAY",
+      "releaseDate": "2026-08-19",
+      "from": "2027.01.02",
+      "to": "2027.01.04",
+      "startAt": "2027-01-02T15:00:00+09:00",
+      "endAt": "2027-01-04T23:59:59.999999+09:00",
+      "dday": 3,
+      "closing": false,
+      "winnerAt": "2027.01.05",
+      "productId": 10952,
+      "image": {
+        "url": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10952_OURBIRTHDAY_15_Banner_sub.png_2026-12-24_103835738910.png",
+        "thumb": "https://mystarroom-public-cdn.makestar.com/public/image/product/P_10952_OURBIRTHDAY_15_Banner_sub.png_2026-12-24_103835738910_thumb.jpeg"
       }
     },
     {
